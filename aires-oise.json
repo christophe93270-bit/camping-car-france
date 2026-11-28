@@ -37,7 +37,7 @@
       "Vidange eaux grises",
       "Vidange WC"
     ],
-    "price": "Payant, montant non confirmé",
+    "price": "Ancien barème de l’office de tourisme : à partir de 5 € la nuit et 2 € pour les services. Montants actuels à confirmer sur place.",
     "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
     "source": "https://www.openstreetmap.org/way/721236609",
     "latitude": 49.417565,
@@ -50,7 +50,9 @@
     "address": "Rue Hippolyte Béranger / rue de la Groseillère, 60350 Berneuil-sur-Aisne",
     "capacity": 10,
     "sourceOfficial": "https://www.oisetourisme.com/hebergement/aire-pour-camping-cars-de-berneuil-sur-aisne/",
-    "verificationNote": "Commune, adresse, capacité et services vérifiés sur Oise Tourisme ; coordonnées GPS conservées de la source OpenStreetMap."
+    "verificationNote": "Commune, adresse, capacité et services vérifiés sur Oise Tourisme ; coordonnées GPS conservées de la source OpenStreetMap.",
+    "priceSource": "https://www.compiegne-pierrefonds.fr/wp-content/uploads/2024/12/liste-des-hebergements-pierrefonds-lisieres-de-loise-2024.pdf",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "60",
@@ -190,14 +192,17 @@
       "Eau potable par jeton",
       "Électricité par jeton"
     ],
-    "price": "Non communiqué — aire à venir",
-    "status": "Nouvelle aire d’étape CAMPING-CAR PARK annoncée à venir au 5 rue des Sorbiers. Pas encore ouverte ; tarif et capacité non publiés. Elle reprend l’emplacement de l’aire intercommunale déjà recensée, les coordonnées officielles sont à environ 45 m du point antérieur.",
+    "price": "La mairie affiche le stationnement gratuit jusqu’à quatre nuits, la vidange gratuite et un jeton à 2 € pour environ 100 L d’eau et 50 min d’électricité. Tarif après changement d’exploitant à confirmer.",
+    "status": "13 places rue des Sorbiers selon la mairie. Camping-Car Park annonce une aire à venir à cette adresse. La date de reprise de l’exploitation reste à confirmer.",
     "sourceOfficial": "https://picardieverte.com/tourisme/aire-de-camping-cars/",
     "gpsSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/oise/songeons",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/oise/songeons",
     "tariffSource": "https://picardieverte.com/tourisme/aire-de-camping-cars/",
     "sourceMunicipale": "https://picardieverte.com/tourisme/aire-de-camping-cars/",
-    "importReview": "Projet à venir confirmé par l’opérateur le 13/11/2026 ; fiche locale existante conservée, sans doublon"
+    "importReview": "Projet à venir confirmé par l’opérateur le 13/11/2026 ; fiche locale existante conservée, sans doublon",
+    "priceSource": "https://www.songeons.fr/aire-de-camping-cars.php",
+    "verificationSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/oise/songeons",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "60",
@@ -257,13 +262,15 @@
       "Eau potable (fonctionnement à vérifier)",
       "Électricité (fonctionnement à vérifier)"
     ],
-    "price": "Services payants, tarif indicatif 5,30 € selon Park4night ; à confirmer",
-    "status": "Attention : borne signalée temporairement hors service par Park4night ; ne pas garantir eau ni électricité",
+    "price": "Services payants. Les annuaires indiquent 5,20 € ou 5,30 €. Tarif et fonctionnement de la borne à vérifier sur place.",
+    "status": "Aire rue Jean-Moulin, près de la piscine. Disponibilité de l’eau et de l’électricité à confirmer.",
     "sourceOfficial": "https://www.oisetourisme.com/hebergement/aire-de-camping-car-de-noyon/",
     "gpsSource": "https://flotbleu.com/oise/aire-de-service/317",
-    "verificationSource": "https://park4night.com/fr/place/252089",
+    "verificationSource": "https://www.i-campingcar.fr/aires.php?ville=NOYON",
     "verificationNote": "Oise Tourisme indique une borne avenue Jean Bouin et stationnement distinct place Saint-Jacques (~15 véhicules). GPS fourni par l'opérateur Flot Bleu. Signalement d'indisponibilité sur Park4night à recontrôler avant déplacement.",
-    "source": "https://www.oisetourisme.com/hebergement/aire-de-camping-car-de-noyon/"
+    "source": "https://www.oisetourisme.com/hebergement/aire-de-camping-car-de-noyon/",
+    "priceSource": "https://www.oisetourisme.com/hebergement/aire-de-camping-car-de-noyon/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "60",
@@ -278,12 +285,15 @@
       "Stationnement camping-car",
       "Eau et vidange à quelques centaines de mètres, rue Voltaire"
     ],
-    "price": "Tarif de stationnement non confirmé",
-    "status": "Ouverte toute l'année selon Visit Beauvais ; stationnement limité à 72 h selon Camping-car.com",
+    "price": "Stationnement signalé gratuit au lieu-dit l’Alouette. La borne de services est rue Voltaire.",
+    "status": "Aire de stationnement de l’Alouette. Oise Tourisme distingue cette aire de la borne rue Voltaire, où la nuitée est également possible.",
     "sourceOfficial": "https://www.oisetourisme.com/hebergement/aire-de-camping-cars-de-bailleul-sur-therain/",
     "gpsSource": "https://www.camping-car.com/aires/46592-aire-de-stationnement/",
     "verificationNote": "Ne pas confondre l'aire de séjour de L'Alouette avec la borne de services séparée rue Voltaire, ni avec le site France Passion rue de Beauvais.",
-    "source": "https://www.oisetourisme.com/hebergement/aire-de-camping-cars-de-bailleul-sur-therain/"
+    "source": "https://www.oisetourisme.com/hebergement/aire-de-camping-cars-de-bailleul-sur-therain/",
+    "priceSource": "https://www.oisetourisme.com/hebergement/aire-de-camping-cars-de-bailleul-sur-therain/",
+    "verificationSource": "https://www.oisetourisme.com/hebergement/aire-de-services-pour-camping-cars-de-bailleul-sur-therain/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "60",
@@ -324,14 +334,17 @@
       "Vidange WC",
       "Accès par carte PASS'ÉTAPES"
     ],
-    "price": "13,75 € / 24 h dont 1,00 € de taxe de séjour",
+    "price": "13,75 € / 24 h jusqu’au 31 décembre 2027, dont 1 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Aire d’étape CAMPING-CAR PARK de Formerie, ouverte ; 12 places. Tarif en vigueur au 13/11/2026 : 12,75 € + 1,00 € de taxe par 24 h. Borne de services sur place.",
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/oise/formerie",
     "gpsSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/oise/formerie",
     "verificationNote": "Oise Tourisme et descriptif opérateur indiquent six places ; indicateur temps réel affiche 12 places. Tarif consulté le 18 octobre 2026, susceptible d'évoluer.",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/oise/formerie?areaType=aire-etape-camping-car",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/oise/formerie",
-    "importReview": "Exploitant, capacité, statut et tarif vérifiés sur la fiche officielle le 13/11/2026"
+    "importReview": "Exploitant, capacité, statut et tarif vérifiés sur la fiche officielle le 13/11/2026",
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/oise/formerie",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "60",
@@ -348,11 +361,14 @@
       "Vidange eaux grises",
       "Poubelles"
     ],
-    "price": "Stationnement gratuit ; eau payante par pièces, tarif 2 € / 10 min indiqué par un répertoire, à confirmer",
+    "price": "Stationnement gratuit. Eau et vidange des eaux grises : 2 € les 10 min selon l’office de tourisme.",
     "sourceOfficial": "https://www.oisetourisme.com/hebergement/aire-de-stationnement-camping-cars-de-pont-sainte-maxence/",
     "gpsSource": "https://www.aireparkreservation.com/aires-camping-car/oise",
     "verificationNote": "Office de tourisme confirme 4 places gratuites ; carte Oise Tourisme 2024 précise eau payante coupée l'hiver. GPS fourni par Aire Park.",
-    "source": "https://www.oisetourisme.com/hebergement/aire-de-stationnement-camping-cars-de-pont-sainte-maxence/"
+    "source": "https://www.oisetourisme.com/hebergement/aire-de-stationnement-camping-cars-de-pont-sainte-maxence/",
+    "priceSource": "https://oisehalatte-tourisme.eu/sejourner/ou-dormir/aire-de-stationnement-camping-cars-de-pont-sainte-maxence/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "60",
@@ -387,13 +403,16 @@
       "Borne de services",
       "Sanitaires"
     ],
-    "price": "À partir de 20 € selon Oise Tourisme ; confirmer le tarif actuel avec l'exploitant",
+    "price": "20 € la nuit selon le Domaine du Mont Hulin.",
     "status": "Accueil privé ; réservation et conditions à confirmer",
     "sourceOfficial": "https://www.oisetourisme.com/hebergement/aire-daccueil-de-camping-car-au-domaine-du-mont-hulin/",
     "gpsSource": "https://tofromfrance.com/en/lieu/aire-d-accueil-de-camping-car-au-domaine-du-mont-hulin",
     "verificationNote": "Oise Tourisme indique 8 emplacements, répertoire Le Campeur 6 : retenir 8 selon tourisme officiel. L'exploitant mentionne des emplacements camping-car sur son site.",
     "source": "https://www.oisetourisme.com/hebergement/aire-daccueil-de-camping-car-au-domaine-du-mont-hulin/",
-    "tariffSource": "https://www.oisetourisme.com/hebergement/aire-daccueil-de-camping-car-au-domaine-du-mont-hulin/"
+    "tariffSource": "https://www.oisetourisme.com/hebergement/aire-daccueil-de-camping-car-au-domaine-du-mont-hulin/",
+    "priceSource": "https://www.domaine-du-mont-hulin.com/camping-car/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "60",
@@ -451,12 +470,15 @@
       "Vidange WC",
       "Sanitaires"
     ],
-    "price": "Tarif camping à confirmer auprès de l'exploitant",
+    "price": "Forfait Confort pour une personne à partir de 16 € la nuit, ou 22 € en juillet et août, selon le camping. Taxe de séjour affichée : 0,20 € par adulte et par nuit. Tarif des services seuls à confirmer.",
     "status": "Camping ouvert du 1er février au 31 décembre selon Camping-car.com ; borne de services annoncée toute l'année",
     "sourceOfficial": "https://www.oisetourisme.com/hebergement/aire-de-camping-cars-camping-de-la-trye/",
     "gpsSource": "https://www.camping-car.com/aires/5812-la-trye/",
     "verificationNote": "Distinct de l'aire municipale rue Condorcet. Le camping annonce 65 emplacements de tourisme, pas 65 places camping-car dédiées.",
-    "source": "https://www.oisetourisme.com/hebergement/aire-de-camping-cars-camping-de-la-trye/"
+    "source": "https://www.oisetourisme.com/hebergement/aire-de-camping-cars-camping-de-la-trye/",
+    "priceSource": "https://www.camping-de-la-trye.com/hebergements/emplacements/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "60",
@@ -474,12 +496,15 @@
       "Vidange WC",
       "Sanitaires"
     ],
-    "price": "Tarifs indicatifs Park4night : 3 € par véhicule / 24 h, 2 € par personne et 2 € d'électricité ; à confirmer",
-    "status": "Ouverture saisonnière incertaine : Camping-car.com annonce 15 avril au 15 octobre, Park4night jusqu'au 31 octobre, tourisme régional toute l'année ; contacter l'exploitant",
+    "price": "Tarif actuel du camping et de l’accès aux services à confirmer auprès de l’exploitant.",
+    "status": "Camping Les Mésanges, 11 hameau de Séronville, Songeons. Dates d’ouverture à confirmer. L’aire intercommunale de la rue des Sorbiers dispose de sa propre fiche.",
     "sourceOfficial": "https://www.oisetourisme.com/hebergement/aire-de-camping-cars-du-camping-les-mesanges-de-songeons/",
     "gpsSource": "https://www.camping-car.com/aires/9433-aire-naturelle-les-mesanges/",
     "verificationNote": "Distinct de l'aire intercommunale de Songeons. Office de tourisme annonce 6 places ; Camping-car.com 5 dédiées. Ne pas confondre avec le camping Les Mésanges dans la Nièvre.",
-    "source": "https://www.oisetourisme.com/hebergement/aire-de-camping-cars-du-camping-les-mesanges-de-songeons/"
+    "source": "https://www.oisetourisme.com/hebergement/aire-de-camping-cars-du-camping-les-mesanges-de-songeons/",
+    "priceSource": "https://www.oisetourisme.com/hebergement/aire-de-camping-cars-du-camping-les-mesanges-de-songeons/",
+    "verificationSource": "https://gerberoy-picardieverte.com/e-torismes/aire-naturelle-de-camping-les-mesanges/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "60",
@@ -487,12 +512,14 @@
     "city": "Grandvilliers",
     "type": "Aire d’étape CAMPING-CAR PARK — à venir",
     "services": [],
-    "price": "Non communiqué — aire à venir",
-    "status": "Aire d’étape CAMPING-CAR PARK annoncée à venir au 56 rue du Franc Marché. Tarif, capacité et date d’ouverture non publiés. Emplacement distinct de l’aire municipale déjà recensée dans la commune.",
+    "price": "Aire Camping-Car Park à venir. Tarif à confirmer.",
+    "status": "56 rue du Franc Marché. L’exploitant indique une ouverture à venir. Capacité, date d’ouverture et tarif à confirmer.",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/oise/grandvilliers",
     "latitude": 49.670863,
     "longitude": 1.938848,
     "gpsSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/oise/grandvilliers",
-    "importReview": "Projet à venir confirmé par la fiche opérateur le 13/11/2026"
+    "importReview": "Projet à venir confirmé par la fiche opérateur le 13/11/2026",
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/oise/grandvilliers",
+    "priceCheckedAt": "2026-11-28"
   }
 ]
