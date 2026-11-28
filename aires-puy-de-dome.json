@@ -472,13 +472,13 @@
   {
     "department": "63",
     "name": "Aire camping-cars Boudes",
-    "city": "Commune à confirmer",
+    "city": "Boudes",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Toilettes"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement gratuit, limité à 2 jours. Eau : 2 € les 100 L.",
+    "status": "Aire de stationnement et borne de services à Boudes.",
     "source": "https://www.openstreetmap.org/way/1293076801",
     "latitude": 45.4570458,
     "longitude": 3.1865055,
@@ -487,7 +487,11 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/1293076801",
-    "servicesSource": "https://www.openstreetmap.org/way/1293076801"
+    "servicesSource": "https://www.openstreetmap.org/way/1293076801",
+    "priceSource": "https://www.issoire-tourisme.com/camping/stationnement-et-borne-service-camping-car/",
+    "tariffSource": "https://www.issoire-tourisme.com/camping/stationnement-et-borne-service-camping-car/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "63",
@@ -495,7 +499,7 @@
     "city": "Égliseneuve-d’Entraigues",
     "type": "Camping de mon Village CAMPING-CAR PARK",
     "services": [],
-    "price": "Tarif de l’annuaire consulté le 13/11/2026 : 13,44 € / 24 h (dont 0,44 € de taxe). La page détaillée affiche 14,44 € : prix à confirmer.",
+    "price": "13,44 € les 24 h jusqu’au 31 décembre 2027, dont 0,44 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Ouverte ; 16 places. Sanitaires annoncés ouverts du 1er mai au 15 octobre 2026.",
     "source": "https://www.openstreetmap.org/way/1293145222",
     "latitude": 45.41299,
@@ -510,18 +514,19 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/egliseneuve-dentraigues",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/egliseneuve-dentraigues",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/egliseneuve-dentraigues",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/egliseneuve-dentraigues",
-    "verificationNote": "Fiche détaillée et annuaire officiel divergent sur le tarif (14,44 € contre 13,44 € affichés dans l’annuaire). Conserver le tarif comme à confirmer avant publication définitive. Services OSM non reconfirmés."
+    "verificationNote": "Le tableau saisonnier de l’opérateur donne 13 € par 24 h et 0,44 € de taxe de séjour en 2026 et 2027.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "63",
     "name": "Aire de camping-cars de Ardes-sur-Couze",
-    "city": "Commune à confirmer",
+    "city": "Ardes",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement gratuit, limité à 2 nuits. Eau : 2 € les 100 L, par carte bancaire.",
+    "status": "Aire de quatre places près du centre-bourg, avec borne d’eau et de vidange.",
     "source": "https://www.openstreetmap.org/way/1293166879",
     "latitude": 45.401468,
     "longitude": 3.1298026,
@@ -529,16 +534,20 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "way/1293166879"
+    "sourceId": "way/1293166879",
+    "priceSource": "https://www.issoire-tourisme.com/camping/stationnement-et-borne-services-camping-car/",
+    "tariffSource": "https://www.issoire-tourisme.com/camping/stationnement-et-borne-services-camping-car/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "63",
     "name": "Aire de stationnement du lac d'Aubusson d'Auvergne",
-    "city": "Commune à confirmer",
+    "city": "Aubusson-d’Auvergne",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Barème 2026 : de 3 à 7 € la nuit, dont 7 € de mai à fin août. Tarif 2027 à confirmer.",
+    "status": "Aire de services et de stationnement au bord du lac, ouverte toute l’année en 2026.",
     "source": "https://www.openstreetmap.org/way/1306707151",
     "latitude": 45.7532463,
     "longitude": 3.6132497,
@@ -546,18 +555,22 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "way/1306707151"
+    "sourceId": "way/1306707151",
+    "priceSource": "https://www.puydedome-tourisme.com/fr/fiche/hotellerie-plein-air/aire-de-service-et-de-stationnement-du-lac-d-aubusson-d-auvergne-aubusson-d-auvergne_TFO881719/",
+    "tariffSource": "https://www.puydedome-tourisme.com/fr/fiche/hotellerie-plein-air/aire-de-service-et-de-stationnement-du-lac-d-aubusson-d-auvergne-aubusson-d-auvergne_TFO881719/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "63",
     "name": "Aire de camping-car de Saint-Dier d'Auvergne",
-    "city": "Commune à confirmer",
+    "city": "Saint-Dier-d’Auvergne",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement et services gratuits selon l’office de tourisme.",
+    "status": "Aire de services à proximité du bourg de Saint-Dier-d’Auvergne.",
     "source": "https://www.openstreetmap.org/way/1307201065",
     "latitude": 45.6730533,
     "longitude": 3.4737504,
@@ -566,18 +579,22 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/1307201065",
-    "servicesSource": "https://www.openstreetmap.org/way/1307201065"
+    "servicesSource": "https://www.openstreetmap.org/way/1307201065",
+    "priceSource": "https://www.puydedome-tourisme.com/fr/fiche/hotellerie-plein-air/aire-de-service-pour-camping-car-de-saint-dier-d-auvergne-saint-dier-d-auvergne_TFO881732/",
+    "tariffSource": "https://www.puydedome-tourisme.com/fr/fiche/hotellerie-plein-air/aire-de-service-pour-camping-car-de-saint-dier-d-auvergne-saint-dier-d-auvergne_TFO881732/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "63",
     "name": "Aire camping-car Champeix",
-    "city": "Commune à confirmer",
+    "city": "Champeix",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Barème 2026 : 7 € pour le stationnement, limité à 24 h. Eau et vidange : 3 €. Électricité : 4 € les 4 h.",
+    "status": "Aire au bord de la Couze Chambon. Tarif 2027 à confirmer.",
     "source": "https://www.openstreetmap.org/way/1307516090",
     "latitude": 45.5878465,
     "longitude": 3.1121081,
@@ -586,19 +603,23 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/1307516090",
-    "servicesSource": "https://www.openstreetmap.org/way/1307516090"
+    "servicesSource": "https://www.openstreetmap.org/way/1307516090",
+    "priceSource": "https://www.issoire-tourisme.com/camping/borne-services-camping-car/",
+    "tariffSource": "https://www.issoire-tourisme.com/camping/borne-services-camping-car/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "63",
     "name": "Aire camping-car Laqueuille",
-    "city": "Commune à confirmer",
+    "city": "Laqueuille",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Toilettes",
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement et vidange des eaux usées gratuits. Eau : 2 € les 10 min. Électricité : 4 € les 8 h.",
+    "status": "Aire de services et de stationnement à Laqueuille.",
     "source": "https://www.openstreetmap.org/way/1307546699",
     "latitude": 45.6499945,
     "longitude": 2.7326084,
@@ -607,7 +628,11 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/1307546699",
-    "servicesSource": "https://www.openstreetmap.org/way/1307546699"
+    "servicesSource": "https://www.openstreetmap.org/way/1307546699",
+    "priceSource": "https://www.auvergnevolcansancy.com/camping/aire-de-service-et-de-stationnement/",
+    "tariffSource": "https://www.auvergnevolcansancy.com/camping/aire-de-service-et-de-stationnement/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "63",
@@ -615,8 +640,8 @@
     "city": "Riom",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "12,52 € / 24 h dont 1,32 € de taxe de séjour (annuaire consulté le 13/11/2026)",
-    "status": "Ouverte ; 20 places. Tarif de l’annuaire officiel au 13/11/2026 : 12,52 € / 24 h.",
+    "price": "12,52 € les 24 h jusqu’au 31 décembre 2026, puis 12,72 € en 2027. Taxe de séjour de 1,32 € comprise. Forfait 5 h avec services : 6 €.",
+    "status": "Aire CAMPING-CAR PARK ouverte, 20 places.",
     "source": "https://www.openstreetmap.org/way/1342546492",
     "latitude": 45.89786,
     "longitude": 3.11475,
@@ -630,18 +655,19 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/riom",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/riom",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/riom",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/riom",
-    "verificationNote": "Fiche officielle à environ 100 m de la géométrie OSM ; même secteur de l’aire et même accès « route d’Orléans ». Services OSM non reconfirmés par la fiche opérateur."
+    "verificationNote": "Fiche officielle à environ 100 m de la géométrie OSM ; même secteur de l’aire et même accès « route d’Orléans ». Services OSM non reconfirmés par la fiche opérateur. Tarif 2027 selon le tableau saisonnier de l’opérateur : 11,40 € par 24 h plus 1,32 € de taxe de séjour.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "63",
     "name": "aire camping cars pont-du-chateau",
-    "city": "Commune à confirmer",
+    "city": "Pont-du-Château",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Borne gratuite, avec jeton disponible en mairie ou dans certains commerces. Tarif du stationnement à confirmer.",
+    "status": "Borne accessible toute l’année hors période de gel selon l’office de tourisme.",
     "source": "https://www.openstreetmap.org/way/1392021989",
     "latitude": 45.8013542,
     "longitude": 3.2611888,
@@ -649,16 +675,19 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "way/1392021989"
+    "sourceId": "way/1392021989",
+    "priceSource": "https://www.puydedome-tourisme.com/fr/fiche/hotellerie-plein-air/aire-de-services-pour-camping-cars-de-pont-du-chateau-pont-du-chateau_TFO4778995/",
+    "tariffSource": "https://www.puydedome-tourisme.com/fr/fiche/hotellerie-plein-air/aire-de-services-pour-camping-cars-de-pont-du-chateau-pont-du-chateau_TFO4778995/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "63",
-    "name": "aire camping cars treize vents (emplacement?)",
+    "name": "Aire de stationnement des Treize Vents",
     "city": "Le Breuil-sur-Couze",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement signalé gratuit par Campercontact. Tarif à confirmer auprès de la commune.",
+    "status": "Aire de stationnement pour camping-cars, allée des Treize Vents.",
     "source": "https://www.openstreetmap.org/way/1392024269",
     "latitude": 45.4677669,
     "longitude": 3.2614495,
@@ -666,7 +695,10 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "way/1392024269"
+    "sourceId": "way/1392024269",
+    "priceSource": "https://www.campercontact.com/fr/france/auvergne-rhone-alpes/le-breuil-sur-couze/4244/aire-municipale",
+    "tariffSource": "https://www.campercontact.com/fr/france/auvergne-rhone-alpes/le-breuil-sur-couze/4244/aire-municipale",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "63",
