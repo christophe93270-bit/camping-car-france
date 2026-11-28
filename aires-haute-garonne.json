@@ -1,14 +1,16 @@
 [
   {
     "department": "31",
-    "name": "aire de services camping-cars le belvedere des pyrenees",
+    "name": "Aire de camping-cars du Belvédère des Pyrénées",
     "city": "Saint-Gaudens",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
+      "Eau potable",
+      "Vidange",
       "Électricité"
     ],
-    "price": "À partir de 11 € / emplacement (durée et services inclus non précisés)",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "11 € / 24 h, eau, vidange et électricité comprises.",
+    "status": "Fermeture annuelle du 5 janvier au 19 février 2027 inclus.",
     "source": "https://www.openstreetmap.org/way/474150105",
     "latitude": 43.110735,
     "longitude": 0.7065153,
@@ -17,11 +19,15 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/474150105",
-    "servicesSource": "https://www.openstreetmap.org/way/474150105",
+    "servicesSource": "https://www.stgo.fr/sorties-et-loisirs-billetterie-en-ligne/decouvrir/aire-de-camping-car-communale/",
     "cityVerificationNote": "Commune vérifiée par concordance entre le nom, les coordonnées et les sources touristiques.",
-    "priceSource": "https://www.tourisme-occitanie.com/fr/fiche/hotellerie-plein-air/aire-de-services-camping-cars-le-belvedere-des-pyrenees-saint-gaudens_TFOHPAMID031V50B8VX/",
-    "priceVerifiedOn": "2026-10-17",
-    "priceNote": "Prix plancher publié par l'office de tourisme ; ne pas assimiler à un tarif 24 h."
+    "priceSource": "https://www.stgo.fr/sorties-et-loisirs-billetterie-en-ligne/decouvrir/aire-de-camping-car-communale/",
+    "priceVerifiedOn": "2026-11-28",
+    "priceNote": "Fermeture annuelle du 5 janvier au 19 février 2027 inclus.",
+    "address": "1 rue de Goumetx, 31800 Saint-Gaudens",
+    "sourceOfficial": "https://www.stgo.fr/sorties-et-loisirs-billetterie-en-ligne/decouvrir/aire-de-camping-car-communale/",
+    "verificationDate": "2026-11-28",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "31",
@@ -40,9 +46,13 @@
     "importReview": "À contrôler avant déplacement",
     "sourceId": "way/620668937",
     "cityVerificationNote": "Commune vérifiée par concordance entre le nom, les coordonnées et les sources touristiques.",
-    "priceSource": "https://www.cirkwi.com/fr/point-interet/2112249-aire-de-service-de-mazeres",
-    "priceVerifiedOn": "2026-10-17",
-    "priceNote": "Fiche alimentée par l'office de tourisme, mise à jour en août 2026."
+    "priceSource": "https://www.tourisme-occitanie.com/fr/fiche/hotellerie-plein-air/aire-de-service-de-mazeres-mazeres-sur-salat_TFOHPAMID031FS0001F/",
+    "priceVerifiedOn": "2026-11-28",
+    "priceNote": "Stationnement et services gratuits selon Tourisme Occitanie.",
+    "address": "Place du Pré Commun, 31260 Mazères-sur-Salat",
+    "sourceOfficial": "https://www.tourisme-occitanie.com/fr/fiche/hotellerie-plein-air/aire-de-service-de-mazeres-mazeres-sur-salat_TFOHPAMID031FS0001F/",
+    "verificationDate": "2026-11-28",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "31",
@@ -52,7 +62,7 @@
     "services": [
       "Électricité"
     ],
-    "price": "Stationnement 5 € ; eau 3 € ; branchement électrique 3 € (tarifs 2026)",
+    "price": "Tarifs 2026 : 5 € le stationnement du véhicule, 3 € pour l’eau et 3 € pour l’électricité.",
     "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
     "source": "https://www.openstreetmap.org/way/648177036",
     "latitude": 42.7957892,
@@ -64,9 +74,12 @@
     "sourceId": "way/648177036",
     "servicesSource": "https://www.openstreetmap.org/way/648177036",
     "cityVerificationNote": "Commune vérifiée par concordance entre le nom, les coordonnées et les sources touristiques.",
-    "priceSource": "https://www.tourisme-occitanie.com/fr/fiche/hotellerie-plein-air/aire-municipale-camping-cars-bagneres-de-luchon_TFOHPAMID031FS00018/",
-    "priceVerifiedOn": "2026-10-17",
-    "priceNote": "La source décrit le stationnement et les services séparément."
+    "priceSource": "https://destination-commingespyrenees.com/hebergement/aire-municipale-camping-cars-HPAMID031FS00018/",
+    "priceVerifiedOn": "2026-11-28",
+    "priceNote": "L’office de tourisme annonce une ouverture en 2027. Les montants affichés sont ceux de 2026.",
+    "sourceOfficial": "https://destination-commingespyrenees.com/hebergement/aire-municipale-camping-cars-HPAMID031FS00018/",
+    "verificationDate": "2026-11-28",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "31",
@@ -88,8 +101,12 @@
     "sourceId": "way/891198543",
     "servicesSource": "https://www.openstreetmap.org/way/891198543",
     "priceSource": "https://www.venerque.fr/venerque/decouvrir-venerque/aire-de-camping-car/",
-    "priceVerifiedOn": "2026-10-17",
-    "priceNote": "Information officielle de la mairie."
+    "priceVerifiedOn": "2026-11-28",
+    "priceNote": "Sept places gratuites selon la mairie. L’office de tourisme indique une limite de 48 h.",
+    "address": "Allées du Duc de Ventadour, Venerque",
+    "sourceOfficial": "https://www.venerque.fr/venerque/decouvrir-venerque/aire-de-camping-car/",
+    "verificationDate": "2026-11-28",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "31",
@@ -113,7 +130,11 @@
     "cityVerificationNote": "Commune vérifiée par concordance entre le nom, les coordonnées et les sources touristiques.",
     "priceSource": "https://www.tourisme-occitanie.com/fr/fiche/hotellerie-plein-air/aire-de-services--stationnements-grenade_TFOHPAMID031V50HXJQ/",
     "priceVerifiedOn": "2026-10-17",
-    "priceNote": "Tarifs 2026 de l'office de tourisme."
+    "priceNote": "Stationnement à 10 € les 24 h, électricité comprise, selon le reportage sur la réouverture. La mairie confirme l’aire des quais de Garonne.",
+    "address": "Quai de Garonne, Grenade",
+    "verificationSource": "https://www.campingcarlesite.com/camping-car-info/73189-laire-camping-car-de-grenade-31-rouvre-avec-de-nouveaux-services",
+    "verificationDate": "2026-11-28",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "31",
@@ -123,7 +144,7 @@
     "services": [
       "Électricité"
     ],
-    "price": "15,50 € / 24 h, dont 1,44 € de taxe de séjour (jusqu'au 31/10/2026) ; à partir du 01/11/2026 : 12,06 € hors taxe de séjour",
+    "price": "13,50 € / 24 h, taxe de séjour incluse.",
     "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
     "source": "https://www.openstreetmap.org/way/1284399409",
     "latitude": 43.4534407,
@@ -135,9 +156,12 @@
     "sourceId": "way/1284399409",
     "servicesSource": "https://www.openstreetmap.org/way/1284399409",
     "cityVerificationNote": "Commune vérifiée par concordance entre le nom, les coordonnées et les sources touristiques.",
-    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/haute-garonne/revel",
-    "priceVerifiedOn": "2026-10-17",
-    "priceNote": "Tarif saisonnier publié par l'exploitant ; 5 h + services 6 €."
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/haute-garonne/revel?areaType=stopover-site-motorhome",
+    "priceVerifiedOn": "2026-11-28",
+    "priceNote": "12,06 € + 1,44 € de taxe de séjour jusqu’à fin 2027. Forfait 5 h et services à 6 €.",
+    "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/haute-garonne/revel?areaType=stopover-site-motorhome",
+    "verificationDate": "2026-11-28",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "31",
@@ -149,7 +173,7 @@
       "Toilettes",
       "Électricité"
     ],
-    "price": "15,88 € / 24 h jusqu'au 31/10/2026 ; 13,74 € / 24 h du 01/11/2026 au 31/12/2027 ; taxe de séjour 0 €",
+    "price": "13,74 € / 24 h jusqu’à fin 2027.",
     "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
     "source": "https://www.openstreetmap.org/way/1284900926",
     "latitude": 43.2688174,
@@ -161,9 +185,12 @@
     "sourceId": "way/1284900926",
     "servicesSource": "https://www.openstreetmap.org/way/1284900926",
     "cityVerificationNote": "Commune vérifiée par concordance entre le nom, les coordonnées et les sources touristiques.",
-    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/haute-garonne/rieux-volvestre?areaType=aire-etape-camping-car",
-    "priceVerifiedOn": "2026-10-17",
-    "priceNote": "Tarif saisonnier publié par l'exploitant ; 5 h + services 6 €."
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/haute-garonne/rieux-volvestre",
+    "priceVerifiedOn": "2026-11-28",
+    "priceNote": "Taxe de séjour affichée à 0 €. Forfait 5 h et services à 6 €.",
+    "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/haute-garonne/rieux-volvestre",
+    "verificationDate": "2026-11-28",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "31",
@@ -173,7 +200,7 @@
     "services": [
       "Électricité"
     ],
-    "price": "15,41 € / 24 h, dont 1,16 € de taxe de séjour (2026) ; 5 h + services 6 €",
+    "price": "15,41 € / 24 h, dont 1,16 € de taxe de séjour (2026).",
     "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
     "source": "https://www.openstreetmap.org/way/1284901934",
     "latitude": 43.0808359,
@@ -186,8 +213,11 @@
     "servicesSource": "https://www.openstreetmap.org/way/1284901934",
     "cityVerificationNote": "Commune vérifiée par concordance entre le nom, les coordonnées et les sources touristiques.",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/haute-garonne/labarthe-riviere",
-    "priceVerifiedOn": "2026-10-17",
-    "priceNote": "14,25 € hors taxe de séjour ; tarif valable du 19/09/2026 au 31/12/2027."
+    "priceVerifiedOn": "2026-11-28",
+    "priceNote": "Tarif de base de 14,25 € les 24 h jusqu’à fin 2027. Taxe de séjour 2027 à confirmer. Forfait 5 h et services à 6 €.",
+    "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/haute-garonne/labarthe-riviere",
+    "verificationDate": "2026-11-28",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "31",
@@ -206,8 +236,12 @@
     "importReview": "À contrôler avant déplacement",
     "sourceId": "way/1321433577",
     "cityVerificationNote": "Commune vérifiée par concordance entre le nom, les coordonnées et les sources touristiques.",
-    "priceSource": "https://www.aeroscopia.fr/faq/",
-    "priceVerifiedOn": "2026-10-17",
-    "priceNote": "La gratuité du parking ne confirme pas l'autorisation de passer la nuit."
+    "priceSource": "https://www.aeroscopia.fr/faq",
+    "priceVerifiedOn": "2026-11-28",
+    "priceNote": "Le musée confirme un parking public gratuit accessible 24 h/24, où quelques camping-cars peuvent stationner. Nuitée à confirmer.",
+    "address": "Allée André Turcat, 31700 Blagnac",
+    "sourceOfficial": "https://www.aeroscopia.fr/faq",
+    "verificationDate": "2026-11-28",
+    "priceCheckedAt": "2026-11-28"
   }
 ]
