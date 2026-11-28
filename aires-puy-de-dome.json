@@ -238,11 +238,11 @@
   {
     "department": "63",
     "name": "Aire de Camping-Cars Cournon-d'Auvergne",
-    "city": "Cournon-d'Auvergne",
+    "city": "Cournon-d’Auvergne",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Aire extérieure hors service. Au camping voisin, le forfait eau potable et vidanges est affiché à 4 € par l’exploitant.",
+    "status": "Aire extérieure hors service selon l’office de tourisme. La borne se trouve à l’intérieur du camping Le Pré des Laveuses et est accessible aux heures de réception.",
     "source": "https://www.openstreetmap.org/way/396713231",
     "latitude": 45.7397449,
     "longitude": 3.2226142,
@@ -250,15 +250,18 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "way/396713231"
+    "sourceId": "way/396713231",
+    "priceSource": "https://www.campinglepredeslaveuses.com/105-emplacements/1214-aire-pour-camping-cars.html",
+    "tariffSource": "https://www.campinglepredeslaveuses.com/105-emplacements/1214-aire-pour-camping-cars.html",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "63",
     "name": "Aire CAMPING-CAR PARK de La Tour-d’Auvergne",
-    "city": "La Tour d’Auvergne",
+    "city": "La Tour-d’Auvergne",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "14,55 € / 24 h dont 1,32 € de taxe de séjour (tarif affiché le 13/11/2026)",
+    "price": "14,55 € les 24 h jusqu’au 31 décembre 2026, dont 1,32 € de taxe de séjour. En 2027 : 14,25 € les 24 h hors taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Ouverte ; 38 places. Sanitaires ouverts du 1er mai au 31 octobre 2026.",
     "source": "https://www.openstreetmap.org/way/418288557",
     "latitude": 45.53311,
@@ -273,9 +276,10 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/la-tour-d'auvergne?areaType=aire-etape-camping-car",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/la-tour-d'auvergne?areaType=aire-etape-camping-car",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/la-tour-d'auvergne?areaType=aire-etape-camping-car",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/la-tour-d'auvergne?areaType=aire-etape-camping-car",
-    "verificationNote": "Position officielle proche de la géométrie OSM ; nom, adresse D47 et commune concordants. Services OSM non reconfirmés par la fiche opérateur."
+    "verificationNote": "Position officielle proche de la géométrie OSM ; nom, adresse D47 et commune concordants. Services OSM non reconfirmés par la fiche opérateur.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "63",
@@ -283,8 +287,8 @@
     "city": "Charbonnières-les-Varennes",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "13,32 € / 24 h dont 1,32 € de taxe de séjour (tarif affiché le 13/11/2026)",
-    "status": "Ouverte ; 11 places. Tarif affiché par CAMPING-CAR PARK le 13/11/2026 : 13,32 € / 24 h.",
+    "price": "13,32 € les 24 h jusqu’au 30 avril 2027 et en novembre-décembre 2027. Du 1er mai au 31 octobre 2027 : 15,32 € les 24 h. Taxe de séjour comprise. Forfait 5 h avec services : 6 €.",
+    "status": "Aire de Paugnat ouverte, 11 places.",
     "source": "https://www.openstreetmap.org/way/450894783",
     "latitude": 45.884957,
     "longitude": 2.980367,
@@ -297,19 +301,20 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/charbonnieres-les-varennes",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/charbonnieres-les-varennes",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/charbonnieres-les-varennes",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacity": 11,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/charbonnieres-les-varennes",
-    "verificationNote": "Services OSM non reconfirmés par la fiche opérateur ; seuls les équipements explicitement vérifiés seront renseignés."
+    "verificationNote": "Services OSM non reconfirmés par la fiche opérateur ; seuls les équipements explicitement vérifiés seront renseignés.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "63",
     "name": "Aire camping-car Le Fromental",
-    "city": "Commune à confirmer",
+    "city": "Rentières",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement gratuit, limité à 48 h.",
+    "status": "Aire du Fromental, sans eau ni électricité. Travaux annoncés en 2027 par l’office de tourisme. Vérifier l’accès avant le déplacement.",
     "source": "https://www.openstreetmap.org/way/822924679",
     "latitude": 45.4259813,
     "longitude": 3.1352281,
@@ -317,18 +322,22 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "way/822924679"
+    "sourceId": "way/822924679",
+    "priceSource": "https://www.issoire-tourisme.com/camping/aire-de-stationnement-camping-car-le-fromental/",
+    "tariffSource": "https://www.issoire-tourisme.com/camping/aire-de-stationnement-camping-car-le-fromental/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "63",
     "name": "Aire de camping-car d'Aydat",
-    "city": "Commune à confirmer",
+    "city": "Aydat",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "À partir de 7 € les 24 h en période hivernale et de 13 € en période estivale, plus 0,60 € de taxe de séjour. Électricité incluse. Eau potable facturée séparément lorsqu’elle est disponible.",
+    "status": "Aire communale du lac ouverte toute l’année. Eau potable et douches indisponibles en période hivernale.",
     "source": "https://www.openstreetmap.org/way/871894747",
     "latitude": 45.6604596,
     "longitude": 2.9784362,
@@ -337,16 +346,20 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/871894747",
-    "servicesSource": "https://www.openstreetmap.org/way/871894747"
+    "servicesSource": "https://www.openstreetmap.org/way/871894747",
+    "priceSource": "https://www.aydat.net/aire-de-camping-car/",
+    "tariffSource": "https://www.aydat.net/aire-de-camping-car/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "63",
     "name": "Aire de camping-car Citadoux",
-    "city": "Commune à confirmer",
+    "city": "Vollore-Montagne",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement signalé gratuit par un annuaire. Tarif à confirmer auprès de la commune.",
+    "status": "Aire de stationnement près du plan d’eau de Vollore-Montagne, répertoriée par l’office de tourisme du Livradois-Forez.",
     "source": "https://www.openstreetmap.org/way/979425541",
     "latitude": 45.7899649,
     "longitude": 3.6829613,
@@ -354,18 +367,21 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "way/979425541"
+    "sourceId": "way/979425541",
+    "priceSource": "https://vanlaife.eu/en/places/87af4d4a-ebe3-4810-a9c7-83d003fef1c9/aire-de-camping-car-citadoux",
+    "tariffSource": "https://vanlaife.eu/en/places/87af4d4a-ebe3-4810-a9c7-83d003fef1c9/aire-de-camping-car-citadoux",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "63",
     "name": "Aire camping car Tourzel",
-    "city": "Commune à confirmer",
+    "city": "Tourzel-Ronzières",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Toilettes"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement et utilisation de la borne gratuits selon l’office de tourisme.",
+    "status": "Parking communal de Ronzières ouvert toute l’année.",
     "source": "https://www.openstreetmap.org/way/1104026545",
     "latitude": 45.5302751,
     "longitude": 3.1350437,
@@ -374,7 +390,11 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/1104026545",
-    "servicesSource": "https://www.openstreetmap.org/way/1104026545"
+    "servicesSource": "https://www.openstreetmap.org/way/1104026545",
+    "priceSource": "https://www.issoire-tourisme.com/camping/stationnement-et-borne-services-camping-car-3/",
+    "tariffSource": "https://www.issoire-tourisme.com/camping/stationnement-et-borne-services-camping-car-3/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "63",
@@ -382,7 +402,7 @@
     "city": "Châtel-Guyon",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "Tarif de l’annuaire consulté le 13/11/2026 : 13,32 € / 24 h. La page détaillée affiche 15,32 € : prix à confirmer.",
+    "price": "13,32 € les 24 h jusqu’au 31 décembre 2027, dont 1,32 € de taxe de séjour selon le barème de l’exploitant. Forfait 5 h avec services : 6 €.",
     "status": "Ouverte ; 14 places selon l’annuaire consulté le 13/11/2026. La fiche détaillée indique également que les conteneurs se trouvent à 190 m, avenue de Broqueville.",
     "source": "https://www.openstreetmap.org/way/1219087277",
     "latitude": 45.9169838877,
@@ -395,22 +415,23 @@
     "address": "Avenue de Russie, 63140 Châtel-Guyon",
     "capacity": 14,
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/ch%C3%A2tel-guyon",
-    "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/ch%C3%A2tel-guyon",
-    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/ch%C3%A2tel-guyon",
-    "priceVerifiedOn": "2026-11-13",
+    "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/chatel-guyon",
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/chatel-guyon",
+    "priceVerifiedOn": "2026-11-28",
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/puy-de-dome/ch%C3%A2tel-guyon",
-    "verificationNote": "Divergence de tarif entre l’annuaire officiel (13,32 €) et la fiche détaillée (15,32 €). Services OSM non reconfirmés."
+    "verificationNote": "Le tableau saisonnier de l’opérateur affiche 12 € hors taxe et 1,32 € de taxe de séjour par 24 h pour les périodes publiées jusqu’à fin 2027.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "63",
     "name": "Aire camping-car Clermont-Ferrand",
-    "city": "Commune à confirmer",
+    "city": "Clermont-Ferrand",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "8 € les 24 h avec eau, vidange et toilettes. Électricité : 2 € par heure. Transport en commun facturé séparément.",
+    "status": "Aire du parc-relais des Pistes. L’office de tourisme indique une ouverture du lundi au samedi de 6 h 30 à 20 h 30.",
     "source": "https://www.openstreetmap.org/way/1233446291",
     "latitude": 45.7980509,
     "longitude": 3.1128029,
@@ -419,18 +440,22 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/1233446291",
-    "servicesSource": "https://www.openstreetmap.org/way/1233446291"
+    "servicesSource": "https://www.openstreetmap.org/way/1233446291",
+    "priceSource": "https://www.clermontauvergnevolcans.com/fiches/aire-de-services-et-de-stationnement-des-pistes/",
+    "tariffSource": "https://www.clermontauvergnevolcans.com/fiches/aire-de-services-et-de-stationnement-des-pistes/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "63",
     "name": "Aire de Camping-cars Valcivières",
-    "city": "Commune à confirmer",
+    "city": "Valcivières",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement signalé gratuit et services à 2 € selon un annuaire spécialisé. Barème communal à confirmer.",
+    "status": "Aire communale sur la D106, direction col des Supeyres. La borne et le stationnement sont signalés à des endroits distincts.",
     "source": "https://www.openstreetmap.org/way/1280494976",
     "latitude": 45.5951984,
     "longitude": 3.7947819,
@@ -439,7 +464,10 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/1280494976",
-    "servicesSource": "https://www.openstreetmap.org/way/1280494976"
+    "servicesSource": "https://www.openstreetmap.org/way/1280494976",
+    "priceSource": "https://www.i-campingcar.fr/aires.php?ville=VALCIVIERES",
+    "tariffSource": "https://www.i-campingcar.fr/aires.php?ville=VALCIVIERES",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "63",
