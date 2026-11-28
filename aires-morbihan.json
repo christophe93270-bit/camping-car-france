@@ -140,7 +140,7 @@
       "Électricité",
       "Sanitaires"
     ],
-    "price": "15,40 € / 24 h (taxe de séjour incluse)",
+    "price": "15,40 € / 24 h jusqu’au 30 décembre 2026, puis 12,90 € / 24 h du 31 décembre 2026 au 31 décembre 2027, taxe de séjour comprise. Forfait 5 h affiché à 6 €.",
     "status": "Camping de Lizio — Camping de mon Village : 15 places, ouvert. L’opérateur indique l’absence d’aire de vidange ; utiliser l’aire d’étape de Lizio pour ce service. Lieu distinct de l’aire d’étape CCP de Lizio.",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/morbihan/cmv-lizio",
     "latitude": 47.8653642,
@@ -150,7 +150,10 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "node/14280282457",
-    "servicesSource": "https://www.openstreetmap.org/node/14280282457"
+    "servicesSource": "https://www.openstreetmap.org/node/14280282457",
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/morbihan/cmv-lizio",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "56",
@@ -158,8 +161,8 @@
     "city": "Quiberon",
     "type": "Aire de camping-car",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Aire de Camping-Car de Kerné confirmée par l’office de tourisme de la Baie de Quiberon. Tarif et services propres à l’aire à confirmer.",
+    "price": "11,50 € les 24 h ou 4 € les 2 h. Eau : 2 € les 80 L, selon la mairie.",
+    "status": "Aire de la Côte Sauvage, rue de Port Kerné. Accès par barrière et paiement à l’automate. Eau et vidanges. L’office de tourisme indique l’absence de branchement électrique.",
     "source": "https://www.baiedequiberon.bzh/preparer-son-sejour-en-baie-de-quiberon/ou-dormir/aires-de-camping-cars-en-baie-de-quiberon/aire-de-camping-car-de-kerne",
     "latitude": 47.4918222,
     "longitude": -3.1398963,
@@ -167,7 +170,10 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "way/242333679"
+    "sourceId": "way/242333679",
+    "priceSource": "https://www.ville-quiberon.fr/aire-de-camping-cars/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "56",
@@ -239,7 +245,7 @@
     "city": "Pénestin",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "9,60 € / 24 h (taxe de séjour incluse)",
+    "price": "9,60 € / 24 h jusqu’au 29 avril 2027, puis 10,60 € / 24 h du 30 avril au 31 décembre 2027, taxe de séjour comprise. Services à l’aire de la Salle des sports : 6 € les 5 h.",
     "status": "Aire La Source ouverte. 14 places. Site naturel protégé : pas de services sur place, sauf automate d’entrée.",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/morbihan/penestin-la-source",
     "latitude": 47.4816583,
@@ -248,7 +254,10 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "way/506237223"
+    "sourceId": "way/506237223",
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/56-morbihan/penestin-la-source?areaType=aire-etape-camping-car",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "56",
@@ -383,7 +392,7 @@
     "city": "Sarzeau",
     "type": "Aire de stationnement camping-car",
     "services": [],
-    "price": "Non confirmé",
+    "price": "Stationnement gratuit selon la mairie de Sarzeau.",
     "status": "Aire de Brillac, à côté de la mairie annexe : 7 places, sans services selon le guide touristique. Le tarif officiel ancien date de 2020 ; tarif actuel à confirmer.",
     "source": "https://www.golfedumorbihan.bzh/preparer-sejour-vannes/hebergements/accueil-camping-car/",
     "latitude": 47.5413494,
@@ -392,7 +401,10 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "way/884824005"
+    "sourceId": "way/884824005",
+    "priceSource": "https://www.sarzeau.fr/aires-de-camping-cars/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "56",
@@ -527,8 +539,8 @@
       "Électricité",
       "Vidange eaux usées"
     ],
-    "price": "Non confirmé",
-    "status": "Aire place du Général-de-Gaulle confirmée par Morbihan Tourisme : borne d’eau, électricité et vidange. Le tarif du stationnement n’est pas indiqué sur la fiche.",
+    "price": "Tarif du stationnement et de la borne camping-car à confirmer. Stationnement avec hébergement limité à 72 h par arrêté municipal.",
+    "status": "Place du Général-de-Gaulle. Eau, électricité et vidange signalées par l’office de tourisme. Le prix de 2 € pour 55 min publié par l’office concerne la recharge de véhicules électriques.",
     "source": "https://morbihan.com/sejourner/les-hebergements/campings/tous-les-campings/aire-de-camping-car-gourin-gourin-fr-4389712/",
     "latitude": 48.1414347,
     "longitude": -3.6000978,
@@ -536,7 +548,9 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "way/911549523"
+    "sourceId": "way/911549523",
+    "priceSource": "https://morbihan.com/sejourner/les-hebergements/campings/tous-les-campings/aire-de-camping-car-gourin-gourin-fr-4389712/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "56",
@@ -563,8 +577,8 @@
     "services": [
       "Électricité"
     ],
-    "price": "13,60 € / 24 h + 1,20 € de taxe de séjour",
-    "status": "Aire CAMPING-CAR PARK de Sarzeau, secteur du Roaliguen, ouverte. Tarif en vigueur à compter du 15 octobre 2026 : 13,60 € + 1,20 € de taxe par 24 h.",
+    "price": "14,80 € / 24 h jusqu’au 31 décembre 2027, dont 1,20 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
+    "status": "Aire Camping-Car Park du Roaliguen, ouverte selon l’exploitant.",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/morbihan/sarzeau?areaType=aire-etape-camping-car",
     "latitude": 47.5001711,
     "longitude": -2.7672469,
@@ -573,7 +587,10 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/972392467",
-    "servicesSource": "https://www.openstreetmap.org/way/972392467"
+    "servicesSource": "https://www.openstreetmap.org/way/972392467",
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/56-morbihan/sarzeau?areaType=aire-etape-camping-car",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "56",
@@ -583,8 +600,8 @@
     "services": [
       "Électricité"
     ],
-    "price": "16,01 € / 24 h",
-    "status": "Aire CAMPING-CAR PARK de la Salle des sports, ouverte toute l’année ; tarif actuel affiché par l’opérateur : 16,01 € / 24 h.",
+    "price": "16,01 € / 24 h jusqu’au 31 décembre 2027, dont 1,20 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
+    "status": "Aire Camping-Car Park de la Salle des sports, ouverte toute l’année.",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/morbihan/penestin-salle-des-sports?areaType=stopover-site-motorhome",
     "latitude": 47.479214,
     "longitude": -2.4800645,
@@ -593,7 +610,10 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/975761551",
-    "servicesSource": "https://www.openstreetmap.org/way/975761551"
+    "servicesSource": "https://www.openstreetmap.org/way/975761551",
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/morbihan/penestin-salle-des-sports?areaType=stopover-site-motorhome",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "56",
@@ -828,8 +848,8 @@
       "Électricité",
       "Sanitaires"
     ],
-    "price": "14,40 € / 24 h (tarif actuellement affiché, taxe de séjour incluse)",
-    "status": "Camping de mon Village CCP d’Évellys, 18 places, ouvert, près de la base de loisirs de Coëtdan et du plan d’eau de Naizin. Tarif opérateur affiché actuellement : 14,40 € / 24 h.",
+    "price": "12,40 € / 24 h jusqu’au 31 décembre 2027, dont 0,40 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
+    "status": "Camping de mon Village d’Évellys, 18 places, près de la base de loisirs de Coëtdan et du plan d’eau de Naizin.",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/morbihan/evellys?areaType=camping",
     "latitude": 47.9938689,
     "longitude": -2.8274077,
@@ -838,7 +858,10 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/1285790941",
-    "servicesSource": "https://www.openstreetmap.org/way/1285790941"
+    "servicesSource": "https://www.openstreetmap.org/way/1285790941",
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/morbihan/evellys?areaType=camping",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "56",
@@ -1006,13 +1029,16 @@
     "city": "Grand-Champ",
     "type": "Camping de mon Village CAMPING-CAR PARK",
     "services": [],
-    "price": "12,06 € / 24 h (taxe de séjour incluse)",
-    "status": "Camping de mon Village CAMPING-CAR PARK de Grand-Champ, ouvert ; 45 places. Tarif affiché par l’opérateur le 13/11/2026.",
+    "price": "12,06 € / 24 h jusqu’au 31 décembre 2027, dont 0,40 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
+    "status": "Camping de mon Village de Grand-Champ, 45 places.",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/morbihan/grand-champ-golfe-du-morbihan?areaType=camping",
     "latitude": 47.75909,
     "longitude": -2.854501,
     "gpsSource": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/morbihan/grand-champ-golfe-du-morbihan?areaType=camping",
-    "importReview": "Fiche opérateur vérifiée le 13/11/2026"
+    "importReview": "Fiche opérateur vérifiée le 13/11/2026",
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/morbihan/grand-champ-golfe-du-morbihan?areaType=camping",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "56",
@@ -1076,13 +1102,15 @@
     "city": "Larmor-Plage",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "15,20 € / 24 h (tarif affiché par l’annuaire départemental le 13/11/2026)",
-    "status": "Aire d’étape CAMPING-CAR PARK, distincte du Parking des Pins municipal. 22 places. Le tarif affiché peut varier selon la saison ; à revérifier à la date du séjour.",
+    "price": "15,20 € / 24 h jusqu’au 31 décembre 2026, taxe comprise. Base 2027 : 14 € / 24 h, taxe de séjour à confirmer. Forfait 5 h avec services : 6 €.",
+    "status": "Aire Camping-Car Park de la rue de Quéhello, 22 places. Le Parking des Pins dispose de sa propre fiche.",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/morbihan/larmor-plage?areaType=aire-etape-camping-car",
     "latitude": 47.7094,
     "longitude": -3.392212,
     "gpsSource": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/morbihan/larmor-plage?areaType=aire-etape-camping-car",
-    "importReview": "Fiche opérateur vérifiée le 13/11/2026"
+    "importReview": "Fiche opérateur vérifiée le 13/11/2026",
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/bretagne/morbihan/larmor-plage",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "56",
