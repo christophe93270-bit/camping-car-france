@@ -7,8 +7,8 @@
     "services": [
       "Stationnement (4 places)"
     ],
-    "price": "Non confirmé",
-    "status": "Aire proche du centre-ville, 4 emplacements selon Moselle Attractivité.",
+    "price": "Tarif du stationnement à confirmer auprès de la mairie.",
+    "status": "Aire proche du centre-ville, quatre emplacements selon Moselle Attractivité.",
     "source": "https://www.openstreetmap.org/node/12151458473",
     "latitude": 48.7654962,
     "longitude": 7.2595771,
@@ -19,7 +19,10 @@
     "sourceId": "node/12151458473",
     "servicesSource": "https://www.openstreetmap.org/node/12151458473",
     "address": "Rue du Commandant Taillant, derrière la caserne Lobau, 57370 Phalsbourg",
-    "sourceOfficial": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f847000033_aire-de-camping-cars-phalsbourg"
+    "sourceOfficial": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f847000033_aire-de-camping-cars-phalsbourg",
+    "priceSource": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f847000033_aire-de-camping-cars-phalsbourg",
+    "verificationSource": "https://www.phalsbourg.com/Vie-pratique/Aire-camping-car.html",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "57",
@@ -33,8 +36,8 @@
       "Vidange eaux grises",
       "Vidange eaux noires"
     ],
-    "price": "Du 01/10 au 31/12/2026 : 11,65 € /24 h + taxe de séjour 0,82 € = 12,47 € /24 h selon grille exploitant ; bandeau affichant 15,12 € /24 h : divergence interne, vérifier à la borne. 5 h + services : 6 €.",
-    "status": "Aire CAMPING-CAR PARK de 25 places, ouverte. Attention : texte descriptif Moselle Attractivité mentionne 10 places mais tableau de capacité indique 25 ; exploitant confirme 25. Électricité 6 A, eau, vidange.",
+    "price": "12,47 € / 24 h jusqu’au 31 décembre 2026, puis 12,02 € / 24 h en 2027, taxe de séjour de 0,82 € comprise. Forfait 5 h avec services : 6 €.",
+    "status": "Aire Camping-Car Park de 25 places, ouverte selon l’exploitant. Eau, vidange et électricité 6 A.",
     "source": "https://www.openstreetmap.org/way/498034557",
     "latitude": 49.10204,
     "longitude": 7.07672,
@@ -49,7 +52,9 @@
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/moselle/sarreguemines?areaType=aire-etape-camping-car",
     "relatedOfficialSources": [
       "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f947001092_aire-de-camping-cars-de-sarreguemines-sarreguemines"
-    ]
+    ],
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "57",
@@ -64,7 +69,7 @@
       "Vidange eaux noires",
       "Éclairage public"
     ],
-    "price": "Eau 2 € ; électricité 2 € (Moselle Attractivité). Stationnement non précisé.",
+    "price": "Stationnement signalé gratuit par i-Camping Car. Eau : 2 €. Électricité : 2 € selon Moselle Attractivité.",
     "status": "5 emplacements stabilisés et semi-ombragés au parking de la Citadelle ; borne d'eau potable, électricité, vidange eaux grises et noires.",
     "source": "https://www.openstreetmap.org/way/499069684",
     "latitude": 49.054459,
@@ -77,7 +82,9 @@
     "servicesSource": "https://www.openstreetmap.org/way/499069684",
     "address": "Parking de la Citadelle, rue Bombelles, 57230 Bitche",
     "sourceOfficial": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f853141521_aire-de-service-camping-car-de-la-citadelle-bitche",
-    "priceSource": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f853141521_aire-de-service-camping-car-de-la-citadelle-bitche"
+    "priceSource": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f853141521_aire-de-service-camping-car-de-la-citadelle-bitche",
+    "verificationSource": "https://www.i-campingcar.fr/aires.php?ville=BITCHE",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "57",
@@ -90,7 +97,7 @@
       "Vidange WC chimiques (borne saisonnière)",
       "Électricité (borne saisonnière)"
     ],
-    "price": "Stationnement gratuit sans limite de durée selon Moselle Attractivité ; borne de services saisonnière du 1er avril au 30 septembre.",
+    "price": "Stationnement gratuit, sans durée maximale indiquée par les offices de tourisme. Borne de services du 1er avril au 30 septembre. Tarif éventuel des services à vérifier.",
     "status": "Aire à l'entrée du village. La fiche touristique affiche une capacité de 220 places, chiffre probablement relatif au parking communautaire entier et non aux seules places camping-car : ne pas l'utiliser comme capacité dédiée sans confirmation.",
     "source": "https://www.openstreetmap.org/way/503250944",
     "latitude": 49.4673013,
@@ -101,7 +108,10 @@
     "importReview": "À contrôler avant déplacement | 18/10/2026 : recoupement avec Moselle Attractivité ; conditions à revérifier avant déplacement.",
     "sourceId": "way/503250944",
     "address": "Parking communautaire, route de Thionville, 57570 Rodemack",
-    "sourceOfficial": "https://www.mosl.fr/fr/decouvrir-la-moselle/experiences/moselle-nord/trouvez-lhebergement-ideal-pour-votre-sejour-en-moselle-nord/f1371000619_aire-de-camping-cars-rodemack"
+    "sourceOfficial": "https://www.mosl.fr/fr/decouvrir-la-moselle/experiences/moselle-nord/trouvez-lhebergement-ideal-pour-votre-sejour-en-moselle-nord/f1371000619_aire-de-camping-cars-rodemack",
+    "priceSource": "https://www.mosl.fr/fr/decouvrir-la-moselle/experiences/moselle-nord/trouvez-lhebergement-ideal-pour-votre-sejour-en-moselle-nord/f1371000619_aire-de-camping-cars-rodemack",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "57",
@@ -138,7 +148,7 @@
       "Vidange eaux noires",
       "Wi-Fi"
     ],
-    "price": "13,10 € / nuit selon Moselle Attractivité ; 6 € stationnement à la journée. Vérifier prix actuel à la borne.",
+    "price": "13,60 € / 24 h jusqu’au 31 décembre 2026, puis 14,80 € / 24 h en 2027, taxe de séjour de 1,10 € comprise. Forfait 5 h avec services : 6 €.",
     "status": "Aire CAMPING-CAR PARK de 12 places à l'entrée de la forêt d'Oderfang, accès 24 h/24 et 7 j/7, réservation et accès automatisés.",
     "source": "https://www.openstreetmap.org/way/551325593",
     "latitude": 49.1162485,
@@ -151,7 +161,9 @@
     "servicesSource": "https://www.openstreetmap.org/way/551325593",
     "address": "Rue de l'Ermitage, 57500 Saint-Avold",
     "sourceOfficial": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f892145993_aire-de-camping-car-de-saint-avold-saint-avold?id_fiche=42000001",
-    "priceSource": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f892145993_aire-de-camping-car-de-saint-avold-saint-avold?id_fiche=42000001"
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/moselle/saint-avold",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "57",
@@ -165,8 +177,8 @@
       "Sanitaires payants à proximité",
       "Douches payantes à proximité"
     ],
-    "price": "9 € / nuit selon Moselle Attractivité ; vérifier suppléments électricité et sanitaires.",
-    "status": "Aire au port de plaisance, 4 places avec ou sans électricité. Enregistrement auprès du capitaine du port entre 18 h et 19 h 30 ; arrivée possible jusqu'à 19 h 30. Sanitaires et douche payants à proximité.",
+    "price": "9 € la nuit par camping-car selon Moselle Attractivité. Suppléments éventuels à vérifier auprès du capitaine du port.",
+    "status": "Quatre places au port de plaisance. Arrivée jusqu’à 19 h 30 et enregistrement auprès du capitaine entre 18 h et 19 h 30.",
     "source": "https://www.openstreetmap.org/way/575114553",
     "latitude": 48.8653325,
     "longitude": 6.9365558,
@@ -178,7 +190,9 @@
     "servicesSource": "https://www.openstreetmap.org/way/575114553",
     "address": "Rue du Port, 57930 Mittersheim",
     "sourceOfficial": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f848151798_aire-de-camping-cars-au-port-de-plaisance-mittersheim",
-    "priceSource": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f848151798_aire-de-camping-cars-au-port-de-plaisance-mittersheim"
+    "priceSource": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f848151798_aire-de-camping-cars-au-port-de-plaisance-mittersheim",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "57",
@@ -193,7 +207,7 @@
       "Vidange eaux noires",
       "Wi-Fi gratuit"
     ],
-    "price": "Tarif dynamique à vérifier auprès de CAMPING-CAR PARK ; ne pas figer le prix du bandeau.",
+    "price": "16,02 € / 24 h jusqu’au 31 décembre 2027, dont 1,22 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Aire CAMPING-CAR PARK de 32 places, ouverte 24 h/24 et 7 j/7. Coupure de l'eau lorsque la température est négative selon Moselle Attractivité.",
     "source": "https://www.openstreetmap.org/way/932792864",
     "latitude": 49.2482054,
@@ -205,7 +219,10 @@
     "sourceId": "way/932792864",
     "servicesSource": "https://www.openstreetmap.org/way/932792864",
     "address": "2 rue de l'Europe, Cité des Loisirs, 57360 Amnéville",
-    "sourceOfficial": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f1368001391_aire-de-services-camping-cars-park-amneville-les-thermes"
+    "sourceOfficial": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f1368001391_aire-de-services-camping-cars-park-amneville-les-thermes",
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/moselle/amneville",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "57",
@@ -220,8 +237,8 @@
       "Vidange eaux noires",
       "Éclairage public"
     ],
-    "price": "Eau 2 € ; électricité 3 € selon Moselle Attractivité. Stationnement non précisé.",
-    "status": "Aire de 8 places au bord de l'eau, eau, électricité et vidange. Les horaires affichés par l'office de tourisme sont variables : vérifier l'accès sur place ou en mairie.",
+    "price": "Eau : 2 €. Électricité : 3 € selon Moselle Attractivité. Tarif de stationnement à confirmer.",
+    "status": "Huit places au bord de l’eau. Eau, électricité et vidange indiquées par Moselle Attractivité.",
     "source": "https://www.openstreetmap.org/way/1147704615",
     "latitude": 49.0678388,
     "longitude": 6.8771462,
@@ -233,7 +250,8 @@
     "servicesSource": "https://www.openstreetmap.org/way/1147704615",
     "address": "Rue du Bourg, 57510 Hoste",
     "sourceOfficial": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f844001089_aire-de-camping-cars-de-hoste-hoste",
-    "priceSource": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f844001089_aire-de-camping-cars-de-hoste-hoste"
+    "priceSource": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f844001089_aire-de-camping-cars-de-hoste-hoste",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "57",
@@ -243,8 +261,8 @@
     "services": [
       "Stationnement gratuit (10 places)"
     ],
-    "price": "Stationnement gratuit.",
-    "status": "10 places gratuites, sans borne de services ni vidange actuellement selon Moselle Attractivité.",
+    "price": "Stationnement gratuit selon Moselle Attractivité.",
+    "status": "Dix places accessibles depuis l’avenue du Général-de-Gaulle, direction zone de loisirs. Aucune borne de service ni vidange disponible selon Moselle Attractivité.",
     "source": "https://www.openstreetmap.org/way/1213413944",
     "latitude": 48.7225978,
     "longitude": 7.0372675,
@@ -255,7 +273,9 @@
     "sourceId": "way/1213413944",
     "address": "Zone de loisirs, rue du Tennis, 57400 Sarrebourg",
     "sourceOfficial": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f848147013_aire-d-accueil-camping-cars-sarrebourg",
-    "priceSource": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f848147013_aire-d-accueil-camping-cars-sarrebourg"
+    "priceSource": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f848147013_aire-d-accueil-camping-cars-sarrebourg",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "57",
@@ -268,8 +288,8 @@
       "Eau potable (temporairement indisponible)",
       "Vidange (temporairement indisponible)"
     ],
-    "price": "Eau 2 € (actuellement indisponible) ; électricité 3 € selon Moselle Attractivité.",
-    "status": "6 places. Incident technique signalé par Moselle Attractivité en octobre 2026 : eau et vidange indisponibles, électricité et vente de jetons opérationnelles. Horaires de la fiche touristique variables selon le jour : vérifier avant visite.",
+    "price": "Électricité : 3 €. Eau : 2 € d’après le barème, sous réserve de remise en service de la borne. Tarif du stationnement à confirmer.",
+    "status": "Six places. Moselle Attractivité signale une panne touchant l’eau et la vidange. Borne électrique et achat de jetons annoncés opérationnels.",
     "source": "https://www.openstreetmap.org/way/1280899809",
     "latitude": 49.1248383,
     "longitude": 6.7792982,
@@ -281,6 +301,7 @@
     "servicesSource": "https://www.openstreetmap.org/way/1280899809",
     "address": "Rue du Stade, 57470 Hombourg-Haut",
     "sourceOfficial": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f844000500_aire-de-camping-cars-de-hombourg-haut-hombourg-haut",
-    "priceSource": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f844000500_aire-de-camping-cars-de-hombourg-haut-hombourg-haut"
+    "priceSource": "https://www.mosl.fr/fr/decouvrir-la-moselle/destination/dormir/f844000500_aire-de-camping-cars-de-hombourg-haut-hombourg-haut",
+    "priceCheckedAt": "2026-11-28"
   }
 ]
