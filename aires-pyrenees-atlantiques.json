@@ -2,13 +2,13 @@
   {
     "department": "64",
     "name": "Aire de camping-cars de la Ferme Agerria",
-    "city": "Saint-Martin-d'Arberoue",
+    "city": "Saint-Martin-d’Arberoue",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement gratuit selon le barème 2026 de Tourisme 64. Prix des services à confirmer.",
+    "status": "Aire à la ferme Agerria, avec eau, vidange et branchement électrique annoncés.",
     "source": "https://www.openstreetmap.org/node/7803967951",
     "latitude": 43.3366556,
     "longitude": -1.1952626,
@@ -17,16 +17,20 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "node/7803967951",
-    "servicesSource": "https://www.openstreetmap.org/node/7803967951"
+    "servicesSource": "https://www.openstreetmap.org/node/7803967951",
+    "priceSource": "https://www.tourisme64.com/hebergements/aire-de-camping-car/saint-martin-darberoue/ACCAMAQU064V59U6V4-aire-de-camping-car-de-la-ferme-agerria/",
+    "tariffSource": "https://www.tourisme64.com/hebergements/aire-de-camping-car/saint-martin-darberoue/ACCAMAQU064V59U6V4-aire-de-camping-car-de-la-ferme-agerria/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "64",
     "name": "Aire de stationnement de Sauveterre-de-Béarn",
-    "city": "Commune à confirmer",
+    "city": "Sauveterre-de-Béarn",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement gratuit selon Tourisme 64. Eau et vidange gratuites selon la commune.",
+    "status": "Six emplacements le long du grand fronton, avenue Jean-Récapet.",
     "source": "https://www.openstreetmap.org/node/8222878357",
     "latitude": 43.4008791,
     "longitude": -0.9418255,
@@ -34,7 +38,12 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "node/8222878357"
+    "sourceId": "node/8222878357",
+    "priceSource": "https://www.tourisme64.com/hebergements/aire-de-camping-car/sauveterre-de-bearn/ACCAMAQU0640000R-aire-de-stationnement-de-sauveterre-de-bearn/",
+    "tariffSource": "https://www.tourisme64.com/hebergements/aire-de-camping-car/sauveterre-de-bearn/ACCAMAQU0640000R-aire-de-stationnement-de-sauveterre-de-bearn/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28",
+    "verificationNote": "La commune confirme la gratuité de l’eau et de la vidange : https://www.sauveterre-de-bearn.fr/tourisme-et-patrimoine/hebergement-restauration-commerces/"
   },
   {
     "department": "64",
@@ -42,8 +51,8 @@
     "city": "Idaux-Mendy",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement gratuit selon l’office de tourisme du Pays Basque.",
+    "status": "Aire privée à la ferme Aitxinea. L’office de tourisme indique 12 places et l’adhésion au réseau France Passion.",
     "source": "https://www.openstreetmap.org/node/11013912641",
     "latitude": 43.1799436,
     "longitude": -0.9159578,
@@ -51,16 +60,20 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "node/11013912641"
+    "sourceId": "node/11013912641",
+    "priceSource": "https://www.en-pays-basque.fr/sit/aire-de-stationnement-ferme-aitxinea/",
+    "tariffSource": "https://www.en-pays-basque.fr/sit/aire-de-stationnement-ferme-aitxinea/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "64",
     "name": "Aire de stationnement de Saint-Palais",
-    "city": "Commune à confirmer",
+    "city": "Saint-Palais",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement gratuit de jour comme de nuit selon la mairie. Tarif de la borne à confirmer.",
+    "status": "Stationnement sur le parking de la salle Airetik. Borne derrière le marché couvert, inaccessible le vendredi matin selon l’office de tourisme.",
     "source": "https://www.openstreetmap.org/node/12099384088",
     "latitude": 43.3305989,
     "longitude": -1.0301346,
@@ -68,18 +81,22 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "node/12099384088"
+    "sourceId": "node/12099384088",
+    "priceSource": "https://www.saint-palais.fr/saint-palais/localisation-geographique/",
+    "tariffSource": "https://www.saint-palais.fr/saint-palais/localisation-geographique/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "64",
     "name": "Aire de camping-car de Garlin",
-    "city": "Commune à confirmer",
+    "city": "Garlin",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement gratuit selon le barème 2026 de Tourisme 64.",
+    "status": "Aire de camping-car à Garlin, répertoriée par Tourisme 64.",
     "source": "https://www.openstreetmap.org/node/12099501272",
     "latitude": 43.5589823,
     "longitude": -0.2738529,
@@ -88,18 +105,22 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "node/12099501272",
-    "servicesSource": "https://www.openstreetmap.org/node/12099501272"
+    "servicesSource": "https://www.openstreetmap.org/node/12099501272",
+    "priceSource": "https://www.tourisme64.com/hebergements/aire-de-camping-car/garlin/ACCAMAQU064V500ZFD-aire-de-pour-camping-car-de-garlin/",
+    "tariffSource": "https://www.tourisme64.com/hebergements/aire-de-camping-car/garlin/ACCAMAQU064V500ZFD-aire-de-pour-camping-car-de-garlin/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "64",
     "name": "Aire de camping-cars d'Arzacq-Arraziguet",
-    "city": "Commune à confirmer",
+    "city": "Arzacq-Arraziguet",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Toilettes"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement et services gratuits selon le barème 2026 de l’office de tourisme.",
+    "status": "Aire de camping-cars place du Marcadieu.",
     "source": "https://www.openstreetmap.org/node/12228151107",
     "latitude": 43.5346252,
     "longitude": -0.409926,
@@ -108,18 +129,22 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "node/12228151107",
-    "servicesSource": "https://www.openstreetmap.org/node/12228151107"
+    "servicesSource": "https://www.openstreetmap.org/node/12228151107",
+    "priceSource": "https://www.bearnmadiran-tourisme.fr/sejourner/hebergements/aires-de-camping-car/arzacq-arraziguet/ACCAMAQU0640000D-aire-de-camping-cars-darzacq-arraziguet/",
+    "tariffSource": "https://www.bearnmadiran-tourisme.fr/sejourner/hebergements/aires-de-camping-car/arzacq-arraziguet/ACCAMAQU0640000D-aire-de-camping-cars-darzacq-arraziguet/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "64",
     "name": "Aire de camping-car de Montfort",
-    "city": "Commune à confirmer",
+    "city": "Montfort",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Tarif de cette fiche à confirmer. L’office de tourisme renvoie à l’aire CAMPING-CAR PARK de Montfort.",
+    "status": "Doublon probable de l’aire CAMPING-CAR PARK de Montfort. Les deux points cartographiques sont distincts.",
     "source": "https://www.openstreetmap.org/node/12246291686",
     "latitude": 43.3713457,
     "longitude": -0.8424684,
@@ -128,7 +153,11 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "node/12246291686",
-    "servicesSource": "https://www.openstreetmap.org/node/12246291686"
+    "servicesSource": "https://www.openstreetmap.org/node/12246291686",
+    "priceSource": "https://www.tourisme64.com/hebergements/aire-de-camping-car/montfort/ACCAMAQU064V5BIYFT-aire-de-camping-car-de-montfort/",
+    "tariffSource": "https://www.tourisme64.com/hebergements/aire-de-camping-car/montfort/ACCAMAQU064V5BIYFT-aire-de-camping-car-de-montfort/",
+    "priceCheckedAt": "2026-11-28",
+    "verificationNote": "Le point de Tourisme 64 est proche du point OSM de cette fiche, tandis que les coordonnées de l’opérateur sont à environ 270 m. La fiche touristique et celle de l’opérateur renvoient toutes deux au 2 bis D936. Confirmer sur place s’il existe deux espaces distincts avant fusion."
   },
   {
     "department": "64",
@@ -136,8 +165,8 @@
     "city": "Hendaye",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "12,00 € / 24 h ; taxe de séjour 0,00 € (fiche détaillée consultée le 13/11/2026).",
-    "status": "Statut à confirmer : l’annuaire départemental indique « temporairement fermée » et 0/0 place ; la fiche détaillée et la sélection « Camping-Car à l’École » indiquent « ouverte », 10/10 places. Accès limité aux week-ends, jours fériés et vacances scolaires ; réservation obligatoire.",
+    "price": "12 € les 24 h jusqu’au 31 décembre 2027. Taxe de séjour et frais de réservation : 0 € selon l’opérateur.",
+    "status": "École de Hendaye Ville, sans services. Réservation obligatoire pour les vacances scolaires, les jours fériés et les week-ends du vendredi 18 h au dimanche 18 h. Vérifier la disponibilité pour la date choisie.",
     "source": "https://www.openstreetmap.org/node/14277549946",
     "latitude": 43.356273,
     "longitude": -1.775037,
@@ -149,16 +178,17 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/nouvelle-aquitaine/pyrenees-atlantiques/hendaye-ville",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/nouvelle-aquitaine/pyrenees-atlantiques/hendaye-ville",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/nouvelle-aquitaine/pyrenees-atlantiques/hendaye-ville",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacity": 10,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/nouvelle-aquitaine/pyrenees-atlantiques/hendaye-ville",
     "address": "1 rue de la Libération, 64700 Hendaye",
-    "verificationNote": "L’annuaire départemental affiche une fermeture temporaire et 0/0 place ; la fiche détaillée et la sélection officielle dédiée à « Camping-Car à l’École » indiquent l’aire ouverte et 10/10 places. L’accès est réservé aux week-ends, jours fériés et vacances scolaires, avec réservation obligatoire. Aucun service n’est annoncé par l’opérateur."
+    "verificationNote": "La fiche opérateur confirme le barème et les créneaux d’accès. La disponibilité pour une date précise reste à vérifier via la réservation.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "64",
     "name": "Aire Camping-cars Plateau de Lhers",
-    "city": "Commune à confirmer",
+    "city": "Accous",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Douches",
@@ -166,8 +196,8 @@
       "Toilettes",
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Barème 2026 pour deux personnes : 11 € la nuit sans électricité, 16 € avec électricité. Personne supplémentaire : 3,50 €. Tarif 2027 à confirmer.",
+    "status": "Aire du plateau de Lhers, commune d’Accous.",
     "source": "https://www.openstreetmap.org/way/66897750",
     "latitude": 42.9101428,
     "longitude": -0.6190606,
@@ -176,7 +206,11 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/66897750",
-    "servicesSource": "https://www.openstreetmap.org/way/66897750"
+    "servicesSource": "https://www.openstreetmap.org/way/66897750",
+    "priceSource": "https://www.tourisme64.com/hebergements/aire-de-camping-car/accous/ACCAMAQU0640001J-aire-de-camping-cars-de-lhers/",
+    "tariffSource": "https://www.tourisme64.com/hebergements/aire-de-camping-car/accous/ACCAMAQU0640001J-aire-de-camping-cars-de-lhers/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "64",
@@ -184,7 +218,7 @@
     "city": "Saint-Pée-sur-Nivelle",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "13,72 € / 24 h (dont 1,72 € de taxe de séjour ; tarif affiché le 13/11/2026).",
+    "price": "13,72 € les 24 h jusqu’au 31 décembre 2027, dont 1,72 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Ouverte ; 47 places annoncées.",
     "source": "https://www.openstreetmap.org/way/67174963",
     "latitude": 43.349458,
@@ -196,13 +230,14 @@
     "sourceId": "way/67174963",
     "servicesSource": "https://www.openstreetmap.org/way/67174963",
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/nouvelle-aquitaine/pyrenees-atlantiques/saint-pee-sur-nivelle",
-    "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/nouvelle-aquitaine/pyrenees-atlantiques",
+    "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/nouvelle-aquitaine/pyrenees-atlantiques/saint-pee-sur-nivelle",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/nouvelle-aquitaine/pyrenees-atlantiques/saint-pee-sur-nivelle",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacity": 47,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/nouvelle-aquitaine/pyrenees-atlantiques/saint-pee-sur-nivelle",
     "address": "16 promenade du Parlement de Navarre, 64310 Saint-Pée-sur-Nivelle",
-    "verificationNote": "Fiche OSM rapprochée du site officiel (environ 110 m d’écart)."
+    "verificationNote": "Fiche OSM rapprochée du site officiel (environ 110 m d’écart).",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "64",
