@@ -23,7 +23,10 @@
     "cityVerificationNote": "Aire de la rue de la Fontaine Blanche, commune de Plougastel-Daoulas.",
     "priceSource": "https://www.camping-car.com/aires/21476-aire-communale/",
     "priceVerifiedOn": "2026-11-11",
-    "priceNote": "La source indique des tarifs non connus et date les données tarifaires de 2020 ; confirmer auprès de la mairie."
+    "priceNote": "L’annuaire spécialisé indique dix places et une saison de services du 15 mai au 15 octobre. Tarif du stationnement et de la borne à confirmer.",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.camping-car.com/aires/21476-aire-communale/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "29",
@@ -84,11 +87,11 @@
     "city": "Plourin-lès-Morlaix",
     "type": "Aire de camping-car et de services",
     "services": [
-      "Eau potable",
-      "Vidange eaux usées"
+      "Eau",
+      "Vidange"
     ],
-    "price": "Non confirmé",
-    "status": "Aire de 6 emplacements avec point d’eau et zone de vidange ; aucun tarif publié sur la fiche de Morlaix Communauté.",
+    "price": "Gratuit",
+    "status": "Six places au bourg, aire ouverte toute l’année.",
     "source": "https://www.openstreetmap.org/node/12098289618",
     "latitude": 48.5827678,
     "longitude": -3.828338,
@@ -97,11 +100,14 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Lot 370 (11/11/2026) : correction de la commune : l’aire située rue Penn Ar Roz est à Plourin-lès-Morlaix, pas dans la commune de Morlaix.",
     "sourceId": "node/12098289618",
-    "servicesSource": "https://www.openstreetmap.org/node/12098289618",
+    "servicesSource": "https://www.baiedemorlaix.bzh/aire-camping-car/aire-de-stationnement-et-de-service-de-plourin-les-morlaix/",
     "cityVerificationNote": "Adresse officielle : rue Penn Ar Roz, 29600 Plourin-lès-Morlaix.",
-    "priceSource": "https://www.morlaix-communaute.bzh/annuaires/annuaire-des-equipements/equipement/aire-de-camping-cars",
-    "priceVerifiedOn": "2026-11-11",
-    "priceNote": "La source communautaire décrit les équipements et l’adresse, sans prix indiqué."
+    "priceSource": "https://www.baiedemorlaix.bzh/aire-camping-car/aire-de-stationnement-et-de-service-de-plourin-les-morlaix/",
+    "priceVerifiedOn": "2026-11-28",
+    "priceNote": "L’office de tourisme indique six places et une borne d’eau et de vidange, avec ouverture toute l’année et gratuité.",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.baiedemorlaix.bzh/aire-camping-car/aire-de-stationnement-et-de-service-de-plourin-les-morlaix/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "29",
@@ -179,7 +185,10 @@
     "cityVerificationNote": "Commune déduite du nom ou de la localisation de l'aire ; à revérifier si nécessaire.",
     "priceSource": "https://www.deconcarneauapontaven.com/informations/les-aires-de-camping-cars/",
     "priceVerifiedOn": "2026-11-11",
-    "priceNote": "Information publiée dans le guide 2026 de l’office de tourisme Concarneau–Pont-Aven."
+    "priceNote": "La page actuelle de l’office de tourisme affiche 7 € la nuit du 1er avril au 30 septembre, de 20 h à 8 h, taxe comprise. Limite de 48 h. Borne par carte bancaire, montant non publié.",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.deconcarneauapontaven.com/informations/les-aires-de-camping-cars/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "29",
@@ -279,7 +288,11 @@
     "importReview": "Lot 371 (11/11/2026) : fiche OSM localisée dans le camping municipal de Portez ; ne pas la classer comme aire CCP. Tarif non confirmé.",
     "sourceId": "way/232249635",
     "servicesSource": "https://www.openstreetmap.org/way/232249635",
-    "priceVerifiedOn": "2026-11-11"
+    "priceVerifiedOn": "2026-11-11",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.lecampeur.fr/aire/aire-de-camping-car-camping-attenant-locmaria-plouzane-ph5wc4",
+    "priceNote": "Un annuaire indique une gratuité hors saison et un tarif de 4 à 6,50 € en saison. Tarif municipal et dates d’application à confirmer pour le parking situé en contrebas du camping.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "29",
@@ -289,7 +302,7 @@
     "services": [
       "Électricité"
     ],
-    "price": "Tarifs publiés pour 2024 (non confirmés en 2026) : 14 € /24 h du 1er mai au 30 septembre ; 11 € /24 h du 1er octobre au 30 avril",
+    "price": "Tarifs 2026 : 11 € / 24 h d’octobre à avril, 14 € / 24 h de mai à septembre. Services et stationnement de moins de 3 h : 8 €.",
     "status": "Aire saisonnière ; tarifs officiels consultés datés de 2024, à confirmer pour 2026.",
     "source": "https://www.openstreetmap.org/way/245105867",
     "latitude": 48.5655666,
@@ -300,9 +313,12 @@
     "importReview": "Lot 371 (11/11/2026) : commune corrigée : Ploudalmézeau. Ancien tarif officiel 2024 : 14 € /24 h du 1er mai au 30 septembre, 11 € /24 h du 1er octobre au 30 avril ; non confirmé en 2026.",
     "sourceId": "way/245105867",
     "servicesSource": "https://www.openstreetmap.org/way/245105867",
-    "priceSource": "https://iroise.prep.faire-savoir.eu/sorganiser/dormir-en-iroise/aires-de-camping-cars/",
-    "priceVerifiedOn": "2026-11-11",
-    "priceNote": "Le tarif publié est daté de 2024 ; vérifier les prix actuels auprès de l’office de tourisme ou de la commune."
+    "priceSource": "https://data.megalis.bretagne.bzh/OpenData/212901789/Deliberation/2025/984894/9a2ebec33ffa951132eb62461499bea0b36217395e003942ee1e6ff0c98910aa.pdf",
+    "priceVerifiedOn": "2026-11-28",
+    "priceNote": "Grille municipale 2026 : 11 € en basse saison et 14 € en haute saison. Forfait services pour moins de 3 h : 8 €.",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://data.megalis.bretagne.bzh/OpenData/212901789/Deliberation/2025/984894/9a2ebec33ffa951132eb62461499bea0b36217395e003942ee1e6ff0c98910aa.pdf",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "29",
@@ -327,7 +343,10 @@
     "cityVerificationNote": "Commune déduite du nom ou de la localisation de l'aire ; à revérifier si nécessaire.",
     "priceSource": "https://plogoff.fr/tourisme/camping-car/",
     "priceVerifiedOn": "2026-11-11",
-    "priceNote": "La commune indique de se renseigner en mairie pour les prix."
+    "priceNote": "Campercontact signale un stationnement gratuit au point cartographié. La mairie publie des coordonnées différentes pour son aire municipale. Correspondance et conditions locales à confirmer.",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.campercontact.com/fr/france/bretagne/quimper/3477/aire-de-camping-car",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "29",
@@ -361,8 +380,8 @@
     "city": "Penmarc’h",
     "type": "Aire municipale de stationnement camping-car",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Aire de stationnement d’environ 42 places, sur sol gravillonné ; pas d’eau ni d’électricité. Tarif non confirmé.",
+    "price": "5,50 € / nuit du 1er avril au 30 septembre. Stationnement de jour gratuit jusqu’à 19 h.",
+    "status": "42 places, aire ouverte toute l’année, sans eau ni électricité.",
     "source": "https://www.openstreetmap.org/way/256449314",
     "latitude": 47.8239121,
     "longitude": -4.3713112,
@@ -371,10 +390,14 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Lot 371 (11/11/2026) : commune corrigée : Penmarc’h ; capacité 42 places, sans eau ni électricité. Tarif non confirmé.",
     "sourceId": "way/256449314",
-    "priceSource": "https://www.penmarch.fr/wp-content/uploads/2021/05/Aires-de-stationnement-et-de-vidange-camping-cars.pdf",
-    "priceVerifiedOn": "2026-11-11",
-    "priceNote": "Le document municipal indique capacité et absence de services, sans publier de tarif.",
-    "cityVerificationNote": "Route du Viben, commune de Penmarc’h."
+    "priceSource": "https://www.destination-paysbigouden.com/sejourner/ou-dormir/campings/aire-de-stationnement-rue-du-viben-penmarch-fr-5426792/",
+    "priceVerifiedOn": "2026-11-28",
+    "priceNote": "Stationnement de jour gratuit jusqu’à 19 h. Paiement de la nuitée à l’agent municipal en espèces ou par chèque. Séjour limité à 48 h.",
+    "cityVerificationNote": "Route du Viben, commune de Penmarc’h.",
+    "address": "Rue du Viben, 29760 Penmarc’h",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.destination-paysbigouden.com/sejourner/ou-dormir/campings/aire-de-stationnement-rue-du-viben-penmarch-fr-5426792/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "29",
@@ -432,11 +455,11 @@
     "city": "Santec",
     "type": "Aire de services et de stationnement privée",
     "services": [
-      "Eau potable",
-      "Électricité"
+      "Électricité",
+      "Vidange"
     ],
-    "price": "Non confirmé",
-    "status": "Aire de services avec stationnement à Santec, rue de Méchouroux. Disponibilité et tarif non confirmés.",
+    "price": "10 € / 24 h, électricité comprise",
+    "status": "Aire avec électricité et vidange. Pas d’eau selon le guide 2026.",
     "source": "https://www.openstreetmap.org/way/350268153",
     "latitude": 48.7015639,
     "longitude": -4.0393793,
@@ -445,10 +468,14 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Lot 372 (11/11/2026) : commune corrigée : Santec ; coordonnées et adresse concordent avec la fiche touristique. Tarif et activité actuelle non publiés.",
     "sourceId": "way/350268153",
-    "servicesSource": "https://www.openstreetmap.org/way/350268153",
-    "priceSource": "https://www.roscoff-tourisme.com/fr/fiche/aires/aire-de-mechouroux-santec_TFOB0018BRE029V50C076/",
-    "priceVerifiedOn": "2026-11-11",
-    "priceNote": "La fiche touristique localise le site mais ne publie pas de tarif ni de période d’ouverture."
+    "servicesSource": "https://www.roscoff-tourisme.com/uploads/2026/02/liste_hebergement_otl_2026_ebook.pdf",
+    "priceSource": "https://www.roscoff-tourisme.com/uploads/2026/02/liste_hebergement_otl_2026_ebook.pdf",
+    "priceVerifiedOn": "2026-11-28",
+    "priceNote": "Le guide 2026 indique l’électricité comprise et la vidange possible. L’eau n’est pas disponible.",
+    "address": "247 rue de Méchouroux, 29250 Santec",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.roscoff-tourisme.com/uploads/2026/02/liste_hebergement_otl_2026_ebook.pdf",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "29",
@@ -456,8 +483,8 @@
     "city": "Taulé",
     "type": "Aire municipale de camping-car",
     "services": [],
-    "price": "Non confirmé",
-    "status": "10 emplacements, stationnement limité à 48 h ; toilettes, eau et vidange disponibles. Tarif non publié.",
+    "price": "Gratuit",
+    "status": "Aire de stationnement avec borne à jeton.",
     "source": "https://www.openstreetmap.org/way/359072688",
     "latitude": 48.5985636,
     "longitude": -3.9343163,
@@ -467,9 +494,13 @@
     "importReview": "Lot 372 (11/11/2026) : détails confirmés par la commune de Taulé ; prix non indiqué.",
     "sourceId": "way/359072688",
     "cityVerificationNote": "Commune déduite du nom ou de la localisation de l'aire ; à revérifier si nécessaire.",
-    "priceSource": "https://commune-taule.fr/vie-economique/laire-de-camping-car/",
-    "priceVerifiedOn": "2026-11-11",
-    "priceNote": "La mairie indique 10 places, durée max. 48 h et services, sans tarif publié."
+    "priceSource": "https://www.baiedemorlaix.bzh/aire-camping-car/aire-communale-de-penze/",
+    "priceVerifiedOn": "2026-11-28",
+    "priceNote": "L’office de tourisme indique la gratuité et précise que les jetons sont à retirer gratuitement auprès des commerçants de Penzé.",
+    "address": "Place Jean Coat, Penzé, 29670 Taulé",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.baiedemorlaix.bzh/aire-camping-car/aire-communale-de-penze/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "29",
@@ -1129,7 +1160,7 @@
       "Wi-Fi"
     ],
     "price": "Aire temporairement fermée pour travaux ; tarifs publiés par la commune : 9 € /24 h du 1er mai au 30 septembre, 10 € /24 h du 1er octobre au 30 avril ; forfait 3 h : 4 €",
-    "status": "Aire du plan d’eau de Lanorgant, actuellement fermée par décision municipale en raison de dysfonctionnements et dans l’attente de travaux d’aménagement. Réouverture à confirmer.",
+    "status": "Fermée pour travaux selon la mairie. Date de réouverture à confirmer.",
     "source": "https://www.openstreetmap.org/way/1327972436",
     "latitude": 48.577343,
     "longitude": -4.030013,
@@ -1141,8 +1172,11 @@
     "servicesSource": "https://plouvorn.com/aire-de-camping-cars/",
     "priceSource": "https://plouvorn.com/aire-de-camping-cars/",
     "priceVerifiedOn": "2026-11-11",
-    "priceNote": "Tarifs affichés par la mairie, mais l’aire est indiquée fermée ; ils ne sont pas à considérer comme applicables avant annonce de réouverture. La brochure 2025 donne une capacité de 30 emplacements, alors que l’office de tourisme affiche 20.",
-    "cityVerificationNote": "Plan d’eau de Lanorgant, commune de Plouvorn."
+    "priceNote": "La mairie annonce toujours une fermeture pour travaux. Les tarifs affichés correspondent à la grille en période d’ouverture. Date de réouverture à confirmer.",
+    "cityVerificationNote": "Plan d’eau de Lanorgant, commune de Plouvorn.",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://plouvorn.com/aire-de-camping-cars/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "29",
