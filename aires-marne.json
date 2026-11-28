@@ -7,7 +7,7 @@
     "services": [
       "Électricité"
     ],
-    "price": "12,32 € / 24 h dont 1,32 € de taxe de séjour (tarif affiché par l’exploitant en novembre 2026 ; susceptible de varier)",
+    "price": "12,32 € / 24 h jusqu’au 31 décembre 2027, dont 1,32 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Aire CAMPING-CAR PARK ouverte selon l’exploitant (consultation novembre 2026)",
     "source": "https://www.openstreetmap.org/node/14125655001",
     "latitude": 49.0210673,
@@ -23,7 +23,9 @@
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/marne/chouilly",
     "capacity": 12,
     "address": "7 rue de la Cerisière, 51530 Chouilly",
-    "verificationNote": "L’exploitant confirme 12 places et l’ouverture. Tarif consulté en novembre 2026."
+    "verificationNote": "L’exploitant confirme 12 places et l’ouverture. Tarif consulté en novembre 2026.",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "51",
@@ -31,7 +33,7 @@
     "city": "Giffaumont-Champaubert",
     "type": "Aire d'étape CAMPING-CAR PARK",
     "services": [],
-    "price": "16,12 € / 24 h dont 1,32 € de taxe de séjour (tarif affiché par l’exploitant en novembre 2026 ; susceptible de varier)",
+    "price": "16,12 € / 24 h jusqu’au 30 novembre 2026, 14,02 € en décembre 2026, puis 13,82 € en 2027, taxe de séjour comprise. Forfait 5 h avec services : 6 €.",
     "status": "Aire CAMPING-CAR PARK ouverte selon l’exploitant (consultation novembre 2026)",
     "source": "https://www.openstreetmap.org/way/175564507",
     "latitude": 48.5507554,
@@ -46,7 +48,9 @@
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/marne/lac-du-der-station-nautique?areaType=stopover-site-motorhome",
     "address": "Chemin de la Cachotte, 51290 Giffaumont-Champaubert",
     "capacity": 59,
-    "verificationNote": "Fiche officielle du réseau : 59 places, aire ouverte, prix affiché en novembre 2026."
+    "verificationNote": "Fiche officielle du réseau : 59 places, aire ouverte, prix affiché en novembre 2026.",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "51",
@@ -57,8 +61,8 @@
       "Stationnement",
       "Borne de services via QIPEO"
     ],
-    "price": "Tarif non publié sur la fiche touristique, à confirmer",
-    "status": "Ouverture saisonnière du 1er avril au 31 octobre 2026 selon tourisme départemental",
+    "price": "Stationnement signalé gratuit par i-Camping Car. Eau et électricité payantes via QIPEO selon le parc naturel régional. Montants à vérifier sur la borne.",
+    "status": "Sept places, stationnement limité à 72 h selon la communauté de communes.",
     "source": "https://www.openstreetmap.org/way/358259441",
     "latitude": 49.0452938,
     "longitude": 4.0345679,
@@ -71,7 +75,9 @@
     "cityVerificationNote": "Commune renseignée d'après le nom du lieu et la localisation ; à recouper avec une adresse officielle si nécessaire.",
     "sourceOfficial": "https://tourisme-en-champagne.com/hebergement/aire-de-service-et-de-stationnement-mareuil-sur-ay/",
     "address": "Relais nautique, Mareuil-sur-Aÿ, 51160 Aÿ-Champagne",
-    "capacity": 7
+    "capacity": 7,
+    "priceSource": "https://www.parc-montagnedereims.fr/aires-camping-cars/aire-de-service-et-de-stationnement-mareuil-sur-ay/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "51",
@@ -111,8 +117,8 @@
       "Vidange",
       "Déchets"
     ],
-    "price": "Accès libre ; coût des services via Altekip/Isipay à confirmer",
-    "status": "Stationnement limité à 72 heures",
+    "price": "Stationnement en accès libre. Eau et électricité via l’application indiquée sur la borne. Tarifs des services à vérifier avant paiement.",
+    "status": "Huit places, stationnement limité à 72 h selon la communauté de communes. Borne Urbaflux avec paiement par application.",
     "source": "https://www.openstreetmap.org/way/510404286",
     "latitude": 49.0692117,
     "longitude": 4.0268542,
@@ -126,7 +132,8 @@
     "address": "Route de Montflambert, 51160 Mutigny",
     "sourceOfficial": "https://ccgvm.com/aires-de-camping-cars/",
     "priceSource": "https://ccgvm.com/aires-de-camping-cars/",
-    "capacity": 8
+    "capacity": 8,
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "51",
@@ -140,7 +147,7 @@
       "WC publics",
       "Poubelles"
     ],
-    "price": "Stationnement et services gratuits selon annuaires 2025 ; gratuité 2026 à confirmer",
+    "price": "Stationnement signalé gratuit par i-Camping Car. Tarif des services à vérifier sur place.",
     "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
     "source": "https://www.openstreetmap.org/way/703382162",
     "latitude": 48.7325718,
@@ -153,8 +160,9 @@
     "cityVerificationNote": "Commune renseignée d'après le nom du lieu et la localisation ; à recouper avec une adresse officielle si nécessaire.",
     "sourceOfficial": "https://sezanne-tourisme.fr/logement/stationnement-camping-car-desternay/",
     "address": "Place des Tilleuls, 51310 Esternay",
-    "priceSource": "https://www.camping-car.com/aires/15936-aire-communale/",
-    "capacity": 10
+    "priceSource": "https://www.i-campingcar.fr/aires.php?ville=ESTERNAY",
+    "capacity": 10,
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "51",
@@ -167,8 +175,8 @@
       "Vidange",
       "Déchets"
     ],
-    "price": "Accès libre ; borne Euro-relais fonctionnant avec pièces de 2 €",
-    "status": "Stationnement limité à 72 heures",
+    "price": "Stationnement en accès libre, limité à 72 h. La borne de services accepte les pièces de 2 €, selon la communauté de communes.",
+    "status": "Douze places selon la communauté de communes, avec borne Euro-Relais.",
     "source": "https://www.openstreetmap.org/way/902059601",
     "latitude": 49.1053383,
     "longitude": 3.9786802,
@@ -181,7 +189,9 @@
     "sourceOfficial": "https://ccgvm.com/aires-de-camping-cars/",
     "address": "Rue de la Briqueterie, 51160 Saint-Imoges",
     "capacity": 12,
-    "priceSource": "https://ccgvm.com/aires-de-camping-cars/"
+    "priceSource": "https://ccgvm.com/aires-de-camping-cars/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "51",
@@ -291,7 +301,7 @@
     "services": [
       "Électricité"
     ],
-    "price": "20 € / 24 h (électricité, eau et vidange cassette comprises) + 0,66 € / nuit / adulte de taxe de séjour ; accès temporaire services 4 €",
+    "price": "20 € / 24 h avec électricité et 10 min d’accès à l’eau et à la vidange, plus 0,66 € de taxe de séjour par adulte et par nuit. Forfait services : 4 € pour 1 h d’accès, dont 10 min pour la vidange et 100 L d’eau.",
     "status": "Ouverte toute l'année, 24 h/24 et 7 j/7 selon la mairie",
     "source": "https://www.openstreetmap.org/way/1037296781",
     "latitude": 49.0321368,
@@ -306,7 +316,9 @@
     "sourceOfficial": "https://epernay.fr/services-et-demarches/mobilite/camping-cars/aire-daccueil-camping-cars-avenue-paul-bert",
     "priceSource": "https://epernay.fr/services-et-demarches/mobilite/camping-cars/aire-daccueil-camping-cars-avenue-paul-bert",
     "address": "Avenue Paul-Bert, 51200 Épernay",
-    "capacity": 6
+    "capacity": 6,
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "51",
@@ -314,7 +326,7 @@
     "city": "Connantre",
     "type": "Aire d'étape CAMPING-CAR PARK",
     "services": [],
-    "price": "12,60 € / 24 h dont 1,10 € de taxe de séjour (tarif affiché par l’exploitant en novembre 2026 ; susceptible de varier)",
+    "price": "12,60 € / 24 h jusqu’au 31 décembre 2027, dont 1,10 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Aire CAMPING-CAR PARK ouverte selon l’exploitant (consultation novembre 2026)",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/marne/connantre",
     "latitude": 48.730474,
@@ -325,8 +337,10 @@
     "importReview": "Ajout du 18/10/2026 ; coordonnées officielles, pas d'identifiant OSM attribué sans contrôle.",
     "address": "Allée Piétonne du Plan d'Eau, 51230 Connantre",
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/marne/connantre",
-    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/marne",
-    "capacity": 23
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/51-marne/connantre?areaType=aire-etape-camping-car",
+    "capacity": 23,
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "51",
@@ -334,7 +348,7 @@
     "city": "Giffaumont-Champaubert",
     "type": "Aire d'étape CAMPING-CAR PARK",
     "services": [],
-    "price": "16,12 € / 24 h dont 1,32 € de taxe de séjour (tarif affiché par l’exploitant en novembre 2026 ; susceptible de varier)",
+    "price": "16,12 € / 24 h jusqu’au 30 novembre 2026, 14,02 € en décembre 2026, puis 13,82 € en 2027, taxe de séjour comprise. Forfait 5 h avec services : 6 €.",
     "status": "Aire CAMPING-CAR PARK ouverte selon l’exploitant (consultation novembre 2026)",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/marne/lac-du-der-casino",
     "latitude": 48.55354,
@@ -346,7 +360,9 @@
     "address": "14 rue du Port, 51290 Giffaumont-Champaubert",
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/marne/lac-du-der-casino",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/marne/lac-du-der-casino",
-    "capacity": 48
+    "capacity": 48,
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "51",
@@ -354,7 +370,7 @@
     "city": "Giffaumont-Champaubert",
     "type": "Aire d'étape CAMPING-CAR PARK",
     "services": [],
-    "price": "16,12 € / 24 h dont 1,32 € de taxe de séjour (tarif affiché par l’exploitant en novembre 2026 ; susceptible de varier)",
+    "price": "16,12 € / 24 h jusqu’au 30 novembre 2026, 14,02 € en décembre 2026, puis 13,82 € en 2027, taxe de séjour comprise. Forfait 5 h avec services : 6 €.",
     "status": "CAMPING-CAR PARK l’affiche ouverte (consultation novembre 2026) ; DATAtourisme signalait une fermeture pour travaux le 15/10/2026, situation à reconfirmer.",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/marne/lac-du-der-chantecoq",
     "latitude": 48.56915,
@@ -367,7 +383,9 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/marne/lac-du-der-chantecoq",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/marne/lac-du-der-chantecoq",
     "capacity": 58,
-    "verificationNote": "Écart temporaire entre la liste actuelle de l’exploitant (ouverte) et DATAtourisme (mise à jour du 15/10/2026 : fermée pour travaux)."
+    "verificationNote": "Écart temporaire entre la liste actuelle de l’exploitant (ouverte) et DATAtourisme (mise à jour du 15/10/2026 : fermée pour travaux).",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "51",
