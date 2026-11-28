@@ -9,7 +9,7 @@
       "Électricité",
       "Vidange"
     ],
-    "price": "Non confirmé",
+    "price": "8 € la nuit selon la commune de Banteux.",
     "status": "Aire communale de 10 places signalée par Camping-car Magazine",
     "source": "https://www.openstreetmap.org/node/3178442166",
     "latitude": 50.0627695,
@@ -21,9 +21,12 @@
     "sourceId": "node/3178442166",
     "servicesSource": "https://www.camping-car.com/aires/43412-aire-communale/",
     "address": "10 digue du Canal, 59266 Banteux",
-    "priceNote": "Sources divergentes : forfait de services à 7 € en 2025 selon Camping-car Magazine, 8 € la nuit selon i-Camping Car. Tarif actuel à confirmer.",
+    "priceNote": "8 € la nuit selon la commune de Banteux.",
     "verificationSource": "https://www.i-campingcar.fr/aires.php?ville=BANTEUX",
-    "verificationDate": "2026-11-27"
+    "verificationDate": "2026-11-27",
+    "priceSource": "https://commune-de-banteux.neopse-site.com/fr/rb/1836616/aire-de-camping-car-emile-lefebvre",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "59",
@@ -33,7 +36,7 @@
     "services": [
       "Électricité"
     ],
-    "price": "17,91 € / 24 h jusqu’au 30 novembre 2026 ; 15,30 € / 24 h dès le 1er décembre",
+    "price": "17,91 € / 24 h jusqu’au 30 novembre 2026, puis 15,30 € / 24 h du 1er décembre 2026 au 31 décembre 2027, taxe comprise. Forfait 5 h avec services : 6 €.",
     "status": "Aire d’étape ouverte selon CAMPING-CAR PARK",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/nord/bray-dunes?areaType=aire-etape-camping-car",
     "latitude": 51.07739,
@@ -45,11 +48,12 @@
     "sourceId": "node/10295792909",
     "servicesSource": "https://www.openstreetmap.org/node/10295792909",
     "address": "100 avenue de l’Église, 59123 Bray-Dunes",
-    "priceNote": "Taxe de séjour de 0,66 € incluse. Forfait à 15,30 € jusqu’au 31 décembre 2027. Parking 5 h et services à 6 €.",
+    "priceNote": "17,91 € / 24 h jusqu’au 30 novembre 2026, puis 15,30 € / 24 h du 1er décembre 2026 au 31 décembre 2027, taxe comprise. Forfait 5 h avec services : 6 €.",
     "verificationDate": "2026-11-27",
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/nord/bray-dunes?areaType=stopover-site-motorhome",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/nord/bray-dunes?areaType=stopover-site-motorhome",
-    "priceVerifiedOn": "2026-11-27"
+    "priceVerifiedOn": "2026-11-28",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "59",
@@ -85,8 +89,8 @@
     "city": "Marpent",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Aire d’accueil camping-cars à la plage verte",
+    "price": "Tarif et conditions de nuitée à confirmer auprès de la mairie.",
+    "status": "Aire à la Plage Verte signalée comme bivouac et aire de camping-car. Se renseigner en mairie sur les jours d’accès.",
     "source": "https://www.openstreetmap.org/node/13327897014",
     "latitude": 50.2933486,
     "longitude": 4.0759,
@@ -96,9 +100,11 @@
     "importReview": "À contrôler avant déplacement",
     "sourceId": "node/13327897014",
     "address": "Plage verte Jean-Marie Allain, rue Henri-Barbusse, 59164 Marpent",
-    "priceNote": "Tarif de l’emplacement camping-car à confirmer.",
+    "priceNote": "Tarif et conditions de nuitée à confirmer auprès de la mairie.",
     "verificationDate": "2026-11-27",
-    "verificationSource": "https://www.canalfm.fr/marpent-inauguration-de-la-plage-verte-jean-marie-allain"
+    "verificationSource": "https://marpent.fr/category/services-municipaux/",
+    "priceSource": "https://www.openstreetmap.org/node/13327897014",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "59",
@@ -129,8 +135,8 @@
     "city": "Gravelines",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "3,50 € / 24 h d’octobre à mars ; 7 € / 24 h d’avril à septembre, hors taxe de séjour",
-    "status": "50 places, stationnement réglementé",
+    "price": "3,50 € / 24 h du 1er octobre au 31 mars et 7 € / 24 h du 1er avril au 30 septembre, hors taxe de séjour. Eau à la borne municipale : 2 € les 100 L, paiement en espèces.",
+    "status": "50 places en zone réglementée. Une taxe de séjour communautaire s’applique à compter du 1er janvier 2027.",
     "source": "https://www.openstreetmap.org/way/208487045",
     "latitude": 50.9882857,
     "longitude": 2.1225729,
@@ -140,11 +146,13 @@
     "importReview": "À contrôler avant déplacement",
     "sourceId": "way/208487045",
     "address": "Quai des Islandais, 59820 Gravelines",
-    "priceNote": "Borne séparée, rue de la Gendarmerie : 2 € pour 100 litres d’eau, espèces uniquement.",
+    "priceNote": "3,50 € / 24 h du 1er octobre au 31 mars et 7 € / 24 h du 1er avril au 30 septembre, hors taxe de séjour. Eau à la borne municipale : 2 € les 100 L, paiement en espèces.",
     "verificationDate": "2026-11-27",
     "sourceOfficial": "https://www.ville-gravelines.fr/gravelines-pratique/se-deplacer/stationnement-des-camping-cars",
-    "priceSource": "https://www.ville-gravelines.fr/gravelines-pratique/se-deplacer/stationnement-des-camping-cars",
-    "priceVerifiedOn": "2026-11-27"
+    "priceSource": "https://www.ville-gravelines.fr/node/1030",
+    "priceVerifiedOn": "2026-11-28",
+    "verificationSource": "https://www.ville-gravelines.fr/node/9938",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "59",
@@ -154,8 +162,8 @@
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Trois places répertoriées. Accès actuel à confirmer.",
+    "price": "Stationnement signalé gratuit par des annuaires. Ouverture et tarifs de la borne à vérifier auprès de la commune.",
+    "status": "Trois places répertoriées. La disponibilité actuelle de l’aire reste à vérifier.",
     "source": "https://www.openstreetmap.org/way/436149453",
     "latitude": 50.6427951,
     "longitude": 2.7198431,
@@ -166,10 +174,12 @@
     "sourceId": "way/436149453",
     "servicesSource": "https://www.openstreetmap.org/way/436149453",
     "address": "Rue Aimé Coupet, 59940 Estaires",
-    "priceNote": "Stationnement signalé gratuit dans des annuaires. Un signalement de fermeture en 2022 laisse l’accès actuel à confirmer.",
-    "verificationSource": "https://www.aire-service-camping-car-panoramique.fr/nord/59-estaires",
+    "priceNote": "Stationnement signalé gratuit par des annuaires. Ouverture et tarifs de la borne à vérifier auprès de la commune.",
+    "verificationSource": "https://caraplace.ch/fr/placeme/aire-de-camping-car-d-estaires-20085",
     "verificationDate": "2026-11-27",
-    "sourceOfficial": "https://www.cc-flandrelys.fr/images/5-DECOUVRIR-SE-DEPENSER/E2_Espace_loisirs_et_sportifs/Tourisme/Guide_touristique.pdf"
+    "sourceOfficial": "https://www.cc-flandrelys.fr/images/5-DECOUVRIR-SE-DEPENSER/E2_Espace_loisirs_et_sportifs/Tourisme/Guide_touristique.pdf",
+    "priceSource": "https://www.cc-flandrelys.fr/images/5-DECOUVRIR-SE-DEPENSER/E2_Espace_loisirs_et_sportifs/Tourisme/Guide_touristique.pdf",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "59",
@@ -184,7 +194,7 @@
       "Toilettes",
       "Wi-Fi"
     ],
-    "price": "À partir de 12,40 € / 24 h",
+    "price": "12,40 € les 24 h, accès à la borne et taxe de séjour compris. Électricité : 1 € les 2 h selon l’office de tourisme.",
     "status": "19 places, réservation possible, séjour limité à 30 jours",
     "source": "https://www.openstreetmap.org/way/629202770",
     "latitude": 50.7951417,
@@ -196,11 +206,12 @@
     "sourceId": "way/629202770",
     "servicesSource": "https://www.coeurdeflandre.fr/preparer-mon-sejour/hebergements/aire-de-camping-car/",
     "address": "Près du stade municipal, 59670 Cassel",
-    "priceNote": "Taxe de séjour et accès à la borne de services inclus. Électricité à 1 € les 2 h.",
+    "priceNote": "12,40 € les 24 h, accès à la borne et taxe de séjour compris. Électricité : 1 € les 2 h selon l’office de tourisme.",
     "verificationDate": "2026-11-27",
     "sourceOfficial": "https://www.coeurdeflandre.fr/preparer-mon-sejour/hebergements/aire-de-camping-car/",
     "priceSource": "https://www.coeurdeflandre.fr/preparer-mon-sejour/hebergements/aire-de-camping-car/",
-    "priceVerifiedOn": "2026-11-27"
+    "priceVerifiedOn": "2026-11-28",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "59",
@@ -211,8 +222,8 @@
       "Eau potable",
       "Vidange"
     ],
-    "price": "Stationnement gratuit",
-    "status": "4 places selon la mairie",
+    "price": "Stationnement gratuit. Eau et vidange via une borne à jetons. Prix du jeton à confirmer.",
+    "status": "Quatre places selon la mairie. Jetons vendus au syndicat d’initiative, au Carrefour Contact et au bar-tabac L’Élisée.",
     "source": "https://www.openstreetmap.org/way/1061773050",
     "latitude": 49.9920541,
     "longitude": 4.0960845,
@@ -223,11 +234,12 @@
     "sourceId": "way/1061773050",
     "servicesSource": "https://anor.fr/camping.php",
     "address": "Rue de Trélon, près du Clos des Forges et du parc Despret",
-    "priceNote": "Jetons payants pour la borne, montant non publié par la mairie.",
+    "priceNote": "Stationnement gratuit. Eau et vidange via une borne à jetons. Prix du jeton à confirmer.",
     "verificationDate": "2026-11-27",
     "sourceOfficial": "https://anor.fr/camping.php",
     "priceSource": "https://anor.fr/camping.php",
-    "priceVerifiedOn": "2026-11-27"
+    "priceVerifiedOn": "2026-11-28",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "59",
@@ -292,7 +304,7 @@
       "Vidange",
       "Wi-Fi"
     ],
-    "price": "5,50 € / 24 h du 15 mars au 14 octobre ; 7 € / 24 h du 15 octobre au 14 mars",
+    "price": "5,50 € / 24 h du 15 mars au 14 octobre et 7 € / 24 h du 15 octobre au 14 mars, eau et électricité comprises. Taxe de séjour : 0,50 € par personne et par 24 h.",
     "status": "6 places, dont une accessible aux personnes à mobilité réduite",
     "source": "https://www.openstreetmap.org/way/1169520062",
     "latitude": 50.1263407,
@@ -304,11 +316,12 @@
     "sourceId": "way/1169520062",
     "servicesSource": "https://www.caudry.fr/fr/mobilite/aire-de-camping-cars.html",
     "address": "Rue de Cambrai, entrée de la base du Val du Riot",
-    "priceNote": "Eau et électricité comprises. Taxe de séjour de 0,50 € par personne et par 24 h en supplément.",
+    "priceNote": "5,50 € / 24 h du 15 mars au 14 octobre et 7 € / 24 h du 15 octobre au 14 mars, eau et électricité comprises. Taxe de séjour : 0,50 € par personne et par 24 h.",
     "sourceOfficial": "https://www.caudry.fr/fr/mobilite/aire-de-camping-cars.html",
     "verificationDate": "2026-11-27",
-    "priceVerifiedOn": "2026-11-27",
-    "priceSource": "https://www.caudry.fr/fr/mobilite/aire-de-camping-cars.html"
+    "priceVerifiedOn": "2026-11-28",
+    "priceSource": "https://www.caudry.fr/fr/mobilite/aire-de-camping-cars.html",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "59",
@@ -403,19 +416,20 @@
       "Vidange",
       "Wi-Fi"
     ],
-    "price": "14,29 € / 24 h (taxe de séjour incluse)",
+    "price": "14,29 € / 24 h jusqu’au 31 décembre 2027, dont 0,44 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Camping de mon Village CAMPING-CAR PARK de Felleries, 60 places, ouvert. Tarif affiché par l’annuaire régional le 13/11/2026 : 13,85 € + 0,44 € de taxe de séjour. Les sanitaires sont saisonniers (01/04–30/09 selon la fiche opérateur).",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/nord/felleries?areaType=camping",
     "latitude": 50.14276,
     "longitude": 4.028031,
     "gpsSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/nord/felleries?areaType=camping",
     "importReview": "Fiche opérateur vérifiée le 13/11/2026",
-    "priceNote": "13,85 € + 0,44 € de taxe de séjour jusqu’au 31 décembre 2027. Forfait 5 h et services à 6 €.",
+    "priceNote": "14,29 € / 24 h jusqu’au 31 décembre 2027, dont 0,44 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "servicesSource": "https://www.stellplatzfuehrer.de/fr/parcs-de-vr/listes/all/36356-ccp-625-camping-car-park-felleries",
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/nord/felleries",
     "verificationDate": "2026-11-27",
-    "priceVerifiedOn": "2026-11-27",
-    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/nord/felleries"
+    "priceVerifiedOn": "2026-11-28",
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/nord/felleries",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "59",
@@ -428,18 +442,19 @@
       "Vidange",
       "Laverie"
     ],
-    "price": "12,14 € / 24 h (taxe de séjour incluse)",
+    "price": "12,14 € / 24 h jusqu’au 31 décembre 2027, dont 0,44 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Camping de mon Village CAMPING-CAR PARK d’Arleux, 60 places, ouvert. Tarif affiché le 13/11/2026 : 11,70 € + 0,44 € de taxe de séjour. L’ouverture des sanitaires est saisonnière ; l’aire reste ouverte toute l’année.",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/nord/arleux",
     "latitude": 50.27377,
     "longitude": 3.105601,
     "gpsSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/nord/arleux",
     "importReview": "Fiche opérateur vérifiée le 13/11/2026",
-    "priceNote": "11,70 € + 0,44 € de taxe de séjour jusqu’au 31 décembre 2027. Forfait 5 h et services à 6 €.",
+    "priceNote": "12,14 € / 24 h jusqu’au 31 décembre 2027, dont 0,44 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/nord/arleux",
     "verificationDate": "2026-11-27",
-    "priceVerifiedOn": "2026-11-27",
+    "priceVerifiedOn": "2026-11-28",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/nord/arleux",
-    "servicesSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/nord/arleux"
+    "servicesSource": "https://www.campingcarpark.com/fr_FR/camping-car/hauts-de-france/nord/arleux",
+    "priceCheckedAt": "2026-11-28"
   }
 ]
