@@ -231,13 +231,13 @@
   {
     "department": "66",
     "name": "aire de camping-car SUper U Ille-sur-Têt",
-    "city": "Commune à confirmer",
+    "city": "Ille-sur-Têt",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Eau gratuite. Électricité par jeton, prix du jeton et conditions de stationnement à confirmer.",
+    "status": "Borne de services sur le parking du Super U, zone de Camp Llarg.",
     "source": "https://www.openstreetmap.org/way/890930044",
     "latitude": 42.6757702,
     "longitude": 2.6347943,
@@ -246,18 +246,21 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/890930044",
-    "servicesSource": "https://www.openstreetmap.org/way/890930044"
+    "servicesSource": "https://www.openstreetmap.org/way/890930044",
+    "priceSource": "https://www.tourisme-pyreneesorientales.com/sorganiser/trouver-un-hebergement/campings-et-aires-de-camping-car/aire-de-service-super-u-ille-sur-tet-fr-5743136/",
+    "tariffSource": "https://www.tourisme-pyreneesorientales.com/sorganiser/trouver-un-hebergement/campings-et-aires-de-camping-car/aire-de-service-super-u-ille-sur-tet-fr-5743136/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "66",
     "name": "Aire de camping-cars Font-Romeu-Odeillo-Via",
-    "city": "Commune à confirmer",
+    "city": "Font-Romeu-Odeillo-Via",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Barème de l’office de tourisme : 10 € les 24 h hors taxe de séjour en basse saison, 13,30 € taxe comprise en haute saison. Eau : 2 € les 10 min.",
+    "status": "Aire d’Odeillo, rue du 19 Mars 1962. Vérifier le prix et les modalités de réservation pour la date choisie.",
     "source": "https://www.openstreetmap.org/way/1065471058",
     "latitude": 42.4962932,
     "longitude": 2.0389469,
@@ -266,7 +269,11 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/1065471058",
-    "servicesSource": "https://www.openstreetmap.org/way/1065471058"
+    "servicesSource": "https://www.openstreetmap.org/way/1065471058",
+    "priceSource": "https://font-romeu.fr/hebergements/aire-de-camping-car/",
+    "tariffSource": "https://font-romeu.fr/hebergements/aire-de-camping-car/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "66",
@@ -274,7 +281,7 @@
     "city": "La Llagonne",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "16,89 € / 24 h (dont 1,54 € de taxe de séjour ; tarif affiché le 13/11/2026).",
+    "price": "16,89 € les 24 h jusqu’au 31 décembre 2027, dont 1,54 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Ouverte ; 40 places.",
     "source": "https://www.openstreetmap.org/way/1079474578",
     "latitude": 42.5784,
@@ -288,11 +295,12 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/matemale",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/matemale",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/matemale",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacity": 40,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/matemale",
     "address": "Chemin de la Bora de la Matta, route de la forêt, 66210 La Llagonne",
-    "verificationNote": "GPS, statut, capacité et tarif consultés sur la fiche officielle le 2026-11-13. Services OSM non reconfirmés."
+    "verificationNote": "GPS, statut, capacité et tarif consultés sur la fiche officielle le 2026-11-13. Services OSM non reconfirmés.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "66",
@@ -300,7 +308,7 @@
     "city": "Saint-Pierre-dels-Forcats",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "15,74 € / 24 h (dont 1,16 € de taxe de séjour ; tarif affiché le 13/11/2026).",
+    "price": "15,74 € les 24 h jusqu’à fin 2026, puis 16,30 € en 2027, taxe de séjour comprise. Forfait 5 h avec services : 6 €.",
     "status": "Ouverte ; 22 places.",
     "source": "https://www.openstreetmap.org/way/1159176863",
     "latitude": 42.48504,
@@ -314,11 +322,12 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/st-pierre-dels-forcats",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/st-pierre-dels-forcats",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/st-pierre-dels-forcats",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacity": 22,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/st-pierre-dels-forcats",
     "address": "Rue des Chevreuils, lotissement Le Cambre d’Aze, 66210 Saint-Pierre-dels-Forcats",
-    "verificationNote": "GPS, statut, capacité et tarif consultés sur la fiche officielle le 2026-11-13. Services OSM non reconfirmés."
+    "verificationNote": "GPS, statut, capacité et tarif consultés sur la fiche officielle le 2026-11-13. Services OSM non reconfirmés.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "66",
@@ -326,7 +335,7 @@
     "city": "Thuir",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "15,30 € / 24 h (dont 1,30 € de taxe de séjour ; tarif officiel consulté le 13/11/2026).",
+    "price": "15,30 € les 24 h jusqu’au 31 décembre 2027, dont 1,30 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Ouverte ; 10 places annoncées par CAMPING-CAR PARK.",
     "source": "https://www.openstreetmap.org/way/1159392006",
     "latitude": 42.635203,
@@ -339,22 +348,23 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/thuir",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/thuir",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/thuir",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacity": 10,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/thuir",
     "address": "1 chemin du Salaou, 66300 Thuir",
-    "verificationNote": "Coordonnées OSM et GPS officiel concordants (environ 26 m d’écart). Services OSM antérieurs non reconfirmés."
+    "verificationNote": "Coordonnées OSM et GPS officiel concordants (environ 26 m d’écart). Services OSM antérieurs non reconfirmés.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "66",
     "name": "Aire de camping-cars de Maury",
-    "city": "Commune à confirmer",
+    "city": "Maury",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Stationnement gratuit. Électricité : 3,50 € les 24 h. Eau : 3,50 € les 10 min, environ 100 L, selon l’exploitant.",
+    "status": "Aire de camping-cars avenue Jean-Jaurès.",
     "source": "https://www.openstreetmap.org/way/1169721916",
     "latitude": 42.8104097,
     "longitude": 2.599002,
@@ -363,7 +373,11 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/1169721916",
-    "servicesSource": "https://www.openstreetmap.org/way/1169721916"
+    "servicesSource": "https://www.openstreetmap.org/way/1169721916",
+    "priceSource": "https://www.aireparkreservation.com/aires-camping-car/recherche/14372",
+    "tariffSource": "https://www.aireparkreservation.com/aires-camping-car/recherche/14372",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "66",
@@ -371,8 +385,8 @@
     "city": "Elne",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "À confirmer : l’annuaire départemental indique 15,46 € / 24 h ; la fiche détaillée consultée affiche 16,68 € / 24 h (dont 1,72 € de taxe).",
-    "status": "Ouverte ; 49 places. Prix contradictoire entre l’annuaire départemental et la fiche détaillée : à confirmer avant publication définitive.",
+    "price": "15,46 € les 24 h jusqu’au 31 décembre 2027, dont 1,72 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
+    "status": "Aire CAMPING-CAR PARK ouverte, 49 places annoncées.",
     "source": "https://www.openstreetmap.org/way/1268338482",
     "latitude": 42.59166,
     "longitude": 2.979342,
@@ -385,20 +399,21 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/elne",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/elne",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/elne",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacity": 49,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/elne",
     "address": "Route d’Argelès, avenue Narcisse Planas, 66200 Elne",
-    "verificationNote": "La fiche OSM est proche du GPS officiel (environ 97 m). Écart de prix conservé : annuaire officiel 15,46 € / 24 h ; fiche détaillée 16,68 € / 24 h. À confirmer auprès de l’opérateur."
+    "verificationNote": "Le barème saisonnier de l’opérateur s’établit à 13,74 € les 24 h plus 1,72 € de taxe de séjour jusqu’à fin 2027.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "66",
     "name": "Aire de Camping Car des Remparts de Mont-Louis",
-    "city": "Commune à confirmer",
+    "city": "Mont-Louis",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Forfait à 7 € selon Tourisme Pyrénées-Orientales. Un annuaire indique une durée de 24 h, à confirmer sur place.",
+    "status": "Aire du parking des fossés, au pied des remparts.",
     "source": "https://www.openstreetmap.org/way/1282212151",
     "latitude": 42.5074911,
     "longitude": 2.1223046,
@@ -406,7 +421,12 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "way/1282212151"
+    "sourceId": "way/1282212151",
+    "priceSource": "https://www.tourisme-pyreneesorientales.com/sorganiser/trouver-un-hebergement/campings-et-aires-de-camping-car/aire-de-camping-car-des-remparts-de-mont-louis-mont-louis-fr-5778683/",
+    "tariffSource": "https://www.tourisme-pyreneesorientales.com/sorganiser/trouver-un-hebergement/campings-et-aires-de-camping-car/aire-de-camping-car-des-remparts-de-mont-louis-mont-louis-fr-5778683/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28",
+    "verificationNote": "Durée de 24 h indiquée par i-Camping Car : https://www.i-campingcar.fr/aires.php?ville=MONT+LOUIS"
   },
   {
     "department": "66",
@@ -414,7 +434,7 @@
     "city": "Laroque-des-Albères",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "16,00 € / 24 h (dont 1,72 € de taxe de séjour ; tarif affiché le 13/11/2026).",
+    "price": "16 € les 24 h jusqu’au 31 décembre 2027, dont 1,72 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Ouverte ; 22 places.",
     "source": "https://www.openstreetmap.org/way/1284389682",
     "latitude": 42.52505,
@@ -428,22 +448,23 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/laroque-des-alberes",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/laroque-des-alberes",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/laroque-des-alberes",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacity": 22,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/laroque-des-alberes",
     "address": "2 chemin d’Ortaffa, 66740 Laroque-des-Albères",
-    "verificationNote": "GPS, statut, capacité et tarif consultés sur la fiche officielle le 2026-11-13. Services OSM non reconfirmés."
+    "verificationNote": "GPS, statut, capacité et tarif consultés sur la fiche officielle le 2026-11-13. Services OSM non reconfirmés.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "66",
     "name": "Aire de camping-cars Le Boulou",
-    "city": "Commune à confirmer",
+    "city": "Le Boulou",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "À partir de 14,44 € la nuit selon Tourisme Pyrénées-Orientales.",
+    "status": "Aire de 42 emplacements derrière le casino Joa, distincte du point de stationnement du centre-ville.",
     "source": "https://www.openstreetmap.org/way/1293082059",
     "latitude": 42.5121795,
     "longitude": 2.8305351,
@@ -452,7 +473,11 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/1293082059",
-    "servicesSource": "https://www.openstreetmap.org/way/1293082059"
+    "servicesSource": "https://www.openstreetmap.org/way/1293082059",
+    "priceSource": "https://www.tourisme-pyreneesorientales.com/sorganiser/trouver-un-hebergement/campings-et-aires-de-camping-car/aire-de-stationnement-du-boulou-le-boulou-fr-5744872/",
+    "tariffSource": "https://www.tourisme-pyreneesorientales.com/sorganiser/trouver-un-hebergement/campings-et-aires-de-camping-car/aire-de-stationnement-du-boulou-le-boulou-fr-5744872/",
+    "priceCheckedAt": "2026-11-28",
+    "priceVerifiedOn": "2026-11-28"
   },
   {
     "department": "66",
