@@ -21,10 +21,13 @@
     "cityVerificationNote": "Commune déduite du nom de l'aire et de sa localisation, à contrôler.",
     "priceSource": "https://www.alpes-isere.com/en/sit/aire-de-service-camping-car-de-saint-antoine-labbaye-128787/",
     "priceVerifiedOn": "2026-11-12",
-    "priceNote": "La fiche officielle française confirme l’adresse, le parking et les WC publics, sans tarif ; sa version anglaise affiche des jetons à 2 € pour 2026. La gratuité du stationnement n’est pas établie.",
+    "priceNote": "La fiche d’Alpes Isère, mise à jour en avril 2026, confirme la borne municipale. Tarif du stationnement à confirmer.",
     "sourceOfficial": "https://www.alpes-isere.com/sit/aire-de-service-camping-car-128787/",
     "verificationNote": "Aire située rue des Terreaux, près du parking de la salle polyvalente, ouverte toute l’année. Coordonnées de l’office de tourisme : 45.173122, 5.217956, proches du point OSM. L’office ne publie pas le prix du stationnement ; sa fiche officielle en anglais affiche des jetons de service à 2 €.",
-    "sourceOfficialVerifiedOn": "2026-11-12"
+    "sourceOfficialVerifiedOn": "2026-11-12",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.alpes-isere.com/sit/aire-de-service-camping-car-128787/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "38",
@@ -246,7 +249,7 @@
       "Vidange eaux usées",
       "Parking au lac du Verney"
     ],
-    "price": "Jeton services : 3 € (55 min d'électricité, 10 min d'eau potable et vidange) selon Oisans Tourisme ; tarif du stationnement non précisé",
+    "price": "Stationnement signalé gratuit. Jeton de services : 3 € selon Oisans Tourisme.",
     "status": "Aire de services officielle au lac du Verney, ouverte 24 h/24 toute l’année. Jeton à 3 € pour 55 min d’électricité, 10 min d’eau potable et la vidange ; stationnement non tarifé sur la fiche.",
     "source": "https://www.openstreetmap.org/node/12173548837",
     "latitude": 45.1325163,
@@ -257,12 +260,15 @@
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "node/12173548837",
     "servicesSource": "https://www.openstreetmap.org/node/12173548837",
-    "priceSource": "https://www.oisans.com/camping/aire-de-camping-car-point-bleu/",
+    "priceSource": "https://www.i-campingcar.fr/aires.php?ville=ALLEMOND",
     "priceVerifiedOn": "2026-11-12",
     "sourceOfficial": "https://www.oisans.com/camping/aire-de-camping-car-point-bleu/",
     "verificationNote": "La fiche Oisans Tourisme, mise à jour le 31/07/2025 et consultée le 12/11/2026, confirme au lac du Verney le jeton de 3 € pour 55 min d’électricité, 10 min d’eau potable et la vidange. Aire ouverte 24 h/24 toute l’année ; stationnement non tarifé et taxe de séjour non incluse.",
-    "priceNote": "Oisans Tourisme confirme le jeton à 3 € et précise que la taxe de séjour n’est pas incluse. Aucun tarif de stationnement n’est publié.",
-    "sourceOfficialVerifiedOn": "2026-11-12"
+    "priceNote": "L’annuaire signale le stationnement gratuit. Oisans Tourisme affiche 3 € le jeton, montant retenu pour les services.",
+    "sourceOfficialVerifiedOn": "2026-11-12",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.i-campingcar.fr/aires.php?ville=ALLEMOND",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "38",
@@ -298,7 +304,7 @@
     "services": [
       "Électricité"
     ],
-    "price": "01/10–30/11/2026 : 12 € / 24 h + taxe de séjour 0,80 € (total 12,80 €) ; 01/12/2026–30/04/2027 : 13 € / 24 h + taxe 2027 à vérifier ; parking 5 h + services : 6 €",
+    "price": "12,80 € / 24 h jusqu’au 30/11/2026, 13,80 € du 01/12/2026 au 30/04/2027, 15,80 € du 01/05 au 30/09/2027.",
     "status": "Aire CAMPING-CAR PARK ouverte, 24 emplacements, électricité 6 A. Tarif saisonnier publié mais contradictoire avec l’encart dynamique de l’exploitant ; vérifier le prix affiché à la réservation.",
     "source": "https://www.openstreetmap.org/node/14279683580",
     "latitude": 45.5807591,
@@ -311,11 +317,14 @@
     "servicesSource": "https://www.openstreetmap.org/node/14279683580",
     "cityVerificationNote": "Commune déduite du nom de l'aire et de sa localisation, à contrôler.",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/isere/romagnieu",
-    "priceVerifiedOn": "2026-11-12",
+    "priceVerifiedOn": "2026-11-28",
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/isere/romagnieu",
     "verificationNote": "CAMPING-CAR PARK, 190 chemin du Lac, 38480 Romagnieu ; 24 emplacements, électricité 6 A, GPS officiel 45.580776, 5.637604. Tableau saisonnier consulté le 12/11/2026 : 12 € hors taxe jusqu’au 30/11/2026, puis 13 € hors taxe jusqu’au 30/04/2027 ; taxe de séjour de 0,80 € publiée uniquement jusqu’au 31/12/2026. L’encart « en ce moment » affiche 15,80 € et contredit le tableau daté : vérifier le total sur la page de réservation.",
     "sourceOfficialVerifiedOn": "2026-11-12",
-    "priceNote": "Le tableau saisonnier de l’exploitant affiche 12 € du 01/10 au 30/11/2026, 13 € du 01/12/2026 au 30/04/2027, et 6 € pour 5 h + services. La taxe publiée de 0,80 € ne couvre que 2026. L’encart « en ce moment » de la même page affiche 15,80 €, en contradiction avec son tableau daté : tarif à confirmer auprès de l’exploitant."
+    "priceNote": "Taxe de séjour de 0,80 € incluse dans ces totaux. Forfait 5 h et services à 6 €.",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/isere/romagnieu",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "38",
@@ -411,7 +420,7 @@
       "Eau potable (fonctionnement variable)",
       "Électricité non garantie"
     ],
-    "price": "Dernier tarif municipal retrouvé : 7,78 € / 24 h en 2025, hors taxe de séjour. Des usagers signalent 8 € en 2026 via QR code ; tarif officiel 2026 non retrouvé.",
+    "price": "8 € / 24 h signalés, à confirmer.",
     "status": "Aire communale payante place du Marais. Le tarif municipal retrouvé est celui de 2025 ; le prix 2026 reste à confirmer. L’électricité n’est pas garantie.",
     "source": "https://www.openstreetmap.org/way/210605348",
     "latitude": 45.4294964,
@@ -423,12 +432,15 @@
     "sourceId": "way/210605348",
     "servicesSource": "https://www.openstreetmap.org/way/210605348",
     "cityVerificationNote": "Commune déduite du nom de l'aire et de sa localisation, à contrôler.",
-    "priceSource": "https://politique.pappers.fr/commune/document/05c35fbb2b9df7792c97c6934e523240",
+    "priceSource": "https://tamairie.fr/isere/saint-maximin/",
     "priceVerifiedOn": "2026-11-12",
     "sourceOfficial": "https://politique.pappers.fr/commune/document/05c35fbb2b9df7792c97c6934e523240",
     "verificationNote": "Aire communale place du Marais, Avalon, 38530 Saint-Maximin. Délibération municipale du 24/03/2025 : forfait de 7,78 € par 24 h hors taxe de séjour. Les avis d’usagers consultés en novembre 2026 évoquent 8 € via QR code, mais aucun tarif municipal 2026 correspondant n’a été retrouvé. Le conseil a supprimé l’article du règlement relatif à la borne électrique en juillet 2025 ; ne pas présenter l’électricité comme garantie. Eau au fonctionnement variable.",
     "sourceOfficialVerifiedOn": "2026-11-12",
-    "priceNote": "Délibération municipale du 24/03/2025 : 7,78 € par camping-car pour 24 h, hors taxe de séjour. Des avis communautaires récents signalent 8 € via QR code, sans confirmation officielle 2026."
+    "priceNote": "La synthèse d’une décision municipale indique un total de 8 € les 24 h à partir d’octobre 2025. Montant signalé également par les usagers en 2026. Grille municipale originale actuelle à confirmer.",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://tamairie.fr/isere/saint-maximin/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "38",
@@ -489,7 +501,10 @@
     "sourceOfficial": "https://tourisme.saintmarcellin-vercors-isere.fr/sejourner/hebergements/aires-de-camping-cars/167807_aire-de-stationnement-la-plage/",
     "verificationNote": "Camping municipal Les Seraines, 38680 Pont-en-Royans. La fiche dédiée de l’office de tourisme confirme l’eau, les vidanges eaux grises et noires, le paiement CB, la barrière et les emplacements ombragés ; prix à partir de 13 €. Elle annonce une ouverture indicative du 01/01 au 31/12, mais le bloc sanitaire commun est fermé. Électricité non confirmée.",
     "sourceOfficialVerifiedOn": "2026-11-12",
-    "priceNote": "Tarif officiel affiché « à partir de 13 € » ; le tarif exact varie selon le séjour. La fiche touristique ne précise pas les dates de saison du camping."
+    "priceNote": "Le Parc du Vercors affiche un emplacement à partir de 13 € et un paiement par carte. Durée du forfait et suppléments à confirmer.",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://rando.parc-du-vercors.fr/fr/service/526-Aire-de-stationnement--La-Plage",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "38",
@@ -517,7 +532,10 @@
     "priceVerifiedOn": "2026-11-12",
     "verificationNote": "Rue du Stade, près du stade/D77. Park4night #722471 signale les vidanges eaux grises et noires gratuites et classe le point comme « aire de services sans stationnement » ; il décrit aussi un espace de stationnement gratuit voisin. i-CampingCar recense 4 places, eau et vidanges gratuites, mais signale une ouverture saisonnière. La mairie ne confirme pas publiquement l’autorisation de nuit ni les tarifs. Ne pas présenter comme aire de nuitée officiellement autorisée.",
     "servicesSource": "https://www.i-campingcar.fr/aires/pdf/38.pdf",
-    "priceNote": "Park4night (#722471, créé le 20/09/2026) classe le point comme aire de services sans stationnement, tout en signalant un espace de stationnement gratuit à proximité. Une source annuaire mentionne quatre places et l’eau ; ces éléments restent à confirmer par la commune."
+    "priceNote": "Un signalement de septembre 2026 indique des vidanges gratuites et du stationnement gratuit à proximité. La nuitée reste à confirmer.",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://park4night.com/fr/place/722471",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "38",
@@ -661,11 +679,14 @@
     "importReview": "À contrôler avant déplacement",
     "sourceId": "way/911873891",
     "priceSource": "https://www.lamottesaintmartin.fr/wp-content/uploads/2023/06/2023-06-21-RI-AIRE-CAMPING-CAR.pdf",
-    "priceNote": "Le règlement municipal du 21/06/2023 prévoit la gratuité de l’eau, des vidanges et de l’électricité dans l’ensemble de l’aire communale. Au point géolocalisé au Vivier, seules les vidanges et le remplissage d’eau sont confirmés ; stationnement nocturne à cet endroit non établi.",
+    "priceNote": "L’office de tourisme distingue la borne du Vivier et précise que l’eau est coupée en hiver. Conditions de nuitée au Vivier à confirmer.",
     "priceVerifiedOn": "2026-11-12",
     "sourceOfficial": "https://www.lamottesaintmartin.fr/wp-content/uploads/2023/06/2023-06-21-RI-AIRE-CAMPING-CAR.pdf",
     "verificationNote": "La commune distingue le parking de stationnement, situé près de la piscine (GPS municipal 44.94855, 5.71768), et l’aire de vidange au hameau du Vivier, environ 1 km plus loin (GPS municipal 44.95660, 5.71821). Ce point OSM correspond au Vivier : le présenter comme aire de services, pas comme parking de nuit. Règlement municipal du 21/06/2023 : services gratuits, stationnement gratuit, limite de 6 camping-cars et 7 nuits maximum pour l’aire communale ; validité du règlement à reconfirmer.",
-    "sourceOfficialVerifiedOn": "2026-11-12"
+    "sourceOfficialVerifiedOn": "2026-11-12",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.matheysine-tourisme.com/fr/votre-sejour-en-matheysine/hebergements/tous-les-hebergements/detail/aire-de-camping-car-a-la-motte-saint-martin-7533644/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "38",
@@ -791,7 +812,7 @@
     "city": "Chasse-sur-Rhône",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "Stationnement gratuit : 4 emplacements ; taxe de séjour non incluse",
+    "price": "Stationnement gratuit, 4 emplacements.",
     "status": "Parking du complexe sportif de Moleye, ouvert toute l’année ; 4 emplacements camping-cars gratuits. Taxe de séjour non incluse ; aucun service d’eau ou d’électricité annoncé.",
     "source": "https://www.openstreetmap.org/way/1287822832",
     "latitude": 45.5831978,
@@ -803,11 +824,14 @@
     "sourceId": "way/1287822832",
     "cityVerificationNote": "Commune déduite du nom de l'aire et de sa localisation, à contrôler.",
     "priceSource": "https://www.vienne-condrieu.com/hotellerie-plein-air/aire-de-stationnement-chasse-sur-rhone-complexe-sportif-chasse-sur-rhone/",
-    "priceVerifiedOn": "2026-11-12",
+    "priceVerifiedOn": "2026-11-28",
     "sourceOfficial": "https://www.vienne-condrieu.com/hotellerie-plein-air/aire-de-stationnement-chasse-sur-rhone-complexe-sportif-chasse-sur-rhone/",
     "verificationNote": "Complexe sportif de Moleye, 38670 Chasse-sur-Rhône. La fiche dédiée de Vienne Condrieu Tourisme confirme 4 emplacements gratuits pour camping-cars, ouverts toute l’année, et précise que la taxe de séjour n’est pas incluse. Aucun service technique n’est annoncé.",
     "sourceOfficialVerifiedOn": "2026-11-12",
-    "priceNote": "Vienne Condrieu Tourisme indique explicitement « gratuit » et précise que la taxe de séjour n’est pas incluse. Montant de la taxe non publié sur la fiche."
+    "priceNote": "L’office de tourisme indique quatre emplacements gratuits au complexe sportif. Aucun montant de taxe n’est publié sur cette fiche.",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.vienne-condrieu.com/hotellerie-plein-air/aire-de-stationnement-chasse-sur-rhone-complexe-sportif-chasse-sur-rhone/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "38",
@@ -836,11 +860,14 @@
     "servicesSource": "https://www.openstreetmap.org/way/1380067191",
     "cityVerificationNote": "Commune déduite du nom de l'aire et de sa localisation, à contrôler.",
     "priceSource": "https://www.alpes-isere.com/sit/aire-de-service-accueil-camping-cars-5799270/",
-    "priceNote": "Stationnement gratuit du 01/01 au 31/12/2026. Prix de l’eau et de l’électricité non publiés.",
+    "priceNote": "Alpes Isère confirme trois places gratuites et trois branchements électriques. La borne d’eau est payante, montant à confirmer.",
     "priceVerifiedOn": "2026-11-12",
     "sourceOfficial": "https://www.alpes-isere.com/sit/aire-de-service-accueil-camping-cars-5799270/",
     "verificationNote": "39 chemin de l’Église, 38470 Chasselay, derrière le gîte/auberge. Fiche officielle de l’Office de Tourisme mise à jour le 03/05/2026 : 3 emplacements, eau payante, 3 branchements électriques, vidange eaux grises/noires, déchets, ouverture toute l’année et stationnement gratuit pour 2026. GPS officiel 45.256508, 5.337895, proche du point OSM.",
-    "sourceOfficialVerifiedOn": "2026-11-12"
+    "sourceOfficialVerifiedOn": "2026-11-12",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.alpes-isere.com/sit/aire-de-service-accueil-camping-cars-5799270/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "38",
@@ -940,7 +967,7 @@
       "Vidange",
       "Sanitaires saisonniers (ouverts du 28/10/2026 au 30/12/2027)"
     ],
-    "price": "16/10–30/11/2026 : 10,68 € / 24 h + 1,32 € de taxe (total 12 €) ; décembre 2026 : 18,68 € + 1,32 € (total 20 €) ; 2027 : 18,68 € hors taxe, taxe 2027 à confirmer ; services 5 h : 6 €",
+    "price": "12 € / 24 h jusqu’au 30/11/2026, puis 20 € / 24 h du 01/12/2026 au 31/12/2027, taxe de séjour incluse.",
     "status": "Aire et tarifs publiés par l'exploitant ; vérifier avant départ",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/isere/chamrousse",
     "latitude": 45.126894,
@@ -951,12 +978,15 @@
     "importReview": "Ajout manuel après contrôle des coordonnées et des doublons",
     "sourceId": "ccp/chamrousse",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/isere/chamrousse",
-    "priceVerifiedOn": "2026-11-12",
+    "priceVerifiedOn": "2026-11-28",
     "address": "1 place des Niverolles, 38410 Chamrousse",
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/isere/chamrousse",
     "verificationNote": "CAMPING-CAR PARK, 1 place des Niverolles, 38410 Chamrousse, 20 emplacements, branchements 6 A. Grille consultée le 12/11/2026 : 10,68 € hors taxe du 02/11 au 30/11/2026 ; 18,68 € hors taxe en décembre 2026 et toute l’année 2027. Taxe de séjour de 1,32 € publiée jusqu’au 31/12/2026 seulement ; total 2027 à confirmer. Forfait 5 h + services : 6 €. Sanitaires annoncés ouverts du 28/10/2026 au 30/12/2027.",
     "sourceOfficialVerifiedOn": "2026-11-12",
-    "priceNote": "16/10–30/11/2026 : 10,68 € hors taxe + taxe 1,32 € (total 12 €). Du 01/12/2026 au 31/12/2027 : 18,68 € hors taxe ; la taxe 2027 n’est pas publiée dans la fiche."
+    "priceNote": "L’exploitant affiche 1,32 € de taxe de séjour jusqu’à fin 2027. Forfait 5 h et services à 6 €.",
+    "verificationDate": "2026-11-28",
+    "verificationSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/isere/chamrousse",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "38",
