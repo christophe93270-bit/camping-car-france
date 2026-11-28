@@ -1008,8 +1008,8 @@
       "Toilettes",
       "Vidange"
     ],
-    "price": "Tarif Camping-Car Park non relevé dans l’annonce municipale ; consulter le tarif opérateur au moment de réserver. Ne pas déduire de prix d’une aire voisine.",
-    "status": "Le camping du Port de Loire a rejoint Camping-Car Park à sa réouverture le 03/04/2026. La mairie indique un accès 24 h/24, services automatisés et réservation via l’application. Les sanitaires du site sont signalés ouverts du 01/05 au 30/09 ; accès au centre par le pont limité aux véhicules de moins de 3 m.",
+    "price": "12,52 € / 24 h jusqu’au 31 décembre 2027, taxe de séjour affichée à 0 €. Forfait 5 h avec services : 6 €.",
+    "status": "Le camping « Le Port » a rejoint Camping-Car Park en avril 2026 selon la mairie. Le tarif provient de la fiche opérateur « Le Port ». Les coordonnées diffèrent entre les sources.",
     "source": "https://data.paysdelaloire.fr/explore/dataset/234400034_070-001_offre-touristique-aires-de-camping-car-rpdl/",
     "latitude": 47.4037365,
     "longitude": -0.9225048,
@@ -1019,11 +1019,11 @@
     "importReview": "Lot 325 (10/11/2026) : passage à Camping-Car Park confirmé par la mairie; prix dynamique non relevé, accès 24 h/24 et réservation via appli.",
     "sourceId": "ACCAMPDL044V51J2GE",
     "sourceOfficial": "https://www.ingrandes-lefresnesurloire.fr/actualites/836483",
-    "priceSource": "https://www.campingcarpark.com/fr_FR/",
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/ingrandes-le-fresne-sur-loire",
     "servicesSource": "https://www.anjou-tourisme.com/fr/diffusio/camping-car/aire-de-camping-car-le-port-de-loire-ingrandes-le-fresne-sur-loire-ingrandes-le-fresne-sur-loire_TFOACCAMPDL044V51J2GE",
-    "priceCheckedAt": "2026-11-10",
-    "priceVerification": "tarif_operateur_dynamique_non_releve",
-    "priceEvidenceNote": "La commune annonce le passage au réseau Camping-Car Park, l’accès 24 h/24 et la réservation par application; son communiqué ne donne pas de prix. Tarif dynamique à relever chez l’opérateur."
+    "priceCheckedAt": "2026-11-28",
+    "priceVerification": "tarif_operateur_verifie",
+    "priceEvidenceNote": "12,52 € / 24 h jusqu’au 31 décembre 2027, taxe de séjour affichée à 0 €. Forfait 5 h avec services : 6 €."
   },
   {
     "department": "49",
@@ -1273,8 +1273,8 @@
       "Eau potable (source ouverte)",
       "Vidange"
     ],
-    "price": "Étape de 24 h : 12,52 € (tarif affiché du 01/10/2026 au 31/12/2027). Parking 5 h avec services : 6 €. Taxe de séjour affichée : 0 €.",
-    "status": "Aire exploitée par Camping-Car Park, ouverte toute l’année. Tarif opérateur en vigueur au 10/11/2026 : 12,52 €/24 h jusqu’au 31/12/2027 ; forfait parking 5 h + services à 6 €. La fiche Anjou Tourisme, mise à jour en juin 2026, indique encore « gratuite » : information contradictoire probablement ancienne, tarifs opérateur retenus.",
+    "price": "Stationnement gratuit selon le site touristique régional. Les tarifs Camping-Car Park correspondent au camping Le Port de Loire.",
+    "status": "Aire au 1 rue de la Bastille, à côté du terrain de camping. Le camping Le Port de Loire dispose de sa propre fiche.",
     "source": "https://data.paysdelaloire.fr/explore/dataset/234400034_070-001_offre-touristique-aires-de-camping-car-rpdl/",
     "latitude": 47.39861,
     "longitude": -0.93355,
@@ -1283,12 +1283,12 @@
     "dataAttribution": "Région Pays de la Loire / e-SPRIT",
     "importReview": "Lot 326 (10/11/2026) : Camping-Car Park affiche 12,52 €/24 h du 01/10/2026 au 31/12/2027 et 6 € pour 5 h + services. L’ancienne description d’Anjou Tourisme qualifie encore l’aire de gratuite. Retenir la grille actuelle de l’exploitant pour le tarif ; noter la contradiction.",
     "sourceId": "ACCAMPDL044V519OU3",
-    "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/ingrandes-le-fresne-sur-loire",
-    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/ingrandes-le-fresne-sur-loire",
+    "sourceOfficial": "https://www.enpaysdelaloire.com/hebergements/aires-de-camping-car/aire-de-stationnement-le-fresne-sur-loire-la-bastille",
+    "priceSource": "https://www.enpaysdelaloire.com/hebergements/aires-de-camping-car/aire-de-stationnement-le-fresne-sur-loire-la-bastille",
     "servicesSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/ingrandes-le-fresne-sur-loire",
-    "priceVerification": "tarifs_operateur_2026_2027_contradiction_fiche_tourisme",
-    "priceEvidenceNote": "Contrôle du 10/11/2026 : Camping-Car Park affiche 12,52 €/24 h du 01/10/2026 au 31/12/2027 et 6 € pour 5 h + services. L’ancienne description d’Anjou Tourisme qualifie encore l’aire de gratuite. Retenir la grille actuelle de l’exploitant pour le tarif ; noter la contradiction.",
-    "priceCheckedAt": "2026-11-10"
+    "priceVerification": "gratuit_source_touristique",
+    "priceEvidenceNote": "Stationnement gratuit selon le site touristique régional. Les tarifs Camping-Car Park correspondent au camping Le Port de Loire.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "49",
@@ -2582,8 +2582,8 @@
       "Toilettes",
       "Vidange"
     ],
-    "price": "Étape 24 h : 13,61 € au tarif en cours, dont 0,88 € de taxe de séjour (tarif dynamique consulté le 11/11/2026). Tarif 2027 à recontrôler.",
-    "status": "Aire Camping-Car Park à Châteauneuf-sur-Sarthe, 40 places, ouverte. L’exploitant affiche actuellement 13,61 €/24 h dont 0,88 € de taxe de séjour. Le tarif varie selon les dates ; recontrôler avant de publier un prix 2027.",
+    "price": "13,61 € / 24 h jusqu’au 31 décembre 2027, taxe de séjour de 0,88 € comprise. Forfait 5 h avec services : 6 €.",
+    "status": "Aire Camping-Car Park à Châteauneuf-sur-Sarthe, 40 places.",
     "source": "https://data.paysdelaloire.fr/explore/dataset/234400034_070-001_offre-touristique-aires-de-camping-car-rpdl/",
     "latitude": 47.6765745,
     "longitude": -0.4881814,
@@ -2595,9 +2595,9 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/les-hauts-d-anjou",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/les-hauts-d-anjou",
     "servicesSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/les-hauts-d-anjou",
-    "priceVerification": "tarif_operateur_dynamique_13_61_par_24h_au_11_11_2026",
-    "priceEvidenceNote": "Contrôle du 11/11/2026 : Camping-Car Park affiche 13,61 €/24 h, taxe de séjour de 0,88 € incluse. Tarif dynamique en cours à la consultation ; les dates de validité détaillées et le tarif 2027 doivent être recontrôlés.",
-    "priceCheckedAt": "2026-11-11"
+    "priceVerification": "tarif_operateur_verifie",
+    "priceEvidenceNote": "13,61 € / 24 h jusqu’au 31 décembre 2027, taxe de séjour de 0,88 € comprise. Forfait 5 h avec services : 6 €.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "72",
@@ -4318,8 +4318,8 @@
       "Vidange",
       "WiFi"
     ],
-    "price": "Étape de 24 h : 11,66 € du 01/10/2026 au 31/12/2027. Parking 5 h avec services : 6 €. Taxe de séjour affichée : 0 €.",
-    "status": "Aire Camping-Car Park de Mazé-Milon, 20 places, au Gué de Mazé. L’exploitant affiche 11,66 €/24 h du 01/10/2026 au 31/12/2027 et 6 € pour 5 h avec services ; taxe de séjour indiquée à 0 €/24 h.",
+    "price": "11,66 € / 24 h jusqu’au 31 décembre 2027, taxe de séjour affichée à 0 €. Forfait 5 h avec services : 6 €.",
+    "status": "Aire Camping-Car Park au Gué de Mazé, 20 places.",
     "source": "https://data.paysdelaloire.fr/explore/dataset/234400034_070-001_offre-touristique-aires-de-camping-car-rpdl/",
     "latitude": 47.45086,
     "longitude": -0.2816162,
@@ -4331,9 +4331,9 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/maze-milon?areaType=aire-etape-camping-car",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/maze-milon?areaType=aire-etape-camping-car",
     "servicesSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/maze-milon?areaType=aire-etape-camping-car",
-    "priceVerification": "tarif_operateur_11_66_jusqu_au_31_12_2027_et_parking_5h_6",
-    "priceEvidenceNote": "Contrôle du 11/11/2026 : Camping-Car Park affiche l’étape 24 h à 11,66 € du 01/10/2026 au 31/12/2027, le parking 5 h + services à 6 €, taxe de séjour 0 €.",
-    "priceCheckedAt": "2026-11-11"
+    "priceVerification": "tarif_operateur_verifie",
+    "priceEvidenceNote": "11,66 € / 24 h jusqu’au 31 décembre 2027, taxe de séjour affichée à 0 €. Forfait 5 h avec services : 6 €.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "72",
@@ -5546,8 +5546,8 @@
       "Vidange eaux noires",
       "WiFi"
     ],
-    "price": "La grille détaillée indique 12,32 €/24 h du 01/10/2026 au 31/12/2027 et parking 5 h + services à 6 €. La page affiche aussi en tête 14,86 €/24 h : divergence interne à confirmer auprès de l’exploitant.",
-    "status": "Aire Camping-Car Park de Villebernier, Le Port Roux, 56 places. L’exploitant affiche deux montants incompatibles : 14,86 €/24 h en tête, mais 12,32 €/24 h dans la grille détaillée du 01/10/2026 au 31/12/2027 ; parking 5 h + services 6 €. Taxe de séjour indiquée 1,32 €/24 h en 2026.",
+    "price": "13,64 € / 24 h jusqu’au 31 décembre 2027, taxe de séjour de 1,32 € comprise. Forfait 5 h avec services : 6 €.",
+    "status": "Aire Camping-Car Park, Le Port Roux, 56 places.",
     "source": "https://data.paysdelaloire.fr/explore/dataset/234400034_070-001_offre-touristique-aires-de-camping-car-rpdl/",
     "latitude": 47.25299,
     "longitude": -0.035942,
@@ -5559,9 +5559,9 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/villebernier?areaType=aire-etape-camping-car",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/villebernier?areaType=aire-etape-camping-car",
     "servicesSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/villebernier?areaType=aire-etape-camping-car",
-    "priceVerification": "tarif_operateur_divergent_14_86_vs_12_32_jusqu_au_31_12_2027",
-    "priceEvidenceNote": "Contrôle du 11/11/2026 : En haut de page Camping-Car Park affiche « En ce moment » 14,86 €/24 h (taxe indiquée 1,32 €), mais la grille saisonnière détaillée indique 12,32 €/24 h du 01/10/2026 au 31/12/2027. Parking 5 h + services : 6 €. Divergence interne à faire confirmer.",
-    "priceCheckedAt": "2026-11-11"
+    "priceVerification": "tarif_operateur_verifie",
+    "priceEvidenceNote": "13,64 € / 24 h jusqu’au 31 décembre 2027, taxe de séjour de 1,32 € comprise. Forfait 5 h avec services : 6 €.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "44",
@@ -8205,7 +8205,7 @@
       "Aire de pique-nique",
       "20 emplacements"
     ],
-    "price": "15,06 € / 24 h, taxe de séjour de 1,32 € incluse, tarif en cours affiché par CAMPING-CAR PARK au 11/11/2026.",
+    "price": "15,06 € / 24 h jusqu’au 31 décembre 2027, taxe de séjour de 1,32 € comprise. Forfait 5 h avec services : 6 €.",
     "status": "Aire CAMPING-CAR PARK de La Séguinière, 12 avenue de Nantes. Aire ouverte ; tarif à vérifier avant arrivée car le prix affiché peut évoluer.",
     "source": "https://data.paysdelaloire.fr/explore/dataset/234400034_070-001_offre-touristique-aires-de-camping-car-rpdl/",
     "latitude": 47.05989,
@@ -8218,9 +8218,9 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/la-seguiniere",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/la-seguiniere",
     "servicesSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/la-seguiniere",
-    "priceCheckedAt": "2026-11-11",
-    "priceVerification": "tarif_en_cours_confirme",
-    "priceEvidenceNote": "Lot 331 (11/11/2026) : page officielle CAMPING-CAR PARK consultée ; tarif en cours 15,06 €/24 h dont 1,32 € de taxe de séjour. 20 emplacements. Tarif dynamique susceptible d'évoluer."
+    "priceCheckedAt": "2026-11-28",
+    "priceVerification": "tarif_operateur_verifie",
+    "priceEvidenceNote": "15,06 € / 24 h jusqu’au 31 décembre 2027, taxe de séjour de 1,32 € comprise. Forfait 5 h avec services : 6 €."
   },
   {
     "department": "44",
@@ -10080,8 +10080,8 @@
       "Sanitaires (dates d'ouverture saisonnières)",
       "Wi-Fi"
     ],
-    "price": "Tarif actuel affiché : 12,73 € / 24 h hors taxe de séjour à partir du 01/11/2026. Avec la taxe de 1,32 € publiée pour 2026 : 14,05 € / 24 h jusqu'au 31/12/2026. La taxe applicable en 2027 reste à confirmer. Parking 5 h + services : 6 €.",
-    "status": "Aire CAMPING-CAR PARK ouverte à Brain-sur-Allonnes, rue de Sassé / Stade Picard. Tarif de base valable du 01/11/2026 au 31/12/2027 ; montant de la taxe publié sur la grille jusqu'au 31/12/2026 seulement. Sanitaires ouverts du 15/04 au 23/10/2026.",
+    "price": "14,05 € / 24 h jusqu’au 31 décembre 2027, taxe de séjour de 1,32 € comprise. Forfait 5 h avec services : 6 €.",
+    "status": "Aire Camping-Car Park, rue de Sassé, près du stade Picard. Sanitaires saisonniers.",
     "source": "https://data.paysdelaloire.fr/explore/dataset/234400034_070-001_offre-touristique-aires-de-camping-car-rpdl/",
     "latitude": 47.305,
     "longitude": 0.061731,
@@ -10093,9 +10093,9 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/brain-sur-allonnes",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/brain-sur-allonnes",
     "servicesSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/maine-et-loire/brain-sur-allonnes",
-    "priceCheckedAt": "2026-11-11",
-    "priceVerification": "tarif_2026_confirme_2027_partiel",
-    "priceEvidenceNote": "Lot 333 (11/11/2026) : page officielle CAMPING-CAR PARK : tarif de base 12,73 €/24 h du 01/11/2026 au 31/12/2027, parking 5 h 6 €. La taxe affichée pour 2026 est de 1,32 €/24 h (jusqu'au 31/12/2026), soit 14,05 € TTC pour le reste de 2026 ; la taxe 2027 reste à confirmer. Sanitaires saisonniers 15/04–23/10/2026."
+    "priceCheckedAt": "2026-11-28",
+    "priceVerification": "tarif_operateur_verifie",
+    "priceEvidenceNote": "14,05 € / 24 h jusqu’au 31 décembre 2027, taxe de séjour de 1,32 € comprise. Forfait 5 h avec services : 6 €."
   },
   {
     "department": "44",
@@ -10366,7 +10366,7 @@
       "Bloc sanitaire ouvert en saison estivale uniquement",
       "Aire de pique-nique et jeux à proximité"
     ],
-    "price": "Tarif 2026 : forfait nuitée + services de 13,14 € à 15,14 €, taxe de séjour incluse.",
+    "price": "13,17 € / 24 h en 2027, taxe de séjour de 0,44 € comprise. Forfait 5 h avec services : 6 €.",
     "status": "Aire CAMPING-CAR PARK au camping La Rivière, Nyoiseau. Accès camping-car toute l'année, mais sanitaires ouverts seulement du 3e week-end de juin au 2e week-end de septembre ; vérifier les services saisonniers.",
     "source": "https://data.paysdelaloire.fr/explore/dataset/234400034_070-001_offre-touristique-aires-de-camping-car-rpdl/",
     "latitude": 47.71266,
@@ -10377,11 +10377,11 @@
     "importReview": "Lot 333 (11/11/2026) : Anjou Tourisme affiche pour 2026 un forfait nuitée + services de 13,14 à 15,14 €, taxe comprise. Accès toute l'année 24 h/24 ; bloc sanitaire ouvert uniquement du 3e week-end de juin au 2e week-end de septembre.",
     "sourceId": "ACCAMPDL049V50014Z",
     "sourceOfficial": "https://www.anjou-tourisme.com/fr/diffusio/camping-car/aire-de-camping-car-park-au-camping-la-riviere-segre-en-anjou-bleu_TFOACCAMPDL049V50014Z",
-    "priceSource": "https://www.anjou-tourisme.com/fr/diffusio/camping-car/aire-de-camping-car-park-au-camping-la-riviere-segre-en-anjou-bleu_TFOACCAMPDL049V50014Z",
+    "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/49-maine-et-loire/segre-en-anjou-bleu-nyoiseau?areaType=camping",
     "servicesSource": "https://www.anjou-tourisme.com/fr/diffusio/camping-car/aire-de-camping-car-park-au-camping-la-riviere-segre-en-anjou-bleu_TFOACCAMPDL049V50014Z",
-    "priceCheckedAt": "2026-11-11",
-    "priceVerification": "tarif_variable_confirme_2026",
-    "priceEvidenceNote": "Lot 333 (11/11/2026) : Anjou Tourisme affiche pour 2026 un forfait nuitée + services de 13,14 à 15,14 €, taxe comprise. Accès toute l'année 24 h/24 ; bloc sanitaire ouvert uniquement du 3e week-end de juin au 2e week-end de septembre."
+    "priceCheckedAt": "2026-11-28",
+    "priceVerification": "tarif_operateur_verifie",
+    "priceEvidenceNote": "13,17 € / 24 h en 2027, taxe de séjour de 0,44 € comprise. Forfait 5 h avec services : 6 €."
   },
   {
     "department": "53",
@@ -11924,7 +11924,7 @@
       "Aire en bord de Loire et piste cyclable",
       "Wi-Fi et gestion des déchets à proximité"
     ],
-    "price": "Tarif de base à partir du 01/11/2026 : 13,34 € / 24 h + taxe de séjour 1,32 € / 24 h, soit 14,66 € / 24 h. Taxe publiée jusqu'au 31/12/2027. Parking 5 h + services : 6 €.",
+    "price": "14,72 € / 24 h jusqu’au 30 avril 2027, puis 16,62 € du 1er mai au 30 octobre et 14,72 € du 31 octobre au 31 décembre 2027. Taxe de séjour de 1,32 € comprise. Forfait 5 h avec services : 6 €.",
     "status": "Aire CAMPING-CAR PARK de Saumur Île d'Offard, rue de Verden ; 35 emplacements ombragés. Tarif dynamique : vérifier le montant affiché avant le départ.",
     "source": "https://data.paysdelaloire.fr/explore/dataset/234400034_070-001_offre-touristique-aires-de-camping-car-rpdl/",
     "latitude": 47.260823,
@@ -11937,9 +11937,9 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/49-maine-et-loire/saumur?areaType=aire-etape-camping-car",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/49-maine-et-loire/saumur?areaType=aire-etape-camping-car",
     "servicesSource": "https://www.campingcarpark.com/fr_FR/camping-car/pays-de-la-loire/49-maine-et-loire/saumur?areaType=aire-etape-camping-car",
-    "priceCheckedAt": "2026-11-11",
-    "priceVerification": "tarif_2027_confirme",
-    "priceEvidenceNote": "Lot 334 (11/11/2026) : grille officielle CAMPING-CAR PARK : tarif de base 13,34 €/24 h du 01/11/2026 au 31/12/2027, taxe de séjour 1,32 €/24 h jusqu'au 31/12/2027, soit 14,66 €/24 h ; parking 5 h + services à 6 €. Tarif actuel susceptible d'évoluer."
+    "priceCheckedAt": "2026-11-28",
+    "priceVerification": "tarif_operateur_verifie",
+    "priceEvidenceNote": "14,72 € / 24 h jusqu’au 30 avril 2027, puis 16,62 € du 1er mai au 30 octobre et 14,72 € du 31 octobre au 31 décembre 2027. Taxe de séjour de 1,32 € comprise. Forfait 5 h avec services : 6 €."
   },
   {
     "department": "72",
@@ -12015,7 +12015,7 @@
       "Wi-Fi",
       "Pique-nique et déchets"
     ],
-    "price": "Tarif en cours 2026 : 14,50 € / 24 h hors taxe + taxe de séjour 0,88 €, soit 15,38 € / 24 h jusqu'au 31/12/2026. Tarif de base annoncé pour 2027 : 13,74 € / 24 h ; taxe 2027 à confirmer.",
+    "price": "15,38 € / 24 h jusqu’au 31 décembre 2026, puis 14,62 € / 24 h en 2027, taxe de séjour de 0,88 € comprise. Forfait 5 h avec services : 6 €.",
     "status": "Aire CAMPING-CAR PARK de Saint-Aubin-de-Luigné, rue Jean-Pontoise. Tarif dynamique et taxe distincte ; vérifier le montant avant arrivée.",
     "source": "https://data.paysdelaloire.fr/explore/dataset/234400034_070-001_offre-touristique-aires-de-camping-car-rpdl/",
     "latitude": 47.328345,
@@ -12028,9 +12028,9 @@
     "sourceOfficial": "https://www.campingcarpark.com/es_ES/estancia-autocaravanas/pays-de-la-loire/maine-et-loire/val-du-layon?areaType=aire-etape-camping-car",
     "priceSource": "https://www.campingcarpark.com/es_ES/estancia-autocaravanas/pays-de-la-loire/maine-et-loire/val-du-layon?areaType=aire-etape-camping-car",
     "servicesSource": "https://www.campingcarpark.com/es_ES/estancia-autocaravanas/pays-de-la-loire/maine-et-loire/val-du-layon?areaType=aire-etape-camping-car",
-    "priceCheckedAt": "2026-11-11",
-    "priceVerification": "tarif_2026_confirme_2027_partiel",
-    "priceEvidenceNote": "Lot 335 (11/11/2026) : grille officielle CAMPING-CAR PARK consultée : tarif de base 14,50 €/24 h du 05/06 au 31/12/2026 et taxe 0,88 €/24 h, soit 15,38 €/24 h. Base 2027 affichée à 13,74 € ; taxe de séjour 2027 non confirmée dans la grille consultée."
+    "priceCheckedAt": "2026-11-28",
+    "priceVerification": "tarif_operateur_verifie",
+    "priceEvidenceNote": "15,38 € / 24 h jusqu’au 31 décembre 2026, puis 14,62 € / 24 h en 2027, taxe de séjour de 0,88 € comprise. Forfait 5 h avec services : 6 €."
   },
   {
     "department": "53",
