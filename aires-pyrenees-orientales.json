@@ -482,11 +482,11 @@
   {
     "department": "66",
     "name": "Aire de camping car Dorres",
-    "city": "Commune à confirmer",
+    "city": "Dorres",
     "type": "Aire de camping-car (à vérifier)",
     "services": [],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Tarif du stationnement non publié par l’office de tourisme.",
+    "status": "Parking des bains. Stationnement toléré pour une nuit, sans installation extérieure, selon l’office de tourisme.",
     "source": "https://www.openstreetmap.org/way/1308357434",
     "latitude": 42.4870732,
     "longitude": 1.9445171,
@@ -494,18 +494,21 @@
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "À contrôler avant déplacement",
-    "sourceId": "way/1308357434"
+    "sourceId": "way/1308357434",
+    "priceSource": "https://www.tourisme-pyreneesorientales.com/sorganiser/trouver-un-hebergement/campings-et-aires-de-camping-car/aire-de-stationnement-dorres-dorres-fr-5744289/",
+    "tariffSource": "https://www.tourisme-pyreneesorientales.com/sorganiser/trouver-un-hebergement/campings-et-aires-de-camping-car/aire-de-stationnement-dorres-dorres-fr-5744289/",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "66",
     "name": "Aire Camping-cars Rodès",
-    "city": "Commune à confirmer",
+    "city": "Rodès",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Tarif indicatif : 5 € les 24 h selon un annuaire spécialisé, qui affiche séparément 3 € pour les services et 3 € pour l’électricité. Barème actuel à confirmer.",
+    "status": "Aire de stationnement et de services à Rodès.",
     "source": "https://www.openstreetmap.org/way/1350088539",
     "latitude": 42.6554434,
     "longitude": 2.5623282,
@@ -514,18 +517,21 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/1350088539",
-    "servicesSource": "https://www.openstreetmap.org/way/1350088539"
+    "servicesSource": "https://www.openstreetmap.org/way/1350088539",
+    "priceSource": "https://www.i-campingcar.fr/aires.php?ville=RODES",
+    "tariffSource": "https://www.i-campingcar.fr/aires.php?ville=RODES",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "66",
-    "name": "Aire de Camping-car Camping International du Roussilon",
-    "city": "Commune à confirmer",
+    "name": "Aire de camping-car du Camping International du Roussillon",
+    "city": "Salses-le-Château",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "Tarif de l’aire à confirmer auprès du camping. Un annuaire affiche 19,50 € à titre indicatif.",
+    "status": "Aire du Camping International du Roussillon, route D900. Réservation conseillée par l’exploitant.",
     "source": "https://www.openstreetmap.org/way/1370377963",
     "latitude": 42.8427921,
     "longitude": 2.9265688,
@@ -534,7 +540,11 @@
     "dataAttribution": "© OpenStreetMap contributors",
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
     "sourceId": "way/1370377963",
-    "servicesSource": "https://www.openstreetmap.org/way/1370377963"
+    "servicesSource": "https://www.openstreetmap.org/way/1370377963",
+    "priceSource": "https://caraplace.ch/fr/placeme/aire-de-camping-car-camping-international-du-roussilon-23771",
+    "tariffSource": "https://caraplace.ch/fr/placeme/aire-de-camping-car-camping-international-du-roussilon-23771",
+    "priceCheckedAt": "2026-11-28",
+    "sourceOfficial": "https://camping-roussillon.fr/aire-de-camping-car/"
   },
   {
     "department": "66",
@@ -543,7 +553,7 @@
     "city": "Argelès-sur-Mer",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "15,60 € / 24 h (dont 1,72 € de taxe de séjour ; tarif affiché le 13/11/2026).",
+    "price": "15,60 € les 24 h jusqu’au 31 décembre 2027, dont 1,72 € de taxe de séjour, pendant les périodes d’ouverture. Forfait 5 h avec services : 6 €.",
     "status": "Ouverte ; 21 places. L’opérateur indique une fermeture annuelle en juillet-août, aux dates variables selon l’année.",
     "latitude": 42.57542,
     "longitude": 3.042444,
@@ -551,12 +561,13 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/argeles-aire-du-soleil",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/argeles-aire-du-soleil",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/argeles-aire-du-soleil",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacity": 21,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/argeles-aire-du-soleil",
     "address": "Route du Littoral, 66700 Argelès-sur-Mer",
     "importReview": "Fiche CAMPING-CAR PARK vérifiée le 2026-11-13.",
-    "verificationNote": "GPS, statut, capacité et tarif consultés sur la fiche officielle le 2026-11-13. Services OSM non reconfirmés."
+    "verificationNote": "GPS, statut, capacité et tarif consultés sur la fiche officielle le 2026-11-13. Services OSM non reconfirmés.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "66",
@@ -565,7 +576,7 @@
     "city": "Vinça",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "15,46 € / 24 h (dont 1,70 € de taxe de séjour ; tarif affiché le 13/11/2026).",
+    "price": "15,46 € les 24 h jusqu’au 31 décembre 2027, dont 1,70 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Ouverte ; 35 places.",
     "latitude": 42.64943,
     "longitude": 2.532145,
@@ -573,12 +584,13 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/vinca-le-lac",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/vinca-le-lac",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/vinca-le-lac",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacity": 35,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/vinca-le-lac",
     "address": "Base nautique, lac des Escoumes, 66320 Vinça",
     "importReview": "Fiche CAMPING-CAR PARK vérifiée le 2026-11-13.",
-    "verificationNote": "GPS, statut, capacité et tarif consultés sur la fiche officielle le 2026-11-13. Services OSM non reconfirmés."
+    "verificationNote": "GPS, statut, capacité et tarif consultés sur la fiche officielle le 2026-11-13. Services OSM non reconfirmés.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "66",
@@ -587,7 +599,7 @@
     "city": "Alénya",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "15,34 € / 24 h (dont 1,60 € de taxe de séjour ; tarif affiché le 13/11/2026).",
+    "price": "15,34 € les 24 h jusqu’au 31 décembre 2027, dont 1,60 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Ouverte ; 31 places. Services du camping accessibles d’avril à septembre selon les conditions indiquées par l’opérateur.",
     "latitude": 42.63622,
     "longitude": 2.986533,
@@ -595,12 +607,13 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/alenya-la-colomine-del-mar",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/alenya-la-colomine-del-mar",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/alenya-la-colomine-del-mar",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacity": 31,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/alenya-la-colomine-del-mar",
     "address": "Route de Saint-Cyprien, 66200 Alénya",
     "importReview": "Fiche CAMPING-CAR PARK vérifiée le 2026-11-13.",
-    "verificationNote": "GPS, statut, capacité et tarif consultés sur la fiche officielle le 2026-11-13. Services OSM non reconfirmés."
+    "verificationNote": "GPS, statut, capacité et tarif consultés sur la fiche officielle le 2026-11-13. Services OSM non reconfirmés.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "66",
@@ -609,7 +622,7 @@
     "city": "Cases-de-Pène",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "16,50 € / 24 h (dont 1,70 € de taxe de séjour ; tarif affiché le 13/11/2026).",
+    "price": "16,50 € les 24 h jusqu’au 31 décembre 2027, dont 1,70 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Ouverte ; 21 places.",
     "latitude": 42.78082,
     "longitude": 2.789943,
@@ -617,12 +630,13 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/cases-de-pene",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/cases-de-pene",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/cases-de-pene",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacity": 21,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/cases-de-pene",
     "address": "Route de Saint-Paul, 66600 Cases-de-Pène",
     "importReview": "Fiche CAMPING-CAR PARK vérifiée le 2026-11-13.",
-    "verificationNote": "GPS, statut, capacité et tarif consultés sur la fiche officielle le 2026-11-13. Services OSM non reconfirmés."
+    "verificationNote": "GPS, statut, capacité et tarif consultés sur la fiche officielle le 2026-11-13. Services OSM non reconfirmés.",
+    "priceCheckedAt": "2026-11-28"
   },
   {
     "department": "66",
@@ -631,7 +645,7 @@
     "city": "Amélie-les-Bains-Palalda",
     "type": "Aire d’étape CAMPING-CAR PARK",
     "services": [],
-    "price": "16,77 € / 24 h (dont 1,44 € de taxe de séjour ; tarif affiché le 13/11/2026).",
+    "price": "16,77 € les 24 h jusqu’au 31 décembre 2027, dont 1,44 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Ouverte ; 44 places.",
     "latitude": 42.48133,
     "longitude": 2.681903,
@@ -639,11 +653,12 @@
     "sourceOfficial": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/amelie-les-bains-palalda",
     "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/amelie-les-bains-palalda",
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/amelie-les-bains-palalda",
-    "priceVerifiedOn": "2026-11-13",
+    "priceVerifiedOn": "2026-11-28",
     "capacity": 44,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/amelie-les-bains-palalda",
     "address": "Carrer del Pardal, 66110 Amélie-les-Bains-Palalda",
     "importReview": "Fiche CAMPING-CAR PARK vérifiée le 2026-11-13.",
-    "verificationNote": "L’opérateur situe l’aire à Carrer del Pardal (GPS officiel 42.48133, 2.681903). Le lieu OSM « Camping Amélia » est à environ 700 m ; faute de correspondance certaine, les deux entrées ne sont pas fusionnées."
+    "verificationNote": "L’opérateur situe l’aire à Carrer del Pardal (GPS officiel 42.48133, 2.681903). Le lieu OSM « Camping Amélia » est à environ 700 m ; faute de correspondance certaine, les deux entrées ne sont pas fusionnées.",
+    "priceCheckedAt": "2026-11-28"
   }
 ]
