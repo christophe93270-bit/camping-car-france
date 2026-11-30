@@ -291,7 +291,7 @@
   },
   {
     "department": "70",
-    "name": "Aire de stationnement camping car Coravillers",
+    "name": "Aire de services pour camping-cars de Corravillers",
     "city": "Corravillers",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
@@ -299,8 +299,8 @@
       "Eau",
       "Électricité"
     ],
-    "price": "Stationnement gratuit ; eau et électricité : tarif non confirmé",
-    "status": "2 emplacements gratuits, ouverts toute l'année sans réservation selon Haute-Saône Tourisme ; disponibilité actuelle à confirmer.",
+    "price": "Stationnement gratuit. Dernier barème intercommunal retrouvé : 2,50 € les 25 min d’électricité ou 2,50 € les 150 L d’eau. Prix actuel à la borne à confirmer.",
+    "status": "Deux places près de la mairie, ouvertes toute l’année sans réservation selon Haute-Saône Tourisme.",
     "source": "https://www.openstreetmap.org/way/1232043298",
     "latitude": 47.8943651,
     "longitude": 6.6216954,
@@ -313,7 +313,9 @@
     "cityVerificationNote": "Commune recoupée avec le nom de la fiche OSM et le répertoire Haute-Saône Tourisme quand disponible ; emplacement GPS à vérifier indépendamment.",
     "address": "Place de la Mairie, 70310 Corravillers",
     "sourceOfficial": "https://hautesaonetourisme.com/offres/aire-de-services-pour-camping-cars-corravillers-fr-4909776/",
-    "priceSource": "https://hautesaonetourisme.com/offres/aire-de-services-pour-camping-cars-corravillers-fr-4909776/"
+    "priceSource": "https://www.cc-1000etangs.fr/20230524153028.pdf",
+    "tariffSource": "https://www.cc-1000etangs.fr/20230524153028.pdf",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "70",
@@ -326,8 +328,8 @@
       "Vidange eaux usées",
       "Vidange WC"
     ],
-    "price": "Stationnement gratuit ; borne eau/électricité : 2 € selon Haute-Saône Tourisme",
-    "status": "6 places, ouvert toute l'année sans réservation selon Haute-Saône Tourisme",
+    "price": "Stationnement gratuit. Haute-Saône Tourisme indique une borne eau et électricité à 2 €. Une délibération intercommunale indique 2,50 € par service. Vérifier le tarif à la borne.",
+    "status": "Six places rue des Chars, près du stade, ouvertes toute l’année sans réservation selon Haute-Saône Tourisme.",
     "source": "https://www.openstreetmap.org/way/1232045366",
     "latitude": 47.837466,
     "longitude": 6.5603453,
@@ -341,7 +343,10 @@
     "address": "Rue des Chars, 70310 Faucogney-et-la-Mer",
     "sourceOfficial": "https://hautesaonetourisme.com/offres/aire-de-services-pour-camping-cars-faucogney-et-la-mer-fr-4909775/",
     "priceSource": "https://hautesaonetourisme.com/offres/aire-de-services-pour-camping-cars-faucogney-et-la-mer-fr-4909775/",
-    "relatedSource": "https://hautesaonetourisme.com/offres/aire-de-services-pour-camping-cars-faucogney-et-la-mer-fr-4913776/"
+    "relatedSource": "https://hautesaonetourisme.com/offres/aire-de-services-pour-camping-cars-faucogney-et-la-mer-fr-4913776/",
+    "tariffSource": "https://hautesaonetourisme.com/offres/aire-de-services-pour-camping-cars-faucogney-et-la-mer-fr-4909775/",
+    "priceCheckedAt": "2026-11-30",
+    "verificationNote": "Délibération intercommunale concernant les bornes de Faucogney, Écromagny et Corravillers : https://www.cc-1000etangs.fr/20230524153028.pdf"
   },
   {
     "department": "70",
@@ -354,7 +359,7 @@
       "Électricité",
       "Vidange eaux usées"
     ],
-    "price": "6 € pour 24 h selon le site officiel de la commune (consulté en octobre 2026) ; à reconfirmer avant déplacement",
+    "price": "6 € les 24 h selon la mairie. Séjour limité à cinq nuits consécutives.",
     "status": "4 places selon la mairie ; stationnement limité à 5 nuits consécutives. Le guide touristique 2026 annonce 10 places et 5 € : divergence signalée, privilégier le règlement communal.",
     "source": "https://www.openstreetmap.org/way/1272703803",
     "latitude": 47.6974452,
@@ -368,7 +373,10 @@
     "cityVerificationNote": "Commune recoupée avec le nom de la fiche OSM et le répertoire Haute-Saône Tourisme quand disponible ; emplacement GPS à vérifier indépendamment.",
     "address": "3 voie des Halles, 70240 Saulx",
     "sourceOfficial": "https://saulx.fr/fr/rb/1213110/aire-de-camping-car-8",
-    "priceSource": "https://saulx.fr/fr/rb/1213110/aire-de-camping-car-8"
+    "priceSource": "https://saulx.fr/fr/rb/1213110/aire-de-camping-car-8",
+    "tariffSource": "https://saulx.fr/fr/rb/1213110/aire-de-camping-car-8",
+    "priceCheckedAt": "2026-11-30",
+    "priceVerifiedOn": "2026-11-30"
   },
   {
     "department": "70",
@@ -382,8 +390,8 @@
       "WC publics",
       "Poubelles"
     ],
-    "price": "Gratuit selon Haute-Saône Tourisme",
-    "status": "5 emplacements gratuits ; borne électrique 32 A, eau, vidange et WC publics selon Haute-Saône Tourisme ; disponibilité à vérifier sur place",
+    "price": "Aire annoncée gratuite par Haute-Saône Tourisme.",
+    "status": "Cinq emplacements, avec raccordement électrique, eau, vidange et toilettes selon Haute-Saône Tourisme.",
     "source": "https://www.openstreetmap.org/way/1296411564",
     "latitude": 47.4190995,
     "longitude": 5.7035127,
@@ -396,7 +404,10 @@
     "cityVerificationNote": "Commune recoupée avec le nom de la fiche OSM et le répertoire Haute-Saône Tourisme quand disponible ; emplacement GPS à vérifier indépendamment.",
     "address": "14 place de l'Église, 70100 Velesmes-Échevanne",
     "sourceOfficial": "https://hautesaonetourisme.com/offres/aire-de-camping-cars-velesmes-echevanne-fr-5316302/",
-    "priceSource": "https://hautesaonetourisme.com/offres/aire-de-camping-cars-velesmes-echevanne-fr-5316302/"
+    "priceSource": "https://hautesaonetourisme.com/offres/aire-de-camping-cars-velesmes-echevanne-fr-5316302/",
+    "tariffSource": "https://hautesaonetourisme.com/offres/aire-de-camping-cars-velesmes-echevanne-fr-5316302/",
+    "priceCheckedAt": "2026-11-30",
+    "priceVerifiedOn": "2026-11-30"
   },
   {
     "department": "70",
@@ -407,8 +418,8 @@
       "Eau",
       "Électricité"
     ],
-    "price": "Stationnement gratuit ; eau et électricité : 2 € selon Haute-Saône Tourisme",
-    "status": "Capacité à vérifier : description touristique 6 places, rubrique capacité 4 places",
+    "price": "Stationnement gratuit. Borne eau et électricité à 2 € selon Haute-Saône Tourisme.",
+    "status": "Aire du Pommier de la Côte près du stade. L’office de tourisme indique 6 places dans le descriptif et 4 dans la rubrique capacité.",
     "source": "https://www.openstreetmap.org/way/1297481956",
     "latitude": 47.8494008,
     "longitude": 6.4746246,
@@ -421,7 +432,10 @@
     "cityVerificationNote": "Commune recoupée avec le nom de la fiche OSM et le répertoire Haute-Saône Tourisme quand disponible ; emplacement GPS à vérifier indépendamment.",
     "address": "Rue des Mélèzes, 70280 Raddon-et-Chapendu",
     "sourceOfficial": "https://hautesaonetourisme.com/offres/aire-daccueil-de-camping-cars-raddon-et-chapendu-fr-4910882/",
-    "priceSource": "https://hautesaonetourisme.com/offres/aire-daccueil-de-camping-cars-raddon-et-chapendu-fr-4910882/"
+    "priceSource": "https://hautesaonetourisme.com/offres/aire-daccueil-de-camping-cars-raddon-et-chapendu-fr-4910882/",
+    "tariffSource": "https://hautesaonetourisme.com/offres/aire-daccueil-de-camping-cars-raddon-et-chapendu-fr-4910882/",
+    "priceCheckedAt": "2026-11-30",
+    "priceVerifiedOn": "2026-11-30"
   },
   {
     "department": "70",
@@ -430,14 +444,14 @@
     "address": "Rue des Grandes Bouteilles, 70160 Faverney",
     "latitude": 47.766234,
     "longitude": 6.092629,
-    "price": "Tarifs publiés pour 2025 : eau 2 € / 10 min ; électricité 2 € / heure ; vidanges indiquées sans supplément. Tarifs et fonctionnement en 2026 non confirmés.",
+    "price": "Barème indicatif publié pour 2025 : 2 € les 10 min d’eau et 2 € par heure d’électricité. Tarif actuel et fonctionnement à confirmer.",
     "services": [
       "Eau",
       "Électricité",
       "Vidange eaux usées",
       "Vidange WC"
     ],
-    "status": "Borne de services rue des Grandes Bouteilles : Camping-car.com annonce une ouverture annuelle et une borne créée en 2019, avec eau et électricité payantes aux tarifs 2025. L'ouverture et le fonctionnement effectifs en 2026 ne sont pas vérifiés auprès de la mairie. Ne pas confondre avec le stationnement signalé place du Gymnase.",
+    "status": "Borne rue des Grandes Bouteilles, distincte du stationnement signalé place du Gymnase.",
     "source": "https://www.camping-car.com/aires/45907-aire-communale/",
     "type": "Aire de camping-car",
     "gpsSource": "https://www.camping-car.com/aires/45907-aire-communale/",
@@ -446,7 +460,9 @@
     "servicesSource": "https://www.camping-car.com/aires/45907-aire-communale/",
     "importReview": "Contrôle octobre 2026 : Camping-car.com publie des tarifs datés de 2025, mais aucune source municipale consultée ne confirme le fonctionnement actuel. Coordonnées de la mairie confirmées par Service-Public. | 18/10/2026 : contrôle de la fiche Camping-car.com : « forfait services gratuit » signifie que la vidange est annoncée sans supplément, mais l'eau (2 €/10 min) et l'électricité (2 €/h) sont payantes selon barème 2025. Reformulation du prix pour éviter de présenter tous les services comme gratuits ; fonctionnement 2026 toujours non confirmé.",
     "relatedSource": "https://campingcar76.fr/Site%20P08%2070%20Aires%20services%20Haute%20Saone%20%28Franche%20Comte%29.htm",
-    "verificationContact": "Mairie de Faverney : 03 84 91 30 71 ; https://www.ville-faverney.com/la-mairie"
+    "verificationContact": "Mairie de Faverney : 03 84 91 30 71 ; https://www.ville-faverney.com/la-mairie",
+    "tariffSource": "https://www.camping-car.com/aires/45907-aire-communale/",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "70",
@@ -455,17 +471,19 @@
     "address": "Esplanade Charles de Gaulle, 70200 Lure",
     "latitude": 47.6832906,
     "longitude": 6.5000809,
-    "price": "Non confirmé",
+    "price": "Tarif et autorisation de stationnement des camping-cars à confirmer.",
     "services": [],
-    "status": "Marché hebdomadaire officiel sur l'esplanade chaque mardi de 8 h à 12 h : stationnement perturbé ou indisponible pendant l'installation et le marché. Autorisation spécifique camping-car, capacité de 100 places et autres restrictions non confirmées.",
+    "status": "Esplanade Charles-de-Gaulle. La mairie y annonce un marché le mardi de 8 h à 12 h.",
     "source": "https://www.camping-car.com/aires/34745-aire-de-stationnement/",
     "type": "Aire de camping-car",
     "gpsSource": "https://www.camping-car.com/aires/34745-aire-de-stationnement/",
     "sourceId": "camping-car.com/34745",
-    "priceSource": "https://www.camping-car.com/aires/34745-aire-de-stationnement/",
+    "priceSource": "https://www.lure.fr/centre-ville-osez-lure/marches-hebdomadaires/",
     "servicesSource": "https://www.camping-car.com/aires/34745-aire-de-stationnement/",
     "importReview": "Source officielle municipale : marché chaque mardi matin de 8 h à 12 h sur l'Esplanade Charles de Gaulle. La mairie ne confirme pas dans cette source 100 places camping-car ni une interdiction réglementaire permanente ; ne pas les affirmer.",
-    "sourceOfficial": "https://www.lure.fr/centre-ville-osez-lure/marches-hebdomadaires/"
+    "sourceOfficial": "https://www.lure.fr/centre-ville-osez-lure/marches-hebdomadaires/",
+    "tariffSource": "https://www.lure.fr/centre-ville-osez-lure/marches-hebdomadaires/",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "70",
@@ -474,9 +492,9 @@
     "address": "Place du Champ de Foire, 70270 Mélisey",
     "latitude": 47.7519116,
     "longitude": 6.5839855,
-    "price": "Non confirmé",
+    "price": "Tarif du stationnement non publié dans les sources consultées.",
     "services": [],
-    "status": "5 places et stationnement limité à 24 h selon Camping-car.com ; marché chaque mercredi matin place du Champ de Foire confirmé par la mairie. Stationnement à éviter pendant le marché ; restrictions précises à vérifier sur place.",
+    "status": "Cinq places et limite de 24 h signalées par Camping-car.com. Marché le mercredi matin selon la mairie.",
     "source": "https://www.camping-car.com/aires/34746-aire-de-stationnement/",
     "type": "Aire de camping-car",
     "gpsSource": "https://www.camping-car.com/aires/34746-aire-de-stationnement/",
@@ -484,7 +502,9 @@
     "priceSource": "https://www.camping-car.com/aires/34746-aire-de-stationnement/",
     "servicesSource": "https://www.camping-car.com/aires/34746-aire-de-stationnement/",
     "importReview": "La commune confirme le marché le mercredi matin sur la place du Champ de Foire ; les 5 places et 24 h proviennent de Camping-car.com, pas du site municipal. Ne pas présenter une interdiction réglementaire municipale comme officiellement établie.",
-    "sourceOfficial": "https://melisey.fr/melisey-pratique/les-commerces/"
+    "sourceOfficial": "https://melisey.fr/melisey-pratique/les-commerces/",
+    "tariffSource": "https://www.camping-car.com/aires/34746-aire-de-stationnement/",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "70",
@@ -493,7 +513,7 @@
     "address": "1 Le Pré Saônier, 70500 Corre",
     "latitude": 47.913130560934,
     "longitude": 5.9933318922043,
-    "price": "À partir de 15 €/jour pour un emplacement électrifié avec assainissement selon Haute-Saône Tourisme ; prix actuel à confirmer",
+    "price": "À partir de 15 € par jour pour un emplacement avec électricité et assainissement selon Haute-Saône Tourisme. Prix 2027 à confirmer.",
     "services": [
       "Stationnement camping-car",
       "Eau",
@@ -504,7 +524,7 @@
       "Wi-Fi",
       "Laverie"
     ],
-    "status": "32 emplacements ; ouverture annoncée toute l'année par Haute-Saône Tourisme. Camping-car.com mentionne une période plus courte pour la borne : horaires des services à confirmer.",
+    "status": "Marina Corre, 32 emplacements annoncés. Horaires de la borne à confirmer.",
     "source": "https://www.camping-car.com/aires/16316-aire-privee/",
     "type": "Aire de camping-car",
     "gpsSource": "https://www.camping-car.com/aires/16316-aire-privee",
@@ -513,7 +533,10 @@
     "servicesSource": "https://hautesaonetourisme.com/offres/aire-pour-camping-car-marina-corre-corre-fr-4911429/",
     "importReview": "Même établissement que Fluvial Loisirs : Camping-car.com et Campercontact donnent le même numéro de téléphone et des coordonnées proches. Destination 70 annonce 32 emplacements ; ne pas ajouter de fiche doublon. Divergence des dates de services à confirmer.",
     "sourceOfficial": "https://hautesaonetourisme.com/offres/aire-pour-camping-car-marina-corre-corre-fr-4911429/",
-    "relatedSource": "https://www.campercontact.com/fr/france/bourgogne-franche-comte/corre/2121/fluvial-loisirs"
+    "relatedSource": "https://www.campercontact.com/fr/france/bourgogne-franche-comte/corre/2121/fluvial-loisirs",
+    "tariffSource": "https://hautesaonetourisme.com/offres/aire-pour-camping-car-marina-corre-corre-fr-4911429/",
+    "priceCheckedAt": "2026-11-30",
+    "priceVerifiedOn": "2026-11-30"
   },
   {
     "department": "70",
@@ -522,14 +545,14 @@
     "address": "3 chemin de la Colombière, 70140 Pesmes",
     "latitude": 47.2767768,
     "longitude": 5.5661834,
-    "price": "Services eau/vidange/électricité : 9 à 13 € selon Haute-Saône Tourisme (à confirmer)",
+    "price": "Forfait eau, vidange et électricité affiché de 9 à 13 € par Haute-Saône Tourisme. Tarif de nuitée du camping à confirmer séparément.",
     "services": [
       "Eau",
       "Électricité",
       "Vidange eaux usées",
       "Vidange WC"
     ],
-    "status": "Borne Flot Bleu, 1 emplacement de services selon Haute-Saône Tourisme ; camping distinct à vérifier",
+    "status": "Borne Flot Bleu au 3 chemin de la Colombière. Un emplacement de services annoncé.",
     "source": "https://www.camping-car.com/aires/4620-la-colombiere/",
     "type": "Camping accueillant les camping-cars",
     "gpsSource": "https://www.camping-car.com/aires/4620-la-colombiere/",
@@ -537,7 +560,9 @@
     "priceSource": "https://hautesaonetourisme.com/offres/aire-de-camping-cars-flot-bleu-pesmes-fr-4909709/",
     "servicesSource": "https://www.camping-car.com/aires/4620-la-colombiere/",
     "importReview": "Fiche Camping-car.com ; coordonnées et informations publiées par l'annuaire, accès et tarifs à vérifier sur place.",
-    "sourceOfficial": "https://hautesaonetourisme.com/offres/aire-de-camping-cars-flot-bleu-pesmes-fr-4909709/"
+    "sourceOfficial": "https://hautesaonetourisme.com/offres/aire-de-camping-cars-flot-bleu-pesmes-fr-4909709/",
+    "tariffSource": "https://hautesaonetourisme.com/offres/aire-de-camping-cars-flot-bleu-pesmes-fr-4909709/",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "70",
