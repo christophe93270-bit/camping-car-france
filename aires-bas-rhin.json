@@ -8,8 +8,8 @@
       "Stationnement gratuit (10 places)",
       "Toilettes"
     ],
-    "price": "Stationnement gratuit ; accès libre toute l'année 24 h/24 selon l'office de tourisme.",
-    "status": "Parking public de la piscine municipale, distinct de l'aire de services Pépinière rue de la Messagerie. 10 emplacements camping-cars annoncés ; toilettes mentionnées par la fiche touristique.",
+    "price": "Stationnement gratuit selon l’office de tourisme.",
+    "status": "Parking de la piscine municipale, accessible toute l’année 24 h sur 24.",
     "source": "https://www.openstreetmap.org/node/4720603322",
     "latitude": 49.0377528,
     "longitude": 7.9350488,
@@ -22,7 +22,11 @@
       "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/bas-rhin"
     ],
     "address": "Boulevard Clémenceau, parking de la piscine municipale, 67160 Wissembourg",
-    "sourceOfficial": "https://www.alsace-verte.com/aires-camping-cars/aire-de-stationnement-pour-camping-car-piscine/"
+    "sourceOfficial": "https://www.alsace-verte.com/aires-camping-cars/aire-de-stationnement-pour-camping-car-piscine/",
+    "priceSource": "https://www.alsace-verte.com/aires-camping-cars/aire-de-stationnement-pour-camping-car-piscine/",
+    "tariffSource": "https://www.alsace-verte.com/aires-camping-cars/aire-de-stationnement-pour-camping-car-piscine/",
+    "priceCheckedAt": "2026-11-30",
+    "priceVerifiedOn": "2026-11-30"
   },
   {
     "department": "67",
@@ -32,8 +36,8 @@
     "services": [
       "Stationnement public (3 places)"
     ],
-    "price": "Non publié",
-    "status": "Parking public sur le parking de la salle socioculturelle, rue du Stade. L'office de tourisme Alsace Verte confirme 3 emplacements pour camping-cars. Aucun équipement de service ni tarif n'est publié dans la fiche.",
+    "price": "Tarif non publié par l’office de tourisme.",
+    "status": "Trois emplacements sur le parking de la salle socioculturelle, rue du Stade.",
     "source": "https://www.openstreetmap.org/node/4720618210",
     "latitude": 49.0254752,
     "longitude": 7.8197263,
@@ -43,7 +47,10 @@
     "importReview": "À contrôler avant déplacement | 18/10/2026 : commune déduite de l'intitulé et de la position OSM ; à recouper avec une source officielle. | 18/10/2026 : emplacement rapproché du parking rue du Stade près de la salle socioculturelle ; services techniques non confirmés, aucune borne ajoutée. | 18/10/2026 : capacité de 3 places confirmée par Alsace Verte ; tarifs et services non publiés.",
     "sourceId": "node/4720618210",
     "address": "Rue du Stade, parking de la salle socioculturelle, 67510 Wingen",
-    "sourceOfficial": "https://www.alsace-verte.com/de/aires-camping-cars/aire-de-stationnement-pour-camping-car-8/"
+    "sourceOfficial": "https://www.alsace-verte.com/de/aires-camping-cars/aire-de-stationnement-pour-camping-car-8/",
+    "priceSource": "https://www.alsace-verte.com/de/aires-camping-cars/aire-de-stationnement-pour-camping-car-8/",
+    "tariffSource": "https://www.alsace-verte.com/de/aires-camping-cars/aire-de-stationnement-pour-camping-car-8/",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
@@ -53,8 +60,8 @@
     "services": [
       "Électricité"
     ],
-    "price": "Non confirmé pour 2026",
-    "status": "Aire de services et de stationnement rue du Zornhoff, près du port de plaisance et à environ 5 minutes à pied du centre historique. L'office de tourisme mentionne environ 40 places dans son dossier de presse 2025. Les tarifs et services détaillés en 2026 restent à confirmer.",
+    "price": "Tarif indicatif : 12,50 € les 24 h, services et électricité compris selon i-Camping Car. Barème municipal à confirmer.",
+    "status": "Aire équipée rue du Zornhoff, près du port de plaisance.",
     "source": "https://www.openstreetmap.org/node/4721709657",
     "latitude": 48.7439683,
     "longitude": 7.3677884,
@@ -64,12 +71,16 @@
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place | 18/10/2026 : commune déduite de l'intitulé et de la position OSM ; à recouper avec une source officielle. | 18/10/2026 : aire confirmée par office de tourisme du Pays de Saverne et son plan officiel ; capacité ~40 selon dossier 2025, tarif 2026 inconnu.",
     "sourceId": "node/4721709657",
     "servicesSource": "https://www.openstreetmap.org/node/4721709657",
-    "sourceOfficial": "https://www.tourisme-saverne.fr/ou-dormir/campings/",
+    "sourceOfficial": "https://www.saverne.fr/notre-ville/mobilites/2hparking/",
     "relatedOfficialSources": [
       "https://www.tourisme-saverne.fr/wp-content/uploads/2024/08/Plan-acces-camping-cars-Saverne-FR.pdf",
       "https://www.tourisme-saverne.fr/wp-content/uploads/2025/03/Dossier-de-Presse-2025-Pays-de-Saverne.pdf"
     ],
-    "address": "Rue du Zornhoff, 67700 Saverne"
+    "address": "Rue du Zornhoff, 67700 Saverne",
+    "priceSource": "https://www.i-campingcar.fr/aires.php?ville=SAVERNE+%5B2%5D",
+    "tariffSource": "https://www.i-campingcar.fr/aires.php?ville=SAVERNE+%5B2%5D",
+    "priceCheckedAt": "2026-11-30",
+    "verificationNote": "La mairie confirme l’aire équipée du Zornhoff. La fiche touristique Massif des Vosges annonce 49 places ; le tarif provient d’i-Camping Car."
   },
   {
     "department": "67",
@@ -79,8 +90,8 @@
     "services": [
       "Stationnement France Passion (3 places annoncées)"
     ],
-    "price": "Tarif 2026 non confirmé ; aire France Passion chez le Domaine Thierry-Martin, contacter le domaine avant arrivée.",
-    "status": "Aire de stationnement France Passion au Domaine Thierry-Martin, 3 emplacements selon le document touristique régional. Adresse et contact listés dans le document ; accueil à confirmer directement auprès du domaine.",
+    "price": "Accueil dans le cadre de France Passion selon le domaine. Tarif hors réseau non publié.",
+    "status": "Étape au domaine viticole Thierry-Martin, à Wangen.",
     "source": "https://www.openstreetmap.org/node/4721818473",
     "latitude": 48.6159542,
     "longitude": 7.4656337,
@@ -90,10 +101,13 @@
     "importReview": "À contrôler avant déplacement | 18/10/2026 : commune déduite de l'intitulé et de la position OSM ; à recouper avec une source officielle. | 18/10/2026 : source touristique régionale confirme 3 emplacements, 9 route de Westhoffen ; tarif/services non publiés.",
     "sourceId": "node/4721818473",
     "address": "9 route de Westhoffen, 67520 Wangen",
-    "sourceOfficial": "https://apps.tourisme-alsace.info/photos/argent/photos/228002182_d1.pdf",
+    "sourceOfficial": "https://www.thierry-martin.com/oenotourisme",
     "relatedOfficialSources": [
       "https://www.thierry-martin.com/"
-    ]
+    ],
+    "priceSource": "https://www.thierry-martin.com/oenotourisme",
+    "tariffSource": "https://www.thierry-martin.com/oenotourisme",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
@@ -104,8 +118,8 @@
       "Stationnement camping-car (6 places selon fiche spécialisée)",
       "Accueil chez le viticulteur, prévenir à l'arrivée"
     ],
-    "price": "Tarif non publié ; accueil sur le terrain attenant au domaine, s'annoncer à l'arrivée.",
-    "status": "Terrain pour camping-cars attenant au domaine viticole Spitz & Fils, au cœur du vignoble. La fiche spécialisée indique 6 places réservées aux camping-cars ; le domaine confirme l'accueil et demande aux visiteurs de s'annoncer. Eau et électricité éventuelles non confirmées par le domaine.",
+    "price": "Tarif non publié par le domaine Spitz & Fils.",
+    "status": "Accueil sur le terrain attenant au domaine viticole. S’annoncer à l’arrivée.",
     "source": "https://www.openstreetmap.org/node/4723660408",
     "latitude": 48.3427702,
     "longitude": 7.4225594,
@@ -116,7 +130,10 @@
     "sourceId": "node/4723660408",
     "servicesSource": "https://www.openstreetmap.org/node/4723660408",
     "address": "4 route des Vins, 67650 Blienschwiller",
-    "sourceOfficial": "https://www.vinsspitz.com/fr/album-photo/camping-cars.html"
+    "sourceOfficial": "https://www.vinsspitz.com/fr/album-photo/camping-cars.html",
+    "priceSource": "https://www.vinsspitz.com/fr/album-photo/camping-cars.html",
+    "tariffSource": "https://www.vinsspitz.com/fr/album-photo/camping-cars.html",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
@@ -126,8 +143,8 @@
     "services": [
       "Aire de services camping-car (équipements actuels à confirmer)"
     ],
-    "price": "Tarif actuel non confirmé. Une fiche spécialisée indique 15 € pour les camping-cars, sans date de validité claire.",
-    "status": "Aire de services municipale rue Jean-Georges Abry, place des Fêtes. Une fiche spécialisée indique une ouverture toute l'année et un contact mairie (police municipale : 03 88 64 66 70), mais la liste actuelle des équipements et les tarifs doivent être confirmés directement par la commune.",
+    "price": "Tarif actuel à confirmer. Une fiche spécialisée indique 15 €, sans date de validité.",
+    "status": "Aire municipale place des Fêtes, rue Jean-Georges Abry.",
     "source": "https://www.openstreetmap.org/node/4723822021",
     "latitude": 48.4235345,
     "longitude": 7.6653399,
@@ -137,10 +154,13 @@
     "importReview": "À contrôler avant déplacement | 18/10/2026 : commune déduite de l'intitulé et de la position OSM ; à recouper avec une source officielle. | 18/10/2026 : adresse/GPS rectifiés d'après fiche spécialisée ; mairie identifiée comme gestionnaire, équipements et prix non confirmés par publication municipale.",
     "sourceId": "node/4723822021",
     "address": "Rue Jean-Georges Abry, place des Fêtes, 67150 Erstein",
-    "sourceOfficial": "https://www.ville-erstein.fr/",
+    "sourceOfficial": "https://www.grandried.alsace/detail/90/1870/261001651/aire-de-stationnement-pour-camping-car-erstein/",
     "relatedOfficialSources": [
       "https://www.grandried.alsace/sejournez/se-loger/campings-et-aires-de-services/"
-    ]
+    ],
+    "priceSource": "https://www.camping-car.com/aires/34733-aire-de-stationnement/",
+    "tariffSource": "https://www.camping-car.com/aires/34733-aire-de-stationnement/",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
@@ -153,8 +173,8 @@
       "Électricité (à confirmer)",
       "Vidange eaux usées et WC (à confirmer)"
     ],
-    "price": "Tarif des services non publié dans la fiche consultée ; à confirmer auprès de la mairie.",
-    "status": "Aire de stationnement près de la gare, annoncée ouverte toute l'année. La fiche spécialisée consultée indique 6 places réservées aux camping-cars et une durée maximale de stationnement de 7 jours. Eau, électricité et vidanges sont listées comme services possibles, mais les tarifs et leur disponibilité actuelle ne sont pas confirmés par une source municipale.",
+    "price": "Tarifs du stationnement et des services à confirmer auprès de la mairie.",
+    "status": "Aire près de la gare. L’annuaire spécialisé y recense six places pour camping-cars.",
     "source": "https://www.openstreetmap.org/node/6515243358",
     "latitude": 48.9486862,
     "longitude": 7.6465908,
@@ -167,7 +187,10 @@
     "sourceOfficial": "https://www.niederbronn-les-bains.fr/",
     "relatedOfficialSources": [
       "https://www.camping-car.com/aires/34730-aire-de-stationnement/"
-    ]
+    ],
+    "priceSource": "https://www.camping-car.com/aires/34730-aire-de-stationnement/",
+    "tariffSource": "https://www.camping-car.com/aires/34730-aire-de-stationnement/",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
@@ -177,8 +200,8 @@
     "services": [
       "Stationnement camping-car (2 places)"
     ],
-    "price": "Non publié par l'office de tourisme.",
-    "status": "Aire publique de stationnement près du stade municipal, au cœur du vignoble. 2 emplacements camping-cars annoncés. Aucun service d'eau, électricité ou vidange confirmé dans la fiche consultée.",
+    "price": "Stationnement signalé gratuit par un annuaire. Tarif non publié par l’office de tourisme.",
+    "status": "Deux emplacements près du stade municipal de Cleebourg.",
     "source": "https://www.openstreetmap.org/node/12030033010",
     "latitude": 49.0023454,
     "longitude": 7.8897386,
@@ -188,7 +211,10 @@
     "importReview": "À contrôler avant déplacement | 18/10/2026 : commune déduite de l'intitulé et de la position OSM ; à recouper avec une source officielle. | 18/10/2026 : fiche Alsace Verte consultée ; capacité et stationnement confirmés, équipements non publiés laissés non confirmés.",
     "sourceId": "node/12030033010",
     "address": "Près du stade municipal, 67160 Cleebourg",
-    "sourceOfficial": "https://www.alsace-verte.com/aires-camping-cars/aire-de-stationnement-pour-camping-car/"
+    "sourceOfficial": "https://www.alsace-verte.com/aires-camping-cars/aire-de-stationnement-pour-camping-car/",
+    "priceSource": "https://caraplace.ch/fr/placeme/aire-de-stationnement-pour-camping-car-cleebourg-19067",
+    "tariffSource": "https://caraplace.ch/fr/placeme/aire-de-stationnement-pour-camping-car-cleebourg-19067",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
@@ -198,8 +224,8 @@
     "services": [
       "Stationnement camping-car (autres services non confirmés)"
     ],
-    "price": "Non confirmé",
-    "status": "Parking camping-car à côté de la salle des fêtes, rue des Vosges. La fiche de l'office de tourisme confirme le lieu ; tarifs et équipements techniques non détaillés, ne pas en ajouter sans confirmation.",
+    "price": "Stationnement signalé gratuit par un annuaire. Tarif non publié par l’office de tourisme.",
+    "status": "Parking à côté de la salle des fêtes, rue des Vosges.",
     "source": "https://www.openstreetmap.org/node/12033248597",
     "latitude": 48.9553912,
     "longitude": 7.9412169,
@@ -209,7 +235,10 @@
     "importReview": "À contrôler avant déplacement | 18/10/2026 : commune déduite de l'intitulé et de la position OSM ; à recouper avec une source officielle. | 18/10/2026 : source Alsace Verte ajoutée ; équipements et tarif laissés non confirmés faute de détail probant.",
     "sourceId": "node/12033248597",
     "address": "Rue des Vosges, 67250 Hunspach",
-    "sourceOfficial": "https://www.alsace-verte.com/aires-camping-cars/aire-de-stationnement-pour-camping-car-7/"
+    "sourceOfficial": "https://www.alsace-verte.com/aires-camping-cars/aire-de-stationnement-pour-camping-car-7/",
+    "priceSource": "https://caraplace.ch/fr/placeme/aire-de-stationnement-pour-camping-car-hunspach-19073",
+    "tariffSource": "https://caraplace.ch/fr/placeme/aire-de-stationnement-pour-camping-car-hunspach-19073",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
@@ -219,8 +248,8 @@
     "services": [
       "Stationnement camping-car (autres services non confirmés)"
     ],
-    "price": "Non confirmé",
-    "status": "Aire de stationnement pour camping-cars à Seebach répertoriée par l'office de tourisme de l'Alsace Verte. Tarifs, capacité exacte et équipements techniques à confirmer sur la fiche complète ou auprès de la commune.",
+    "price": "Stationnement signalé gratuit par un annuaire. Tarif non publié par l’office de tourisme.",
+    "status": "Aire de stationnement rue Louis-Philippe-Kamm, à Seebach.",
     "source": "https://www.openstreetmap.org/node/12209797546",
     "latitude": 48.9697971,
     "longitude": 7.984322,
@@ -230,7 +259,10 @@
     "importReview": "À contrôler avant déplacement | 18/10/2026 : commune déduite de l'intitulé et de la position OSM ; à recouper avec une source officielle. | 18/10/2026 : source Alsace Verte ajoutée ; équipements et tarif laissés non confirmés faute de détail probant.",
     "sourceId": "node/12209797546",
     "address": "67160 Seebach",
-    "sourceOfficial": "https://www.alsace-verte.com/aires-camping-cars/aire-de-stationnement-pour-camping-car-6/"
+    "sourceOfficial": "https://www.alsace-verte.com/aires-camping-cars/aire-de-stationnement-pour-camping-car-6/",
+    "priceSource": "https://carbu.fr/aires-camping-car/67-bas-rhin/",
+    "tariffSource": "https://carbu.fr/aires-camping-car/67-bas-rhin/",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
