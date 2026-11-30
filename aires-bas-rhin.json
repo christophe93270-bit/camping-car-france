@@ -566,8 +566,8 @@
     "services": [
       "Stationnement camping-car (emplacement exact à confirmer)"
     ],
-    "price": "Non confirmé par la mairie.",
-    "status": "La mairie de Rosheim mentionne des possibilités de stationnement pour camping-cars avenue Clémenceau. La page municipale consultée ne confirme pas l'existence d'une aire de services dédiée à ce point GPS ; eau, électricité, vidange et tarifs restent à confirmer.",
+    "price": "Stationnement signalé gratuit par les annuaires consultés.",
+    "status": "Sept places avenue Clémenceau, stationnement limité à 48 h selon la fiche touristique.",
     "source": "https://www.openstreetmap.org/way/1232553629",
     "latitude": 48.4979423,
     "longitude": 7.467947,
@@ -581,18 +581,21 @@
       "https://rosheim.com/environnement-et-cadre-de-vie/mobilite-et-transports/stationnement-bornes-de-recharge/"
     ],
     "address": "Avenue Clémenceau, 67560 Rosheim",
-    "sourceOfficial": "https://rosheim.com/environnement-et-cadre-de-vie/mobilite-et-transports/stationnement-bornes-de-recharge/"
+    "sourceOfficial": "https://www.massif-des-vosges.fr/sit/258001586-aire-de-stationnement-pour-camping-car/",
+    "priceSource": "https://www.aire-service-camping-car-panoramique.fr/bas-rhin/67-rosheim",
+    "tariffSource": "https://www.aire-service-camping-car-panoramique.fr/bas-rhin/67-rosheim",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
     "name": "Domaine Wassler Parking Camping Cars",
-    "city": "Blienschwiller",
+    "city": "Nothalten",
     "type": "Aire de camping-car (à vérifier)",
     "services": [
       "Stationnement camping-car (accueil et équipements à confirmer)"
     ],
-    "price": "Non publié",
-    "status": "Point de stationnement camping-car associé au Domaine Wassler. Le domaine viticole est confirmé à cette adresse ; la capacité, l'accès aux camping-cars et les équipements du point GPS restent à confirmer directement auprès du domaine.",
+    "price": "10 € la nuit, eau, électricité et vidange comprises selon le domaine.",
+    "status": "Aire du domaine Jean-Marie et Fabrice Wassler, à Nothalten. Suivre le fléchage du domaine.",
     "source": "https://www.openstreetmap.org/way/1238175198",
     "latitude": 48.3510033,
     "longitude": 7.4213647,
@@ -602,8 +605,13 @@
     "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place | 18/10/2026 : commune déduite de l'intitulé et de la position OSM ; à recouper avec une source officielle. | 18/10/2026 : adresse du domaine confirmée ; usage du point GPS et services camping-car non établis par le site du domaine.",
     "sourceId": "way/1238175198",
     "servicesSource": "https://www.openstreetmap.org/way/1238175198",
-    "address": "1 route d'Epfig, 67650 Blienschwiller",
-    "sourceOfficial": "https://www.domaine-wassler.com/"
+    "address": "22 route du Vin, 67680 Nothalten (adresse de contact du domaine)",
+    "sourceOfficial": "https://www.intramuros.org/nothalten/commerces/301165",
+    "priceSource": "https://www.intramuros.org/nothalten/commerces/301165",
+    "tariffSource": "https://www.intramuros.org/nothalten/commerces/301165",
+    "priceCheckedAt": "2026-11-30",
+    "priceVerifiedOn": "2026-11-30",
+    "verificationNote": "La fiche IntraMuros identifie l’accueil de Jean-Marie et Fabrice Wassler à Nothalten. L’ancien lien concernait un domaine homonyme à Blienschwiller."
   },
   {
     "department": "67",
@@ -613,7 +621,7 @@
     "services": [
       "13 emplacements"
     ],
-    "price": "15,78 € /24 h TTC, dont 1,22 € de taxe de séjour (tarif affiché au 13/11/2026).",
+    "price": "15,78 € les 24 h jusqu’à fin 2026, puis 15,88 € en 2027, taxe de séjour comprise. Forfait 5 h avec services : 6 €.",
     "status": "Aire d’étape ouverte, 13 emplacements, chemin du Haselmattenweg, à environ 200 m du centre-bourg.",
     "source": "https://www.openstreetmap.org/way/1265625282",
     "latitude": 48.38469,
@@ -629,7 +637,9 @@
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/bas-rhin/andlau",
     "capacity": 13,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/bas-rhin/andlau",
-    "priceVerifiedOn": "2026-11-13"
+    "priceVerifiedOn": "2026-11-30",
+    "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/bas-rhin/andlau",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
@@ -640,8 +650,8 @@
       "Stationnement gratuit (7 places)",
       "Aire de services camping-car (équipements détaillés à confirmer)"
     ],
-    "price": "Stationnement gratuit selon l'office de tourisme ; tarif des services non publié.",
-    "status": "Aire de services de 7 emplacements gratuits au bord de l'eau à Pfaffenhoffen. Source : office de tourisme du Pays de Haguenau. Les équipements exacts doivent être confirmés sur place ou auprès de la commune.",
+    "price": "Stationnement gratuit. Tarif de l’eau, de la vidange et de l’électricité non publié par l’office de tourisme.",
+    "status": "Sept emplacements au bord de la Moder, avec eau potable, vidange et borne électrique selon l’office de tourisme.",
     "source": "https://www.openstreetmap.org/way/1298221007",
     "latitude": 48.8472802,
     "longitude": 7.612254,
@@ -652,7 +662,11 @@
     "sourceId": "way/1298221007",
     "servicesSource": "https://www.openstreetmap.org/way/1298221007",
     "address": "Rue de la Moder, 67350 Pfaffenhoffen (Val-de-Moder)",
-    "sourceOfficial": "https://visithaguenau.alsace/fr/camping-et-aires-de-camping-car"
+    "sourceOfficial": "https://www.visithaguenau.fr/fr/camping-et-aires-de-camping-car/aire-de-services-pour-camping-cars/216004796",
+    "priceSource": "https://www.visithaguenau.fr/fr/camping-et-aires-de-camping-car/aire-de-services-pour-camping-cars/216004796",
+    "tariffSource": "https://www.visithaguenau.fr/fr/camping-et-aires-de-camping-car/aire-de-services-pour-camping-cars/216004796",
+    "priceCheckedAt": "2026-11-30",
+    "priceVerifiedOn": "2026-11-30"
   },
   {
     "department": "67",
@@ -662,8 +676,8 @@
     "services": [
       "Aire de services camping-car (équipements à confirmer)"
     ],
-    "price": "Tarif non publié par l'office de tourisme.",
-    "status": "Aire de services municipale place du Général de Gaulle. L'office de tourisme confirme l'installation et les coordonnées de la mairie ; capacité, disponibilité actuelle des services et tarif à vérifier auprès de la commune.",
+    "price": "Stationnement signalé gratuit par un annuaire. Tarif de la borne à confirmer.",
+    "status": "Aire de services municipale place du Général-de-Gaulle.",
     "source": "https://www.openstreetmap.org/way/1298627305",
     "latitude": 48.9359628,
     "longitude": 7.8814938,
@@ -674,7 +688,10 @@
     "sourceId": "way/1298627305",
     "servicesSource": "https://www.openstreetmap.org/way/1298627305",
     "address": "Place du Général de Gaulle, 67250 Soultz-sous-Forêts",
-    "sourceOfficial": "https://www.alsace-verte.com/carnet-dadresses/hebergement/campings-et-aires-pour-camping-car/"
+    "sourceOfficial": "https://www.alsaceavelo.fr/219005252-aire-de-service-pour-camping-car/",
+    "priceSource": "https://caraplace.ch/fr/placeme/air-camping-car-soultz-sous-forets-19641",
+    "tariffSource": "https://caraplace.ch/fr/placeme/air-camping-car-soultz-sous-forets-19641",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
@@ -684,8 +701,8 @@
     "services": [
       "Stationnement camping-car (lieu exact à confirmer)"
     ],
-    "price": "Non confirmé",
-    "status": "Second point OpenStreetMap à Lembach, distinct du parking public derrière la mairie. Les sources touristiques ne permettent pas d'identifier avec certitude ce point GPS. Ne pas lui attribuer les équipements du camping du Fleckenstein.",
+    "price": "Tarif à confirmer pour ce point précis.",
+    "status": "Point distinct du parking derrière la mairie. Un annuaire indique un autre parking à proximité, dont la correspondance reste à confirmer.",
     "source": "https://www.openstreetmap.org/way/1298631903",
     "latitude": 48.9930327,
     "longitude": 7.7936827,
@@ -695,7 +712,10 @@
     "importReview": "À contrôler avant déplacement | 18/10/2026 : commune déduite de l'intitulé et de la position OSM ; à recouper avec une source officielle. | 18/10/2026 : proximité des deux points vérifiée ; ne pas fusionner sans identification des emplacements. | 18/10/2026 : recoupement Alsace Verte ; ne pas confondre stationnement public, borne de services et camping voisin.",
     "sourceId": "way/1298631903",
     "address": "67510 Lembach — emplacement exact à confirmer",
-    "sourceOfficial": "https://www.alsace-verte.com/carnet-dadresses/hebergement/campings-et-aires-pour-camping-car/"
+    "sourceOfficial": "https://www.alsace-verte.com/carnet-dadresses/hebergement/campings-et-aires-pour-camping-car/",
+    "priceSource": "https://www.campercontact.com/fr/france/grand-est/lembach/203858/parking-lembach",
+    "tariffSource": "https://www.campercontact.com/fr/france/grand-est/lembach/203858/parking-lembach",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
@@ -705,8 +725,8 @@
     "services": [
       "Stationnement camping-car (1 place)"
     ],
-    "price": "Non publié.",
-    "status": "Aire de stationnement près du centre-ville, à côté de La Castine. 1 emplacement camping-car annoncé par l'office de tourisme ; services techniques non précisés.",
+    "price": "Stationnement signalé gratuit par un annuaire. Tarif non publié par l’office de tourisme.",
+    "status": "Une place près de La Castine selon l’office de tourisme.",
     "source": "https://www.openstreetmap.org/way/1298656678",
     "latitude": 48.9315868,
     "longitude": 7.6566889,
@@ -716,7 +736,10 @@
     "importReview": "À contrôler avant déplacement | 18/10/2026 : commune déduite de l'intitulé et de la position OSM ; à recouper avec une source officielle. | 18/10/2026 : fiche Alsace Verte consultée ; capacité et stationnement confirmés, équipements non publiés laissés non confirmés.",
     "sourceId": "way/1298656678",
     "address": "Rue de la Castine, 67110 Reichshoffen",
-    "sourceOfficial": "https://www.alsace-verte.com/aires-camping-cars/aire-de-stationnement-pour-camping-car-la-castine/"
+    "sourceOfficial": "https://www.alsace-verte.com/aires-camping-cars/aire-de-stationnement-pour-camping-car-la-castine/",
+    "priceSource": "https://www.bivouaquer.com/bas-rhin/reichshoffen/aire-de-stationnement-pour-camping-car-la-castine",
+    "tariffSource": "https://www.bivouaquer.com/bas-rhin/reichshoffen/aire-de-stationnement-pour-camping-car-la-castine",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
@@ -726,8 +749,8 @@
     "services": [
       "Stationnement camping-car (conditions à confirmer)"
     ],
-    "price": "Non confirmé",
-    "status": "Point de stationnement pour camping-cars référencé à Kilstett. Le site de la commune est indiqué comme source de contact, mais l'adresse précise, la limite de nuitées et les services n'ont pas pu être confirmés dans une publication municipale consultée.",
+    "price": "Stationnement signalé gratuit par les annuaires. Conditions d’accès et tarif des services à confirmer auprès de la commune.",
+    "status": "Point d’accueil rue du Lieutenant-de-Bettignies selon l’annuaire Carbu.",
     "source": "https://www.openstreetmap.org/way/1335919996",
     "latitude": 48.6751403,
     "longitude": 7.8566298,
@@ -738,7 +761,10 @@
     "sourceId": "way/1335919996",
     "servicesSource": "https://www.openstreetmap.org/way/1335919996",
     "address": "Rue de l'Industrie, 67840 Kilstett (emplacement exact à confirmer)",
-    "sourceOfficial": "https://www.kilstett.fr/"
+    "sourceOfficial": "https://www.kilstett.fr/",
+    "priceSource": "https://www.campercontact.com/fr/france/grand-est/kilstett/115212/camping-car-kilstett",
+    "tariffSource": "https://www.campercontact.com/fr/france/grand-est/kilstett/115212/camping-car-kilstett",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
@@ -749,7 +775,7 @@
       "12 emplacements",
       "Électricité 6 A"
     ],
-    "price": "13,00 € /24 h TTC, dont 1,00 € de taxe de séjour, grille affichée pour la période en cours au 13/11/2026. Stationnement 5 h + services : 6 €.",
+    "price": "13 € les 24 h jusqu’au 31 décembre 2027, dont 1 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Aire d’étape ouverte, 12 emplacements, route de Hoerdt. Secteur soumis à un plan de prévention du risque d’inondation (PPRI).",
     "source": "https://www.openstreetmap.org/way/1567682218",
     "latitude": 48.71033,
@@ -765,7 +791,9 @@
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/bas-rhin/geudertheim",
     "capacity": 12,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/bas-rhin/geudertheim",
-    "priceVerifiedOn": "2026-11-13"
+    "priceVerifiedOn": "2026-11-30",
+    "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/bas-rhin/geudertheim",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
@@ -775,7 +803,7 @@
     "services": [
       "24 emplacements"
     ],
-    "price": "13,54 € /24 h TTC, dont 1,32 € de taxe de séjour (tarif affiché au 13/11/2026). Stationnement 5 h + services : 6 €.",
+    "price": "13,54 € les 24 h jusqu’au 31 décembre 2027, dont 1,32 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Aire d’étape ouverte à la base nautique de Seltz, au pied du plan d’eau de Salmengrund. 24 emplacements.",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/bas-rhin/seltz",
     "latitude": 48.88945,
@@ -786,8 +814,10 @@
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/bas-rhin/seltz",
     "capacity": 24,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/bas-rhin/seltz",
-    "priceVerifiedOn": "2026-11-13",
-    "importReview": "13/11/2026 : fiche officielle CCP consultée ; tarif total, capacité, GPS et statut relevés sur l’exploitant."
+    "priceVerifiedOn": "2026-11-30",
+    "importReview": "13/11/2026 : fiche officielle CCP consultée ; tarif total, capacité, GPS et statut relevés sur l’exploitant.",
+    "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/grand-est/bas-rhin/seltz",
+    "priceCheckedAt": "2026-11-30"
   },
   {
     "department": "67",
