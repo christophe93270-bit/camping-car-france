@@ -236,19 +236,30 @@
   {
     "department": "69",
     "name": "Aire de camping-car de Belleville-en-Beaujolais",
-    "city": "Commune à confirmer",
-    "type": "Aire de camping-car (à vérifier)",
-    "services": [],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "city": "Belleville-en-Beaujolais",
+    "type": "Aire de camping-car",
+    "services": [
+      "Eau potable",
+      "Électricité",
+      "Vidange"
+    ],
+    "price": "Stationnement gratuit, limité à 48 h selon la mairie.",
+    "status": "Aire municipale près du port. La mairie annonce une capacité de 6 à 7 véhicules.",
     "source": "https://www.openstreetmap.org/way/1294614465",
     "latitude": 46.1066398,
     "longitude": 4.7544772,
     "gpsSource": "https://www.openstreetmap.org/way/1294614465",
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
-    "importReview": "À contrôler avant déplacement",
-    "sourceId": "way/1294614465"
+    "importReview": "30/11/2026 : stationnement, adresse et services recoupés avec la fiche municipale.",
+    "sourceId": "way/1294614465",
+    "address": "Rue du Vivier, 69220 Belleville-en-Beaujolais",
+    "servicesSource": "https://belleville-en-beaujolais.fr/vivre-a-belleville-en-beaujolais/accueil-des-camping-cars/",
+    "sourceOfficial": "https://belleville-en-beaujolais.fr/vivre-a-belleville-en-beaujolais/accueil-des-camping-cars/",
+    "priceSource": "https://belleville-en-beaujolais.fr/vivre-a-belleville-en-beaujolais/accueil-des-camping-cars/",
+    "tariffSource": "https://belleville-en-beaujolais.fr/vivre-a-belleville-en-beaujolais/accueil-des-camping-cars/",
+    "priceCheckedAt": "2026-11-30",
+    "priceVerifiedOn": "2026-11-30"
   },
   {
     "department": "69",
@@ -259,7 +270,7 @@
       "128 emplacements",
       "Électricité 6 A"
     ],
-    "price": "16,02 € /24 h TTC, dont 1,22 € de taxe de séjour (tarif officiel affiché au 13/11/2026). Stationnement 5 h + services : 6 €.",
+    "price": "16,02 € les 24 h jusqu’au 31 décembre 2027, dont 1,22 € de taxe de séjour. Forfait 5 h avec services : 6 €.",
     "status": "Aire d’étape ouverte, 128 emplacements stabilisés, route de Riottier, avec accès direct sur la Saône et les plages du lac de Bordelan.",
     "source": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/rhone/villefranche-lyon-beaujolais",
     "latitude": 45.97253,
@@ -270,7 +281,9 @@
     "priceSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/rhone/villefranche-lyon-beaujolais",
     "capacity": 128,
     "capacitySource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/rhone/villefranche-lyon-beaujolais",
-    "priceVerifiedOn": "2026-11-13",
-    "importReview": "13/11/2026 : fiche officielle CAMPING-CAR PARK ajoutée ; GPS, capacité, tarif et statut vérifiés auprès de l’exploitant."
+    "priceVerifiedOn": "2026-11-30",
+    "importReview": "13/11/2026 : fiche officielle CAMPING-CAR PARK ajoutée ; GPS, capacité, tarif et statut vérifiés auprès de l’exploitant.",
+    "tariffSource": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/rhone/villefranche-lyon-beaujolais",
+    "priceCheckedAt": "2026-11-30"
   }
 ]
