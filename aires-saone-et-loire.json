@@ -2721,15 +2721,20 @@
       "Eau potable",
       "Poubelles"
     ],
-    "price": "Gratuit selon les sources consultées ; à reconfirmer auprès de la mairie.",
-    "status": "Aire de La Croix Blanche, au parking de la salle des fêtes. Équipements et durée de stationnement à reconfirmer.",
+    "price": "Aire gratuite depuis le 1er janvier 2023 selon le compte rendu du conseil municipal.",
+    "status": "Aire de La Croix Blanche au parking de la salle des fêtes. Huit places et stationnement autorisé de 3 à 4 jours selon l’office de tourisme.",
     "source": "https://www.destination-saone-et-loire.fr/fr/aire-de-camping-car/aire-de-service-pour-les-campings-cars.html-18",
     "latitude": 46.258026,
     "longitude": 4.695811,
     "gpsSource": "https://spot2play.com/spot/aire-de-service-pour-les-campings-cars-pruzilly/",
     "importReview": "Fiche touristique officielle : La Croix Blanche, parking de la salle des fêtes. Coordonnées GPS issues d’une fiche cartographique. Vérifier équipements et durée auprès de la mairie.",
     "address": "La Croix Blanche, parking de la salle des fêtes, 71570 Pruzilly",
-    "sourceOfficial": "https://www.destination-saone-et-loire.fr/fr/aire-de-camping-car/aire-de-service-pour-les-campings-cars.html-18"
+    "sourceOfficial": "https://www.destination-saone-et-loire.fr/fr/aire-de-camping-car/aire-de-service-pour-les-campings-cars.html-18",
+    "priceSource": "https://politique.pappers.fr/commune/document/d00a18a147f80dc1bb21b8b4ff8cd6d8",
+    "capacity": 8,
+    "capacitySource": "https://www.macon-tourisme.com/aire-campings-cars/aire-de-service-pour-les-campings-cars-5/",
+    "servicesSource": "https://www.macon-tourisme.com/aire-campings-cars/aire-de-service-pour-les-campings-cars-5/",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -2743,18 +2748,19 @@
       "Électricité",
       "Vidange des eaux usées"
     ],
-    "price": "Tarifs 2026 par nuit : emplacement avec 1 véhicule et camping-car, 11 € en basse saison / 13 € en haute saison ; électricité 10 A : 5,50 € ; taxe de séjour : 0,50 €/adulte dès 18 ans. Personnes en supplément.",
-    "status": "Camping rue des Canes, distinct de l’aire du Quai de la Marine. La capacité totale publiée est de 80 emplacements, dont 36 stabilisés ; nombre réservé aux camping-cars non précisé.",
+    "price": "Tarifs 2026 par nuit : emplacement camping-car 11 € en basse saison ou 13 € en haute saison, hors personnes. Électricité 10 A : 5,50 €. Taxe de séjour : 0,50 € par adulte. Tarif 2027 à confirmer.",
+    "status": "Camping rue des Canes, distinct de l’aire du quai de la Marine. L’exploitant annonce une ouverture du 1er février au 11 décembre 2027 et des réservations en ligne à partir de mi-décembre 2026.",
     "source": "https://www.cirkwi.com/fr/point-interet/1650441-camping-de-tournus",
     "latitude": 46.5738,
     "longitude": 4.90938,
     "gpsSource": "https://www.cirkwi.com/fr/point-interet/1650441-camping-de-tournus",
     "importReview": "Fiche touristique : accueil camping-car et aire de service. Les 80 emplacements concernent la capacité globale du camping, pas les places camping-car dédiées. | 16/11/2026 : grille 2026 officielle vérifiée ; prix par saison, supplément électricité et taxe de séjour relevés.",
     "address": "14 rue des Canes, 71700 Tournus",
-    "sourceOfficial": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-de-tournus.html",
+    "sourceOfficial": "https://www.camping-tournus.com/",
     "capacity": 80,
     "capacitySource": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-de-tournus.html",
-    "priceSource": "https://www.camping-tournus.com/wp-content/uploads/2026/01/Tarif-2026-camping-Tournus.pdf"
+    "priceSource": "https://www.camping-tournus.com/wp-content/uploads/2026/01/Tarif-2026-camping-Tournus.pdf",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -2767,14 +2773,17 @@
       "Aire de pique-nique"
     ],
     "price": "Gratuit.",
-    "status": "Parking autorisé aux camping-cars pour 48 h maximum. L’ancienne borne est hors service : ne pas compter l’eau, l’électricité ni la vidange.",
+    "status": "Stationnement limité à 48 h. Trois places selon Camping-car.com. L’ancienne borne est signalée hors service.",
     "source": "https://www.camping-car.travel/sornay-aire-de-services/",
     "latitude": 46.62646,
     "longitude": 5.18031,
     "gpsSource": "https://www.aire-service-camping-car-panoramique.fr/saone-et-loire/71-sornay",
     "importReview": "Coordonnées recoupées par plusieurs fiches. Une réponse publiée par la mairie (04/07/2024) indique que l’ancienne borne Flot Bleu est hors service ; le parking reste autorisé 48 h. À reconfirmer localement.",
     "address": "Rue de la Mare aux Prêtres, 71500 Sornay",
-    "sourceOfficial": "https://www.sornay.fr/"
+    "sourceOfficial": "https://www.sornay.fr/",
+    "capacity": 3,
+    "capacitySource": "https://www.camping-car.com/aires/46590-aire-de-stationnement/",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -2789,8 +2798,8 @@
       "Vidange des eaux usées",
       "Sanitaires"
     ],
-    "price": "Forfait emplacement pour 2 personnes : 19 à 55 €/nuit selon les dates et le choix d’emplacement, selon le site du camping.",
-    "status": "Camping annoncé ouvert du 25 avril au 30 septembre 2026. Les 161 emplacements publiés sont la capacité totale, pas une capacité camping-car dédiée.",
+    "price": "Forfait emplacement pour deux personnes de 19 à 55 € selon les dates et le type d’emplacement, affiché sur la page du camping pour la saison 2026. Tarif 2027 à confirmer.",
+    "status": "L’exploitant affichait une saison du 25 avril au 27 septembre 2026. Les dates 2027 restent à confirmer. La capacité de 161 emplacements concerne l’ensemble du camping.",
     "source": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-au-bon-endroit.html",
     "latitude": 46.4581017,
     "longitude": 4.1093206,
@@ -2800,7 +2809,8 @@
     "sourceOfficial": "https://www.campingaubonendroit.fr/",
     "capacity": 161,
     "capacitySource": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-au-bon-endroit.html",
-    "priceSource": "https://www.campingaubonendroit.fr/camping-pas-cher-paray-le-monial/"
+    "priceSource": "https://www.campingaubonendroit.fr/camping-pas-cher-paray-le-monial/",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -2813,7 +2823,7 @@
       "Sanitaires",
       "Restaurant"
     ],
-    "price": "Forfait publié : 18 €/jour pour emplacement, 2 personnes, véhicule et camping-car, électricité et Wi-Fi inclus ; tarif 2026 à reconfirmer.",
+    "price": "Forfait affiché par l’exploitant à 18 € par nuit pour une ou deux personnes avec électricité et Wi-Fi. Taxe de séjour en supplément. La page ne précise pas l’année d’application.",
     "status": "Camping familial à Couches avec grands emplacements. Une fiche secondaire associée au même point porte une autre étiquette de commune ; elle n’est pas ajoutée en doublon.",
     "source": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/domaine-park-grill.html",
     "latitude": 46.8760283,
@@ -2821,7 +2831,9 @@
     "gpsSource": "https://www.cirkwi.com/fr/point-interet/1650405-domaine-park-grill",
     "importReview": "Adresse et accueil camping-car recoupés par le tourisme départemental, l’Office de tourisme et le site du camping. GPS de la fiche cartographique.",
     "address": "39 rue de la Varenne, 71490 Couches",
-    "sourceOfficial": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/domaine-park-grill.html"
+    "sourceOfficial": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/domaine-park-grill.html",
+    "priceSource": "https://www.domaineparkgrill.fr/report/bnb/brochure#page=5",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -2834,8 +2846,8 @@
       "Sanitaires",
       "Piscine"
     ],
-    "price": "Tarifs camping-car 2026 à vérifier auprès du camping.",
-    "status": "Camping du hameau de Collonge. Les camping-cars sont explicitement admis ; les 47 emplacements annoncés sont la capacité totale des emplacements de camping.",
+    "price": "Pour 2027, Pitchup affiche un emplacement sur herbe acceptant les camping-cars à partir de 19,70 € pour deux adultes et une nuit, hors taxes ou frais. Électricité en option. Prix à vérifier pour les dates choisies.",
+    "status": "Le camping du hameau de Collonge accepte les camping-cars. L’exploitant annonce que les réservations pour la saison 2027 sont ouvertes.",
     "source": "https://www.moulindecollonge.com/",
     "latitude": 46.6482667,
     "longitude": 4.6913,
@@ -2844,7 +2856,9 @@
     "address": "21 rue Principale, hameau de Collonge, 71390 Saint-Boil",
     "sourceOfficial": "https://www.moulindecollonge.com/",
     "capacity": 47,
-    "capacitySource": "https://www.moulindecollonge.com/"
+    "capacitySource": "https://www.moulindecollonge.com/",
+    "priceSource": "https://www.pitchup.com/fr/campsites/france/bourgogne/saone-et-loire/saint-boil/camping-moulin-de-collonge/?pitchtype=79708",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -2857,7 +2871,7 @@
       "Électricité",
       "Toilettes"
     ],
-    "price": "Gratuit selon les sources consultées ; à reconfirmer.",
+    "price": "Stationnement, eau et électricité signalés gratuits par un avis de septembre 2026. Conditions à confirmer sur place auprès de la commune.",
     "status": "Aire référencée pour camping-cars ; trois places annoncées. Vérifier les équipements en service sur place.",
     "source": "https://www.campercontact.com/fr/france/bourgogne-franche-comte/saint-sernin-du-plain/198443/camperplaats-saint-sernin-du-plain",
     "latitude": 46.89929,
@@ -2867,7 +2881,9 @@
     "address": "Rue de la Chaume, 71510 Saint-Sernin-du-Plain",
     "sourceOfficial": "https://www.campercontact.com/fr/france/bourgogne-franche-comte/saint-sernin-du-plain/198443/camperplaats-saint-sernin-du-plain",
     "capacity": 3,
-    "capacitySource": "https://www.campercontact.com/fr/france/bourgogne-franche-comte/saint-sernin-du-plain/198443/camperplaats-saint-sernin-du-plain"
+    "capacitySource": "https://www.campercontact.com/fr/france/bourgogne-franche-comte/saint-sernin-du-plain/198443/camperplaats-saint-sernin-du-plain",
+    "priceSource": "https://www.campercontact.com/fr/france/bourgogne-franche-comte/saint-sernin-du-plain/198443/camperplaats-saint-sernin-du-plain",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -2878,8 +2894,8 @@
       "Emplacements camping-car",
       "Borne de service camping-car"
     ],
-    "price": "Tarifs 2026 publiés par CampingFrance : emplacement 5,60 €/jour, adulte 4,30 €, enfant 2 €, électricité 3,60 €, animal 1 €/jour. Une nuit minimum.",
-    "status": "Camping du lieu-dit La Motte aux Merles avec aire de service camping-car. Ouverture publiée du 1er avril au 31 octobre ; capacité camping-car non précisée.",
+    "price": "Tarifs 2026 publiés par CampingFrance : emplacement 5,60 €/jour, adulte 4,30 €, enfant 2 €, électricité 3,60 €, animal 1 €/jour. Une nuit minimum. Tarif 2027 à confirmer.",
+    "status": "Camping du lieu-dit La Motte aux Merles. CampingFrance recense trois places camping-car et une borne intérieure, accessible avec au moins une nuit sur place. Dates 2027 à confirmer.",
     "source": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-la-motte-aux-merles.html",
     "latitude": 46.26337,
     "longitude": 3.95892,
@@ -2887,7 +2903,8 @@
     "importReview": "Fiche du tourisme départemental : camping avec aire de service camping-car. Coordonnées secondaires. Site distinct de l’aire municipale du Bassin. | 16/11/2026 : tarifs 2026 CampingFrance vérifiés ; postes emplacement, personnes et options distingués.",
     "address": "484 chemin de la Motte aux Merles, 71110 Artaix",
     "sourceOfficial": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-la-motte-aux-merles.html",
-    "priceSource": "https://www.campingfrance.com/recherchez-votre-camping/bourgogne-franche-comte/saone-et-loire/artaix/la-motte-aux-merles"
+    "priceSource": "https://www.campingfrance.com/recherchez-votre-camping/bourgogne-franche-comte/saone-et-loire/artaix/la-motte-aux-merles",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -2903,7 +2920,7 @@
       "Sanitaires",
       "Wi-Fi"
     ],
-    "price": "Tarifs 2026 (grille mise à jour le 03/05/2026) : emplacement camping-car 8 €/nuit en basse ou haute saison, 18 € pendant le festival ; adulte dès 12 ans : 4,30 €, 4,80 € ou 10 €. Électricité 6 A : 3,50 €/nuit ; taxe : 0,20 €/adulte/nuit.",
+    "price": "Tarifs 2026 (grille mise à jour le 03/05/2026) : emplacement camping-car 8 €/nuit en basse ou haute saison, 18 € pendant le festival ; adulte dès 12 ans : 4,30 €, 4,80 € ou 10 €. Électricité 6 A : 3,50 €/nuit ; taxe : 0,20 €/adulte/nuit. Tarif 2027 à confirmer.",
     "status": "Camping distinct du Camping de la Saône à Gergy, situé au 14 chemin de Sassenay à Bougerot. La fiche touristique annonce 44 emplacements au total.",
     "source": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-mare-de-roy.html",
     "latitude": 46.8413708,
@@ -2911,10 +2928,11 @@
     "gpsSource": "https://www.cirkwi.com/fr/point-interet/1650413-camping-mare-de-roy",
     "importReview": "Fiche actualisée de Destination Saône-et-Loire / Office du Grand Chalon et page de la commune : adresse, accueil camping-car, aire de service, eau, électricité et vidange. GPS de la fiche cartographique. | 16/11/2026 : grille tarifaire officielle 2026 consultée (mise à jour au 03/05/2026) ; emplacement, personnes, électricité et taxe de séjour distingués.",
     "address": "14 chemin de Sassenay, Bougerot, 71590 Gergy",
-    "sourceOfficial": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-mare-de-roy.html",
+    "sourceOfficial": "https://marederoy.fr/fr/accueil",
     "capacity": 44,
     "capacitySource": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-mare-de-roy.html",
-    "priceSource": "https://marederoy.fr/fr/accueil"
+    "priceSource": "https://marederoy.fr/fr/accueil",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -2925,15 +2943,18 @@
       "Stationnement camping-car"
     ],
     "price": "Non publié dans le guide touristique consulté.",
-    "status": "Parking du village près de l’ancienne mairie. Le guide indique que le service le plus proche se trouve à Salornay-sur-Guye ; aucun service technique n’est confirmé sur place.",
+    "status": "Quatre places autour de l’ancienne mairie de Saint-Ythaire selon le guide 2025 de l’office de tourisme. Borne de service la plus proche au camping de Salornay-sur-Guye.",
     "source": "https://www.cluny-tourisme.com/app/uploads/2023/02/guide-camping-car-2023.pdf",
     "latitude": 46.5693424,
     "longitude": 4.61204489,
     "gpsSource": "https://www.cluny-tourisme.com/app/uploads/2023/02/guide-camping-car-2023.pdf",
     "importReview": "Guide de l’Office de tourisme de Cluny et du Clunisois : parking de Saint-Ythaire près de l’ancienne mairie ; pas de service technique confirmé sur place. | 13/11/2026 : localisation recoupée avec le guide officiel.",
     "address": "Le Bourg, Saint-Ythaire, 71460 Bonnay-Saint-Ythaire",
-    "sourceOfficial": "https://www.cluny-tourisme.com/app/uploads/2023/02/guide-camping-car-2023.pdf",
-    "servicesSource": "https://www.cluny-tourisme.com/app/uploads/2023/02/guide-camping-car-2023.pdf"
+    "sourceOfficial": "https://www.cluny-tourisme.com/app/uploads/2025/06/guide-camping-car-2025.pdf#page=3",
+    "servicesSource": "https://www.cluny-tourisme.com/app/uploads/2023/02/guide-camping-car-2023.pdf",
+    "capacity": 4,
+    "capacitySource": "https://www.cluny-tourisme.com/app/uploads/2025/06/guide-camping-car-2025.pdf#page=3",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
