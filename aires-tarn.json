@@ -347,22 +347,28 @@
   {
     "department": "81",
     "name": "Aire de Campings-Cars Sor et Agout",
-    "city": "Commune à confirmer",
-    "type": "Aire de camping-car (à vérifier)",
+    "city": "Saïx",
+    "type": "Aire de stationnement et de services camping-car",
     "services": [
+      "Eau potable",
+      "Vidange des eaux grises et noires",
       "Électricité"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "7 €/24 h ou 14 €/48 h, taxe de séjour comprise. Arrêt de 1 h : 2 €, de 12 h : 4 €. Paiement par carte bancaire.",
+    "status": "Neuf places. La communauté de communes annonce une ouverture toute l’année, 24 h/24. Année du barème non précisée.",
     "source": "https://www.openstreetmap.org/way/1164173743",
     "latitude": 43.5818111,
     "longitude": 2.1444802,
     "gpsSource": "https://www.openstreetmap.org/way/1164173743",
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
-    "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
+    "importReview": "Lot 741 (1er décembre 2026) : vérification du stationnement et des services.",
     "sourceId": "way/1164173743",
-    "servicesSource": "https://www.openstreetmap.org/way/1164173743"
+    "servicesSource": "https://www.communautesoragout.fr/base-de-loisirs/aire-de-camping-car",
+    "address": "Espace de loisirs Les Étangs, 81710 Saïx",
+    "sourceOfficial": "https://www.communautesoragout.fr/base-de-loisirs/aire-de-camping-car",
+    "priceSource": "https://www.communautesoragout.fr/base-de-loisirs/aire-de-camping-car",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "81",
@@ -433,43 +439,53 @@
   {
     "department": "81",
     "name": "Aire Camping-car Les Miquels",
-    "city": "Commune à confirmer",
-    "type": "Aire de camping-car (à vérifier)",
+    "city": "Castelnau-de-Montmiral",
+    "type": "Aire privée de camping-car",
     "services": [
-      "Électricité"
+      "Vidange des eaux grises et noires"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "10 € la nuitée, vidanges incluses. Tarif du branchement électrique et barème 2027 à confirmer.",
+    "status": "Aire privée de six places, annoncée ouverte toute l’année.",
     "source": "https://www.openstreetmap.org/way/1322887101",
     "latitude": 43.9667363,
     "longitude": 1.8025598,
     "gpsSource": "https://www.openstreetmap.org/way/1322887101",
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
-    "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
+    "importReview": "Lot 741 (1er décembre 2026) : vérification du stationnement et des services.",
     "sourceId": "way/1322887101",
-    "servicesSource": "https://www.openstreetmap.org/way/1322887101"
+    "servicesSource": "https://www.tourisme-occitanie.com/fr/fiche/hotellerie-plein-air/aire-de-stationnement-camping-car-privee-les-miquels-castelnau-de-montmiral_TFOSITRA2_CAM_802759/",
+    "address": "Les Miquels, 81140 Castelnau-de-Montmiral",
+    "sourceOfficial": "https://www.tourisme-occitanie.com/fr/fiche/hotellerie-plein-air/aire-de-stationnement-camping-car-privee-les-miquels-castelnau-de-montmiral_TFOSITRA2_CAM_802759/",
+    "priceSource": "https://www.tourisme-occitanie.com/fr/fiche/hotellerie-plein-air/aire-de-stationnement-camping-car-privee-les-miquels-castelnau-de-montmiral_TFOSITRA2_CAM_802759/",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "81",
-    "name": "Aire de Camping-Cars Pratgrausals",
-    "city": "Commune à confirmer",
-    "type": "Aire de camping-car (à vérifier)",
+    "name": "Aire d’accueil de camping-cars d’Albi — Pratgraussals",
+    "city": "Albi",
+    "type": "Aire de stationnement et de services camping-car",
     "services": [
-      "Eau potable",
-      "Électricité"
+      "Électricité",
+      "Wi-Fi",
+      "Eau potable (10 min)",
+      "Vidange"
     ],
-    "price": "Non confirmé",
-    "status": "Donnée OpenStreetMap non vérifiée : accès, tarifs et services à confirmer",
+    "price": "19 € par véhicule et par tranche de 24 h du 24 juillet au 31 décembre 2026 selon Albi Tourisme. Tarif 2027 à confirmer.",
+    "status": "Aire municipale de 40 places réaménagée en 2026. Accès automatisé et pré-réservation via Qipéo.",
     "source": "https://www.openstreetmap.org/way/1323201533",
     "latitude": 43.9335929,
     "longitude": 2.1360067,
     "gpsSource": "https://www.openstreetmap.org/way/1323201533",
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
-    "importReview": "Services déclarés dans les tags OSM, non vérifiés sur place",
+    "importReview": "Lot 741 (1er décembre 2026) : vérification du stationnement et des services.",
     "sourceId": "way/1323201533",
-    "servicesSource": "https://www.openstreetmap.org/way/1323201533"
+    "servicesSource": "https://www.albi-tourisme.fr/camping/aire-daccueil-camping-cars-dalbi-pratgraussals/",
+    "address": "Parc de Pratgraussals, 81000 Albi",
+    "sourceOfficial": "https://albi.fr/annuaire-des-equipements/aire-daccueil-des-camping-cars-dalbi-parc-de-pratgraussals",
+    "priceSource": "https://www.albi-tourisme.fr/camping/aire-daccueil-camping-cars-dalbi-pratgraussals/",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "81",
