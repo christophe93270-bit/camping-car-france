@@ -379,23 +379,29 @@
     "name": "Vatan Salles des fêtes aire de camping-car",
     "city": "Vatan",
     "type": "Aire de camping-car (à vérifier)",
-    "services": [],
-    "price": "Non confirmé",
-    "status": "Point OpenStreetMap près de la salle des fêtes ; stationnement camping-car indépendant non confirmé. À distinguer de l’aire CCP de Vatan, officiellement ouverte au 12 rue du Collège.",
+    "services": [
+      "Eau",
+      "Vidange signalée"
+    ],
+    "price": "Un guide de 2021 indique stationnement et services gratuits. Tarif 2027 et accès actuel à confirmer.",
+    "status": "Le repère de la salle des fêtes est distinct de l’aire CAMPING-CAR PARK.",
     "source": "https://www.openstreetmap.org/way/907668462",
     "latitude": 47.0732183,
     "longitude": 1.8044959,
     "gpsSource": "https://www.openstreetmap.org/way/907668462",
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
-    "importReview": "À contrôler avant déplacement",
+    "importReview": "Lot 757 (1er décembre 2026) : vérification du stationnement et des services.",
     "sourceId": "way/907668462",
     "cityVerificationNote": "Commune identifiée à partir du nom de l'aire et de sa position ; à vérifier sur place.",
     "verificationNote": "L’emplacement OSM (47.0732183, 1.8044959) est à proximité de la salle des fêtes, mais aucune source municipale ou touristique ne confirme un accueil camping-car à cet endroit. L’aire Camping-Car Park de Vatan est un site distinct au 12 rue du Collège ; elle est ouverte et ne doit pas être confondue avec ce point. Ne pas compter cette entrée OSM comme une aire CCP supplémentaire.",
     "relatedSource": "https://www.campingcarpark.com/fr_FR/camping-car/centre-val-de-loire/indre/vatan",
     "verificationDate": "2026-11-27",
     "verificationSource": "https://www.vatan.fr/tourisme-hebergements/",
-    "priceNote": "La commune confirme le camping municipal Camping-Car Park. Le stationnement près de la salle des fêtes reste à confirmer séparément."
+    "priceNote": "La commune confirme le camping municipal Camping-Car Park. Le stationnement près de la salle des fêtes reste à confirmer séparément.",
+    "address": "Rue Ferdinand de Lesseps, derrière la salle des fêtes",
+    "priceSource": "https://frankreich-mobil-erleben.de/.cm4all/uproc.php/0/PDF/2021-Guide-ccar-Village-etapes.pdf?_=177f266dee0&cdp=a#page=18",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "36",
@@ -623,22 +629,24 @@
     "services": [
       "Vidange"
     ],
-    "price": "Non confirmé",
-    "status": "Aire de stationnement répertoriée par l’office de tourisme",
+    "price": "Vidange gratuite selon le guide 2026 du Pays de George Sand. Conditions et tarif de nuitée à confirmer.",
+    "status": "Le guide identifie une aire de stationnement et une borne de vidange.",
     "source": "https://www.openstreetmap.org/way/1518103126",
     "latitude": 46.5302105,
     "longitude": 1.8659898,
     "gpsSource": "https://www.openstreetmap.org/way/1518103126",
     "dataLicense": "ODbL",
     "dataAttribution": "© OpenStreetMap contributors",
-    "importReview": "Aire identifiée à partir du guide touristique 2026.",
+    "importReview": "Lot 757 (1er décembre 2026) : vérification du stationnement et des services.",
     "sourceId": "way/1518103126",
     "verificationNote": "Aire identifiée en croisant le guide touristique et les coordonnées de l’annuaire cartographique.",
-    "address": "Rue Flandre Dunkerque, 36230 Saint-Denis-de-Jouhet",
+    "address": "Rue Flandre-Dunkerque",
     "priceNote": "Vidange gratuite selon le guide touristique 2026. Tarif de stationnement et conditions de nuitée à confirmer.",
-    "sourceOfficial": "https://www.pays-george-sand.com/wp-content/uploads/2026/03/Aires-et-bornes-pour-camping-cars_2026.pdf",
+    "sourceOfficial": "https://www.pays-george-sand.com/wp-content/uploads/2026/03/Aires-et-bornes-pour-camping-cars_2026.pdf#page=3",
     "servicesSource": "https://www.pays-george-sand.com/wp-content/uploads/2026/03/Aires-et-bornes-pour-camping-cars_2026.pdf",
     "verificationSource": "https://onbouge.eu/france/centre-val-de-loire/saint-denis-de-jouhet/mobilite",
-    "verificationDate": "2026-11-27"
+    "verificationDate": "2026-11-27",
+    "priceSource": "https://www.pays-george-sand.com/wp-content/uploads/2026/03/Aires-et-bornes-pour-camping-cars_2026.pdf#page=3",
+    "priceCheckedAt": "2026-12-01"
   }
 ]
