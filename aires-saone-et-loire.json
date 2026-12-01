@@ -2963,10 +2963,11 @@
     "type": "Parking municipal pour camping-cars",
     "services": [
       "5 places",
-      "Stationnement limité à 48 heures"
+      "Stationnement limité à 48 heures",
+      "Eau et vidange signalées par i-Camping Car"
     ],
-    "price": "Gratuit selon les annuaires consultés ; à reconfirmer auprès de la commune.",
-    "status": "Parking municipal rue Gaillard, sans eau ni électricité indiquées. Durée maximale annoncée : 48 heures.",
+    "price": "Stationnement et services annoncés gratuits par i-Camping Car. À confirmer auprès de la commune.",
+    "status": "Cinq places au 25 rue Gaillard, avec stationnement limité à 48 h. Eau et vidange signalées par i-Camping Car, sans branchement électrique.",
     "source": "https://www.campingcar-infos.com/",
     "latitude": 46.718243,
     "longitude": 4.954638,
@@ -2974,9 +2975,11 @@
     "importReview": "Guide touristique de la Bresse bourguignonne pour l’adresse ; annuaire camping-car pour la capacité et la limite de 48 h. Aucun service eau/électricité confirmé. | 13/11/2026 : vérifiée comme distincte de l’aire de Saint-Marcel, à 667 m. Coordonnées GPS corrigées le 15/11/2026 d’après plusieurs sources concordantes sur l’adresse 25 rue Gaillard (GPS vérifié : 46.718243, 4.954638).",
     "address": "25 rue Gaillard, 71370 Ouroux-sur-Saône",
     "sourceOfficial": "https://www.bresse-bourguignonne.com/",
-    "servicesSource": "https://www.campingcar-infos.com/",
+    "servicesSource": "https://www.i-campingcar.fr/aires.php?ville=OUROUX+SUR+SAONE",
     "capacity": 5,
-    "capacitySource": "https://www.campingcar-infos.com/"
+    "capacitySource": "https://www.campingcar-infos.com/",
+    "priceSource": "https://www.i-campingcar.fr/aires.php?ville=OUROUX+SUR+SAONE",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -2987,8 +2990,8 @@
       "Emplacements de camping-car",
       "Évacuation des eaux usées"
     ],
-    "price": "Tarif non confirmé pour 2026.",
-    "status": "Camping municipal rue de la Piscine. L’évacuation des eaux usées est signalée ; tarifs 2026 et capacité camping-car à confirmer auprès de la commune.",
+    "price": "Tarifs municipaux 2026 : 14 € la nuit pour deux personnes en camping-car, emplacement compris. Électricité 5 € par jour. Vidange seule 2 €. Tarifs 2027 à confirmer.",
+    "status": "Camping municipal rue de la Piscine. La commune prévoyait une saison 2027 ; dates exactes et capacité camping-car à confirmer.",
     "source": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-municipal-saint-jean-de-vaux.html",
     "latitude": 46.81051,
     "longitude": 4.70078,
@@ -2996,7 +2999,9 @@
     "importReview": "Fiche touristique départementale et annuaire camping-car consultés ; évacuation des eaux usées mentionnée. Aucun tarif 2026 ni capacité précise retenu. | 13/11/2026 : coordonnées recoupées avec annuaire cartographique. | 16/11/2026 : fiche touristique et sources communales revérifiées : aucun tarif 2026 publié ; ancien montant non repris comme tarif actuel.",
     "address": "Rue de la Piscine, 71640 Saint-Jean-de-Vaux",
     "sourceOfficial": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-municipal-saint-jean-de-vaux.html",
-    "servicesSource": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-municipal-saint-jean-de-vaux.html"
+    "servicesSource": "https://www.saint-jean-de-vaux.fr/static/12eb0e2a8c812dc35c5338ea5a75974a/cr-seance-du-6-novembre--25.pdf#page=5",
+    "priceSource": "https://www.saint-jean-de-vaux.fr/static/12eb0e2a8c812dc35c5338ea5a75974a/cr-seance-du-6-novembre--25.pdf#page=5",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -3007,16 +3012,17 @@
       "Emplacements camping-car",
       "Aire de services camping-car"
     ],
-    "price": "Tarifs 2026 non confirmés dans les sources consultées.",
-    "status": "Camping au Château de l’Épervière, 6 rue du Château. Les sources touristiques répertorient l’accueil des camping-cars et une aire de services ; tarifs et disponibilité 2026 à vérifier.",
+    "price": "Prix de l’emplacement 2027 selon les dates et la catégorie, à vérifier à la réservation.",
+    "status": "L’exploitant annonce une ouverture du 26 mars au 31 octobre 2027. Emplacements stabilisés pour camping-cars disponibles.",
     "source": "https://www.cirkwi.com/fr/point-interet/1420140-camping-chateau-de-l-eperviere",
     "latitude": 46.6544185,
     "longitude": 4.943985,
     "gpsSource": "https://www.cirkwi.com/fr/point-interet/1420140-camping-chateau-de-l-eperviere",
     "importReview": "Camping référencé par les sources touristiques et annuaires de camping-car. Capacité de 160 emplacements annoncée par annuaire ; non reprise comme capacité camping-car. Tarifs 2026 non vérifiés.",
     "address": "6 rue du Château, 71240 Gigny-sur-Saône",
-    "sourceOfficial": "https://www.chateaudelperviere.com/",
-    "servicesSource": "https://www.cirkwi.com/fr/point-interet/1420140-camping-chateau-de-l-eperviere"
+    "sourceOfficial": "https://www.domaine-eperviere.com/",
+    "servicesSource": "https://www.cirkwi.com/fr/point-interet/1420140-camping-chateau-de-l-eperviere",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -3028,33 +3034,38 @@
       "Stationnement gratuit",
       "Plein d’eau (raccord mâle/mâle nécessaire)"
     ],
-    "price": "Services et stationnement indiqués gratuits par l’annuaire spécialisé ; à reconfirmer localement.",
-    "status": "Aire à Pierreclos, secteur de la N79. L’annuaire consulté indique des services et un stationnement gratuits ; la disponibilité actuelle reste à vérifier.",
+    "price": "Stationnement et services signalés gratuits par i-Camping Car. Confirmation municipale à retrouver.",
+    "status": "Aire route de Tramayes (D45), près de la mairie selon l’office de tourisme. Eau et vidange signalées par les annuaires spécialisés.",
     "source": "https://www.i-campingcar.fr/aires.php?ville=PIERRECLOS",
     "latitude": 46.335351,
     "longitude": 4.685038,
     "gpsSource": "https://www.i-campingcar.fr/aires.php?ville=PIERRECLOS",
     "importReview": "i-CampingCar donne les coordonnées 46.335351, 4.685038, services et stationnement gratuits, avec raccord mâle/mâle pour l’eau. | 13/11/2026 : vérifiée ; distincte de l’aire Cave des Terres Secrètes de Prissé (environ 5,5 km).",
-    "address": "Secteur N79, 71960 Pierreclos",
-    "servicesSource": "https://www.i-campingcar.fr/aires.php?ville=PIERRECLOS"
+    "address": "Route de Tramayes (D45), 71960 Pierreclos",
+    "servicesSource": "https://www.i-campingcar.fr/aires.php?ville=PIERRECLOS",
+    "priceSource": "https://www.i-campingcar.fr/aires.php?ville=PIERRECLOS",
+    "sourceOfficial": "https://www.tourismevertsvallons.com/uploads/images/pratique/brochures-pdf/Guide%20des%20h%C3%A9bergements%202021.pdf#page=5",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
     "name": "Parking Panorama de Solutré-Pouilly",
     "city": "Solutré-Pouilly",
     "type": "Parking panoramique accueillant les camping-cars",
-    "services": [
-      "Stationnement camping-car"
-    ],
-    "price": "Tarif de stationnement non confirmé.",
-    "status": "Parking panoramique route de la Roche (D54). Les sources consultées le signalent comme accessible aux camping-cars ; aucun service de vidange ou d’eau n’est confirmé.",
-    "source": "https://www.spot2play.com/",
+    "services": [],
+    "price": "Gratuité signalée par un annuaire. Autorisation et tarif à confirmer auprès de la commune.",
+    "status": "Point Panorama signalé par un annuaire à ces coordonnées. L’arrêté communal interdit le stationnement des camping-cars sur plusieurs parcelles ; l’autorisation à ce point reste à confirmer.",
+    "source": "https://spot2play.com/spot/aire-panorama-solutre-pouilly/",
     "latitude": 46.296648,
     "longitude": 4.712263,
     "gpsSource": "https://www.spot2play.com/",
     "importReview": "Parking identifié route de la Roche, D54, à Solutré-Pouilly. Fiche volontairement limitée au stationnement : services techniques et tarif non confirmés. | 13/11/2026 : distinct de l’aire de Prissé, à environ 4,2 km.",
     "address": "Route de la Roche (D54), 71960 Solutré-Pouilly",
-    "servicesSource": "https://www.spot2play.com/"
+    "servicesSource": "https://www.spot2play.com/",
+    "priceSource": "https://spot2play.com/spot/aire-panorama-solutre-pouilly/",
+    "sourceOfficial": "https://mairie-solutre-pouilly.fr/wp-content/uploads/sites/851/2024/04/Arrete-interdiction-permanente-stationnement-camping-car.pdf",
+    "verificationNote": "Le parking de la Roche de Solutré est indiqué inaccessible aux camping-cars par l’office de tourisme. Vérifier la signalisation et l’autorisation au point Panorama.",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -3064,8 +3075,8 @@
     "services": [
       "Stationnement camping-car"
     ],
-    "price": "Non publié dans le guide touristique consulté.",
-    "status": "Parking du parc de loisirs forestier Acro’Bath. Le guide du Clunisois indique que le service camping-car le plus proche est à Cluny ; aucun équipement technique sur place n’est confirmé.",
+    "price": "Tarif non publié. Conditions actuelles d’accès à confirmer auprès du parc.",
+    "status": "Parking du parc de loisirs Acro’Bath signalé par le guide du Clunisois 2023. Conditions d’accès aux camping-cars à confirmer. Borne la plus proche indiquée à Cluny.",
     "source": "https://www.cluny-tourisme.com/app/uploads/2023/02/guide-camping-car-2023.pdf",
     "latitude": 46.4071366,
     "longitude": 4.55884081,
@@ -3073,7 +3084,8 @@
     "importReview": "Guide officiel Cluny et Clunisois : parking d’Acro’Bath à Bergesserin et service le plus proche à Cluny. Pas de tarif ni de capacité publiés. | 13/11/2026 : coordonnées confirmées par le guide.",
     "address": "Acro’Bath, 71250 Bergesserin",
     "sourceOfficial": "https://www.cluny-tourisme.com/app/uploads/2023/02/guide-camping-car-2023.pdf",
-    "servicesSource": "https://www.cluny-tourisme.com/app/uploads/2023/02/guide-camping-car-2023.pdf"
+    "servicesSource": "https://www.cluny-tourisme.com/app/uploads/2023/02/guide-camping-car-2023.pdf",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -3083,8 +3095,8 @@
     "services": [
       "Emplacements camping-car"
     ],
-    "price": "Tarifs 2026 non confirmés.",
-    "status": "Village vacances à Nignolle, avec emplacements annoncés pour camping-cars. Nombre de places et tarifs 2026 à confirmer directement auprès de l’établissement.",
+    "price": "Tarif 2027 selon les dates et les dimensions du véhicule, à consulter dans le module de réservation du camping.",
+    "status": "Petit camping à Nignolle. La commune indique 12 emplacements de camping au total et une ouverture du week-end de Pâques à fin septembre.",
     "source": "https://www.camping-labonnevie.com/",
     "latitude": 46.86871,
     "longitude": 4.60489,
@@ -3092,7 +3104,11 @@
     "importReview": "Site de l’établissement : emplacements pour tentes, caravanes et camping-cars. Coordonnées recoupées avec annuaire ; aucun tarif 2026 ni capacité camping-car repris.",
     "address": "4 Nignolle, 71490 Saint-Maurice-lès-Couches",
     "sourceOfficial": "https://www.camping-labonnevie.com/",
-    "servicesSource": "https://www.camping-labonnevie.com/"
+    "servicesSource": "https://www.camping-labonnevie.com/",
+    "priceSource": "https://www.camping-labonnevie.com/tarifs",
+    "capacity": 12,
+    "capacitySource": "https://saint-maurice-les-couches.com/fr/rb/1048166/la-bonne-vie",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -3103,16 +3119,17 @@
       "Emplacements camping-car",
       "Aire de services camping-car"
     ],
-    "price": "Tarifs 2026 non confirmés.",
-    "status": "Camping Village des Meuniers, rue du Stade. Les sources touristiques le répertorient pour les camping-cars ; les tarifs 2026 et la capacité dédiée restent à vérifier.",
+    "price": "Tarif 2027 non confirmé. Disponibilité d’un emplacement nu à vérifier auprès de l’exploitant.",
+    "status": "Camping au 344 rue du Stade. Les sources touristiques signalent des emplacements camping-car ; l’offre actuelle et la capacité dédiée sont à confirmer auprès de l’exploitant.",
     "source": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/sas-margis-le-village-des-meuniers.html",
     "latitude": 46.36471,
     "longitude": 4.47459,
     "gpsSource": "https://www.bivouaquer.com/",
     "importReview": "Fiche touristique départementale et annuaire spécialisé confirment l’accueil camping-car et le service. La capacité du parking voisin n’est pas attribuée au camping afin d’éviter une confusion entre les deux lieux. | 16/11/2026 : pages institutionnelles et fiche opérateur revérifiées : aucun tarif 2026 d’emplacement publié ; fourchette ancienne d’un guide non reprise comme prix actuel.",
     "address": "344 rue du Stade, 71520 Dompierre-les-Ormes",
-    "sourceOfficial": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/sas-margis-le-village-des-meuniers.html",
-    "servicesSource": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/sas-margis-le-village-des-meuniers.html"
+    "sourceOfficial": "https://www.villagedesmeuniers.com/",
+    "servicesSource": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/sas-margis-le-village-des-meuniers.html",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -3122,8 +3139,8 @@
     "services": [
       "Emplacements camping-car"
     ],
-    "price": "Tarifs 2026 non confirmés.",
-    "status": "Camping à la ferme au 340 route de la Tour. Le site touristique départemental indique une capacité de 2 emplacements pour camping-cars ; les tarifs 2026 ne sont pas publiés dans la source consultée.",
+    "price": "Tarif 2027 non publié par les sources touristiques consultées.",
+    "status": "Camping à la ferme au 340 route de la Tour. Le guide du Charolais-Brionnais indique 10 emplacements au total ; Destination Saône-et-Loire en indique 2 pour les camping-cars.",
     "source": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-la-ferme-de-la-tour.html",
     "latitude": 46.3576203,
     "longitude": 4.0449856,
@@ -3133,7 +3150,8 @@
     "sourceOfficial": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-la-ferme-de-la-tour.html",
     "servicesSource": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-la-ferme-de-la-tour.html",
     "capacity": 2,
-    "capacitySource": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-la-ferme-de-la-tour.html"
+    "capacitySource": "https://www.destination-saone-et-loire.fr/fr/hotellerie-de-plein-air/camping-la-ferme-de-la-tour.html",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
@@ -3144,8 +3162,8 @@
       "Point d’eau potable",
       "Évacuation des eaux usées"
     ],
-    "price": "Forfait de services indiqué gratuit par Camping-car.com (tarif daté de 2023) ; tarif 2026 à reconfirmer. Stationnement annoncé limité à 3 jours par cette même source.",
-    "status": "Aire communale place des Marronniers, près du Sornin. La fiche touristique signale l’eau et l’évacuation des eaux usées ; état actuel et éventuel tarif à confirmer auprès de la mairie.",
+    "price": "Stationnement et services annoncés gratuits par i-Camping Car. Le forfait de services était également donné gratuit en 2023 par Camping-car.com.",
+    "status": "Aire place des Marronniers près du Sornin. Camping-car.com indique quatre places et un stationnement limité à trois jours. Eau et vidange signalées.",
     "source": "https://www.destination-saone-et-loire.fr/fr/aire-de-camping-car/aire-de-service-pour-les-campings-cars.html-12",
     "latitude": 46.211995,
     "longitude": 4.252881,
@@ -3154,7 +3172,10 @@
     "sourceOfficial": "https://www.destination-saone-et-loire.fr/fr/aire-de-camping-car/aire-de-service-pour-les-campings-cars.html-12",
     "servicesSource": "https://www.destination-saone-et-loire.fr/fr/aire-de-camping-car/aire-de-service-pour-les-campings-cars.html-12",
     "importReview": "Fiche Destination Saône-et-Loire et coordonnées Cirkwi comparées. La fiche cartographique Cirkwi mentionne une dernière mise à jour en 2022 ; tarifs et fonctionnement actuel à reconfirmer. | 13/11/2026 : statut prudent conservé. | 16/11/2026 : la fiche touristique départementale confirme toujours l’eau et la vidange, sans tarif. L’annuaire Camping-car.com indique un forfait gratuit daté 2023 et une durée de 3 jours ; gratuité actuelle à reconfirmer.",
-    "priceSource": "https://www.camping-car.com/aires/16248-aire-communale/"
+    "priceSource": "https://www.i-campingcar.fr/aires.php?ville=CHATEAUNEUF",
+    "capacity": 4,
+    "capacitySource": "https://www.camping-car.com/aires/16248-aire-communale/",
+    "priceCheckedAt": "2026-12-01"
   },
   {
     "department": "71",
