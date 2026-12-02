@@ -11,7 +11,7 @@ function renderSeason2027(a){
 
 document.getElementById("year").textContent=new Date().getFullYear();
 
-function initRegionExplorer(allDepartments, aires, selector, resetAndShowDepartment){
+function initRegionExplorer(allDepartments, resetAndShowDepartment){
   const mapElement=document.getElementById("region-map");
   const departmentMap=document.getElementById("department-map");
   const regionList=document.getElementById("region-list");
@@ -22,13 +22,31 @@ function initRegionExplorer(allDepartments, aires, selector, resetAndShowDepartm
   const normalizeRegion=value=>String(value||"").replace(/[’‘]/g,"'").trim().toLocaleLowerCase("fr");
   const regionNames=[...new Set(allDepartments.map(d=>d.region).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"fr"));
   const regionCounts=new Map();
-  for(const a of aires)regionCounts.set(String(a.department),(regionCounts.get(String(a.department))||0)+1);
+  let countsReady=false;
+  let departmentMapRequest=0;
+  function countLabel(code){
+    const count=regionCounts.get(code)||0;
+    return countsReady ? count+' fiche'+(count===1?'':'s') : 'Fiches en cours de chargement';
+  }
+  function updateCounts(aires){
+    for(const a of aires)regionCounts.set(String(a.department),(regionCounts.get(String(a.department))||0)+1);
+    countsReady=true;
+    departmentList.querySelectorAll('button[data-code]').forEach(button=>{
+      button.querySelector('small').textContent=countLabel(button.dataset.code);
+    });
+    departmentMap.querySelectorAll('path.department-map-path').forEach(path=>{
+      const label=path.dataset.departmentLabel+', '+countLabel(path.dataset.code);
+      path.setAttribute('aria-label',label);
+      path.setAttribute('title',label);
+    });
+  }
   let map=null, regionLayer=null, departmentSvgPromise=null;
   const overseas=new Set(["Guadeloupe","Martinique","Guyane","La Réunion","Mayotte"]);
   function mainlandLayers(){
     return regionLayer?regionLayer.getLayers().filter(layer=>!overseas.has(layer.feature.properties.nom)):[];
   }
   function showRegions(){
+    departmentMapRequest++;
     departmentMap.hidden=true;
     mapElement.hidden=false;
     departmentMap.innerHTML="";
@@ -45,11 +63,14 @@ function initRegionExplorer(allDepartments, aires, selector, resetAndShowDepartm
     },0);
   }
   async function showDepartmentMap(name, matches){
+    const request=++departmentMapRequest;
     departmentMap.hidden=false;
     mapElement.hidden=true;
     departmentMap.innerHTML="";
     try{
       const markup=await departmentSvgPromise;
+      if(request!==departmentMapRequest)return;
+      if(!markup)throw new Error('Contours des départements indisponibles');
       departmentMap.innerHTML=markup;
       const svg=departmentMap.querySelector("svg");
       if(!svg)throw new Error("Carte départementale invalide");
@@ -57,14 +78,12 @@ function initRegionExplorer(allDepartments, aires, selector, resetAndShowDepartm
       svg.setAttribute("aria-label","Départements de "+name+" ; cliquez sur un département");
       svg.setAttribute("preserveAspectRatio","xMidYMid meet");
       svg.querySelectorAll(".inset").forEach(el=>el.style.display="none");
-      const codes=new Set(matches.map(d=>String(d.code)));
       const paths=[...svg.querySelectorAll("path[data-code]")];
       const active=[];
       paths.forEach(path=>{
         const code=String(path.dataset.code||"");
         const d=matches.find(dep=>String(dep.code)===code);
         if(!d){path.style.display="none";return;}
-        const count=regionCounts.get(code)||0;
         path.classList.add("department-map-path");
         path.style.fill="#8fb59a";
         path.style.stroke="#ffffff";
@@ -73,8 +92,10 @@ function initRegionExplorer(allDepartments, aires, selector, resetAndShowDepartm
         path.style.transition="fill .15s";
         path.setAttribute("role","button");
         path.setAttribute("tabindex","0");
-        path.setAttribute("aria-label",d.name+" ("+d.code+"), "+count+" fiche"+(count>1?"s":""));
-        path.setAttribute("title",d.name+" ("+d.code+") — "+count+" fiche"+(count>1?"s":""));
+        path.dataset.departmentLabel=d.name+" ("+d.code+")";
+        const label=path.dataset.departmentLabel+", "+countLabel(code);
+        path.setAttribute("aria-label",label);
+        path.setAttribute("title",label);
         path.addEventListener("mouseenter",()=>{path.style.fill="#d8a64c";});
         path.addEventListener("mouseleave",()=>{if(!path.classList.contains("selected"))path.style.fill="#8fb59a";});
         const select=()=>{paths.forEach(p=>p.classList.remove("selected"));path.classList.add("selected");path.style.fill="#d8a64c";resetAndShowDepartment(code);};
@@ -90,6 +111,7 @@ function initRegionExplorer(allDepartments, aires, selector, resetAndShowDepartm
         svg.setAttribute("viewBox",[minX-pad,minY-pad,maxX-minX+pad*2,maxY-minY+pad*2].join(" "));
       }
     }catch(error){
+      if(request!==departmentMapRequest)return;
       console.warn("Carte des départements indisponible",error);
       departmentMap.textContent="La carte n’est pas disponible. Choisissez un département dans la liste à droite.";
     }
@@ -102,8 +124,8 @@ function initRegionExplorer(allDepartments, aires, selector, resetAndShowDepartm
     back.hidden=false;
     step.textContent=name+" · cliquez sur un département";
     departmentList.innerHTML=matches.map(d=>{
-      const code=String(d.code),count=regionCounts.get(code)||0;
-      return '<button type="button" class="department-choice" data-code="'+escapeHTML(code)+'"><span><b>'+escapeHTML(code)+'</b> · '+escapeHTML(d.name)+'</span><small>'+count+' fiche'+(count>1?'s':'')+'</small></button>';
+      const code=String(d.code);
+      return '<button type="button" class="department-choice" data-code="'+escapeHTML(code)+'"><span><b>'+escapeHTML(code)+'</b> · '+escapeHTML(d.name)+'</span><small>'+countLabel(code)+'</small></button>';
     }).join("");
     departmentList.querySelectorAll("[data-code]").forEach(button=>button.addEventListener("click",()=>resetAndShowDepartment(button.dataset.code)));
     regionLayer?.eachLayer(layer=>layer.setStyle({
@@ -111,7 +133,7 @@ function initRegionExplorer(allDepartments, aires, selector, resetAndShowDepartm
       fillColor:normalizeRegion(layer.feature.properties.nom)===normalizeRegion(name)?"#d8a64c":"#77a58a",
       fillOpacity:normalizeRegion(layer.feature.properties.nom)===normalizeRegion(name) ? .92 : .5
     }));
-    if(map&&zoom){
+    if(regionLayer&&zoom){
       const chosen=regionLayer.getLayers().find(layer=>normalizeRegion(layer.feature.properties.nom)===normalizeRegion(name));
       if(chosen)map.fitBounds(chosen.getBounds(),{padding:[18,18],maxZoom:8});
     }
@@ -123,10 +145,10 @@ function initRegionExplorer(allDepartments, aires, selector, resetAndShowDepartm
   departmentSvgPromise=fetch("departements-2026.svg?v=20261117",{cache:"force-cache"}).then(response=>{
     if(!response.ok)throw new Error("Contours des départements indisponibles");
     return response.text();
-  });
+  }).catch(()=>null);
   if(typeof L==="undefined"){
     mapElement.textContent="La carte des régions n’est pas disponible. Vous pouvez choisir une région dans la liste.";
-    return;
+    return updateCounts;
   }
   map=L.map("region-map",{scrollWheelZoom:false}).setView([46.6,2.4],5);
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{
@@ -148,450 +170,211 @@ function initRegionExplorer(allDepartments, aires, selector, resetAndShowDepartm
     setTimeout(()=>map.invalidateSize(),0);
   }).catch(error=>console.warn("Carte régionale indisponible",error));
   showRegions();
+  return updateCounts;
 }
 
 async function initAires(){
   const target=document.getElementById("aire-grid");
   if(!target)return;
   try{
-    const response=await fetch("aires.json");
-    if(!response.ok)throw new Error("Données indisponibles");
-    const existingAires=await response.json();
-    let importedAires=[];
-    try {
-      const importedResponse=await fetch("aires-pdl.json?v=20261113-336-saison2027", {cache:"no-store"});
-      if(importedResponse.ok) importedAires=await importedResponse.json();
-    } catch (_) { /* Le répertoire initial reste disponible. */ }
-    let vendeeAires=[];
-    try {
-      const vendeeResponse=await fetch("aires-vendee.json");
-      if(vendeeResponse.ok) vendeeAires=await vendeeResponse.json();
-    } catch (_) { /* Les autres départements restent disponibles. */ }
-    let charenteMaritimeAires=[];
-    try {
-      const response17=await fetch("aires-charente-maritime.json");
-      if(response17.ok) charenteMaritimeAires=await response17.json();
-    } catch (_) { /* Les autres départements restent disponibles. */ }
-    let hautesPyreneesAires=[];
-    try {
-      const response65=await fetch("aires-hautes-pyrenees.json?v=20261013-1", {cache:"no-store"});
-      if(response65.ok) hautesPyreneesAires=await response65.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let ariegeAires=[];
-    try {
-      const response09=await fetch("aires-ariege.json?v=20261013-1", {cache:"no-store"});
-      if(response09.ok) ariegeAires=await response09.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let hauteGaronneAires=[];
-    try {
-      const response31=await fetch("aires-haute-garonne.json?v=20261013-1", {cache:"no-store"});
-      if(response31.ok) hauteGaronneAires=await response31.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let tarnAires=[];
-    try {
-      const response81=await fetch("aires-tarn.json?v=20261013-1", {cache:"no-store"});
-      if(response81.ok) tarnAires=await response81.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let aveyronAires=[];
-    try {
-      const response12=await fetch("aires-aveyron.json?v=20261013-1", {cache:"no-store"});
-      if(response12.ok) aveyronAires=await response12.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let lotAires=[];
-    try {
-      const response46=await fetch("aires-lot.json?v=20261012-1", {cache:"no-store"});
-      if(response46.ok) lotAires=await response46.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let tarnGaronneAires=[];
-    try {
-      const response82=await fetch("aires-tarn-et-garonne.json?v=20261012-1", {cache:"no-store"});
-      if(response82.ok) tarnGaronneAires=await response82.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let gersAires=[];
-    try {
-      const response32=await fetch("aires-gers.json?v=20261012-1", {cache:"no-store"});
-      if(response32.ok) gersAires=await response32.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let moselleAires=[];
-    try {
-      const response57=await fetch("aires-moselle.json?v=20261014-1", {cache:"no-store"});
-      if(response57.ok) moselleAires=await response57.json();
-    } catch(error) { console.warn("Chargement Moselle indisponible",error); }
-    let meurtheMoselleAires=[];
-    try {
-      const response54=await fetch("aires-meurthe-et-moselle.json?v=20261014-1", {cache:"no-store"});
-      if(response54.ok) meurtheMoselleAires=await response54.json();
-    } catch(error) { console.warn("Chargement Meurthe-et-Moselle indisponible",error); }
-    let vosgesAires=[];
-    try {
-      const response88=await fetch("aires-vosges.json?v=20261014-1", {cache:"no-store"});
-      if(response88.ok) vosgesAires=await response88.json();
-    } catch(error) { console.warn("Chargement Vosges indisponible",error); }
-    let belfortAires=[];
-    try {
-      const response90=await fetch("aires-territoire-de-belfort.json?v=20261018-1", {cache:"no-store"});
-      if(response90.ok) belfortAires=await response90.json();
-    } catch(error) { console.warn("Chargement Territoire de Belfort indisponible",error); }
-    let hauteSaoneAires=[];
-    try {
-      const response70=await fetch("aires-haute-saone.json?v=20261018-1", {cache:"no-store"});
-      if(response70.ok) hauteSaoneAires=await response70.json();
-    } catch(error) { console.warn("Chargement Haute-Saône indisponible",error); }
-    let juraAires=[];
-    try {
-      const response39=await fetch("aires-jura.json?v=20261019-2", {cache:"no-store"});
-      if(response39.ok) juraAires=await response39.json();
-    } catch(error) { console.warn("Chargement Jura indisponible",error); }
-    let doubsAires=[];
-    try {
-      const response25=await fetch("aires-doubs.json?v=20261014-1", {cache:"no-store"});
-      if(response25.ok) doubsAires=await response25.json();
-    } catch(error) { console.warn("Chargement Doubs indisponible",error); }
-    let yonneAires=[];
-    try {
-      const response89=await fetch("aires-yonne.json?v=20261014-1", {cache:"no-store"});
-      if(response89.ok) yonneAires=await response89.json();
-    } catch(error) { console.warn("Chargement Yonne indisponible",error); }
-    let nievreAires=[];
-    try {
-      const response58=await fetch("aires-nievre.json?v=20261014-1", {cache:"no-store"});
-      if(response58.ok) nievreAires=await response58.json();
-    } catch(error) { console.warn("Chargement Nièvre indisponible",error); }
-    let coteDOrAires=[];
-    try {
-      const response21=await fetch("aires-cote-d-or.json?v=20261014-1", {cache:"no-store"});
-      if(response21.ok) coteDOrAires=await response21.json();
-    } catch(error) { console.warn("Chargement Côte-d’Or indisponible",error); }
-    let saoneEtLoireAires=[];
-    try {
-      const response71=await fetch("aires-saone-et-loire.json?v=20261014-1", {cache:"no-store"});
-      if(response71.ok) saoneEtLoireAires=await response71.json();
-    } catch(error) { console.warn("Chargement Saône-et-Loire indisponible",error); }
-    let sartheAires=[];
-    try {
-      const response72=await fetch("aires-sarthe.json?v=20261116-1", {cache:"no-store"});
-      if(response72.ok) sartheAires=await response72.json();
-    } catch(error) { console.warn("Chargement Sarthe indisponible",error); }
-    let ardecheAires=[];
-    try {
-      const response07=await fetch("aires-ardeche.json?v=20261014-1", {cache:"no-store"});
-      if(response07.ok) ardecheAires=await response07.json();
-    } catch(error) { console.warn("Chargement Ardèche indisponible",error); }
-    let dromeAires=[];
-    try {
-      const response26=await fetch("aires-drome.json?v=20261014-1", {cache:"no-store"});
-      if(response26.ok) dromeAires=await response26.json();
-    } catch(error) { console.warn("Chargement Drôme indisponible",error); }
-    let hauteSavoieAires=[];
-    try {
-      const response74=await fetch("aires-haute-savoie.json?v=20261014-1", {cache:"no-store"});
-      if(response74.ok) hauteSavoieAires=await response74.json();
-    } catch(error) { console.warn("Chargement Haute-Savoie indisponible",error); }
-    let savoieAires=[];
-    try {
-      const response73=await fetch("aires-savoie.json?v=20261014-1", {cache:"no-store"});
-      if(response73.ok) savoieAires=await response73.json();
-    } catch(error) { console.warn("Chargement Savoie indisponible",error); }
-    let isereAires=[];
-    try {
-      const response38=await fetch("aires-isere.json?v=20261014-1", {cache:"no-store"});
-      if(response38.ok) isereAires=await response38.json();
-    } catch(error) { console.warn("Chargement Isère indisponible",error); }
-    let ainAires=[];
-    try {
-      const response01=await fetch("aires-ain.json?v=20261014-1", {cache:"no-store"});
-      if(response01.ok) ainAires=await response01.json();
-    } catch(error) { console.warn("Chargement Ain indisponible",error); }
-    let rhoneAires=[];
-    try {
-      const response69=await fetch("aires-rhone.json?v=20261014-1", {cache:"no-store"});
-      if(response69.ok) rhoneAires=await response69.json();
-    } catch(error) { console.warn("Chargement Rhône indisponible",error); }
-    let loireAires=[];
-    try {
-      const response42=await fetch("aires-loire.json?v=20261019-20", {cache:"no-store"});
-      if(response42.ok) loireAires=await response42.json();
-    } catch(error) { console.warn("Chargement Loire indisponible",error); }
-    let hauteLoireAires=[];
-    try {
-      const response43=await fetch("aires-haute-loire.json?v=20261019-3", {cache:"no-store"});
-      if(response43.ok) hauteLoireAires=await response43.json();
-    } catch(error) { console.warn("Chargement Haute-Loire indisponible",error); }
-    let cantalAires=[];
-    try {
-      const response15=await fetch("aires-cantal.json?v=20261013-1", {cache:"no-store"});
-      if(response15.ok) cantalAires=await response15.json();
-    } catch(error) { console.warn("Chargement Cantal indisponible",error); }
-    let puyDeDomeAires=[];
-    try {
-      const response63=await fetch("aires-puy-de-dome.json?v=20261013-1", {cache:"no-store"});
-      if(response63.ok) puyDeDomeAires=await response63.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let allierAires=[];
-    try {
-      const response03=await fetch("aires-allier.json?v=20261013-1", {cache:"no-store"});
-      if(response03.ok) allierAires=await response03.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let eureEtLoirAires=[];
-    try {
-      const response28=await fetch("aires-eure-et-loir.json?v=20261013-1", {cache:"no-store"});
-      if(response28.ok) eureEtLoirAires=await response28.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let loiretAires=[];
-    try {
-      const response45=await fetch("aires-loiret.json?v=20261013-1", {cache:"no-store"});
-      if(response45.ok) loiretAires=await response45.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let loirEtCherAires=[];
-    try {
-      const response41=await fetch("aires-loir-et-cher.json?v=20261019-15", {cache:"no-store"});
-      if(response41.ok) loirEtCherAires=await response41.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let indreEtLoireAires=[];
-    try {
-      const response37=await fetch("aires-indre-et-loire.json?v=20261013-1", {cache:"no-store"});
-      if(response37.ok) indreEtLoireAires=await response37.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let indreAires=[];
-    try {
-      const response36=await fetch("aires-indre.json?v=20261013-1", {cache:"no-store"});
-      if(response36.ok) indreAires=await response36.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let vienneAires=[];
-    try {
-      const response86=await fetch("aires-vienne.json?v=20261012-1", {cache:"no-store"});
-      if(response86.ok) vienneAires=await response86.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let deuxSevresAires=[];
-    try {
-      const response79=await fetch("aires-deux-sevres.json?v=20261012-1", {cache:"no-store"});
-      if(response79.ok) deuxSevresAires=await response79.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let charenteAires=[];
-    try {
-      const response16=await fetch("aires-charente.json?v=20261012-1", {cache:"no-store"});
-      if(response16.ok) charenteAires=await response16.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let creuseAires=[];
-    try {
-      const response23=await fetch("aires-creuse.json?v=20261012-1", {cache:"no-store"});
-      if(response23.ok) creuseAires=await response23.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let hauteVienneAires=[];
-    try {
-      const response87=await fetch("aires-haute-vienne.json?v=20261012-1", {cache:"no-store"});
-      if(response87.ok) hauteVienneAires=await response87.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let correzeAires=[];
-    try {
-      const response19=await fetch("aires-correze.json?v=20261012-1", {cache:"no-store"});
-      if(response19.ok) correzeAires=await response19.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let dordogneAires=[];
-    try {
-      const response24=await fetch("aires-dordogne.json?v=20261013-1", {cache:"no-store"});
-      if(response24.ok) dordogneAires=await response24.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let lotGaronneAires=[];
-    try {
-      const response47=await fetch("aires-lot-et-garonne.json?v=20261012-1", {cache:"no-store"});
-      if(response47.ok) lotGaronneAires=await response47.json();
-    } catch (_) { /* Les autres departements restent disponibles. */ }
-    let pyreneesAires=[];
-    try {
-      const response64=await fetch("aires-pyrenees-atlantiques.json?v=20261012-1", {cache:"no-store"});
-      if(response64.ok) pyreneesAires=await response64.json();
-    } catch (_) { /* Autres departements inchanges. */ }
-    let landesAires=[];
-    try {
-      const response40=await fetch("aires-landes.json?v=20261019-3", {cache:"no-store"});
-      if(response40.ok) landesAires=await response40.json();
-    } catch (_) { /* Les autres départements restent disponibles. */ }
-    let girondeAires=[];
-    try {
-      const response33=await fetch("aires-gironde.json");
-      if(response33.ok) girondeAires=await response33.json();
-    } catch (_) { /* Le site reste accessible si le fichier Gironde est absent. */ }
-    let basRhinAires=[];
-    try {
-      const response67=await fetch("aires-bas-rhin.json?v=20261015-1", {cache:"no-store"});
-      if(response67.ok) basRhinAires=await response67.json();
-    } catch(error) { console.warn("Chargement Bas-Rhin indisponible",error); }
-    let hautRhinAires=[];
-    try {
-      const response68=await fetch("aires-haut-rhin.json?v=20261018-final", {cache:"no-store"});
-      if(response68.ok) hautRhinAires=await response68.json();
-    } catch(error) { console.warn("Chargement Haut-Rhin indisponible",error); }
-    let hauteMarneAires=[];
-    try {
-      const response52=await fetch("aires-haute-marne.json?v=20261018-1", {cache:"no-store"});
-      if(response52.ok) hauteMarneAires=await response52.json();
-    } catch(error) { console.warn("Chargement Haute-Marne indisponible",error); }
-    let aubeAires=[];
-    try {
-      const response10=await fetch("aires-aube.json?v=20261018-2", {cache:"no-store"});
-      if(response10.ok) aubeAires=await response10.json();
-    } catch(error) { console.warn("Chargement Aube indisponible",error); }
-    let marneAires=[];
-    try {
-      const response51=await fetch("aires-marne.json?v=20261018-1", {cache:"no-store"});
-      if(response51.ok) marneAires=await response51.json();
-    } catch(error) { console.warn("Chargement Marne indisponible",error); }
-    let ardennesAires=[];
-    try {
-      const response08=await fetch("aires-ardennes.json?v=20261018-4", {cache:"no-store"});
-      if(response08.ok) ardennesAires=await response08.json();
-    } catch(error) { console.warn("Chargement Ardennes indisponible",error); }
-    let meuseAires=[];
-    try {
-      const response55=await fetch("aires-meuse.json?v=20261015-1", {cache:"no-store"});
-      if(response55.ok) meuseAires=await response55.json();
-    } catch(error) { console.warn("Chargement Meuse indisponible",error); }
-    let aisneAires=[];
-    try {
-      const response02=await fetch("aires-aisne.json?v=20261015-1", {cache:"no-store"});
-      if(response02.ok) aisneAires=await response02.json();
-    } catch(error) { console.warn("Chargement Aisne indisponible",error); }
-    let oiseAires=[];
-    try {
-      const response60=await fetch("aires-oise.json?v=20261015-1", {cache:"no-store"});
-      if(response60.ok) oiseAires=await response60.json();
-    } catch(error) { console.warn("Chargement Oise indisponible",error); }
-    let sommeAires=[];
-    try {
-      const response80=await fetch("aires-somme.json?v=20261018-2", {cache:"no-store"});
-      if(response80.ok) sommeAires=await response80.json();
-    } catch(error) { console.warn("Chargement Somme indisponible",error); }
-    let nordAires=[];
-    try {
-      const response59=await fetch("aires-nord.json?v=20261015-1", {cache:"no-store"});
-      if(response59.ok) nordAires=await response59.json();
-    } catch(error) { console.warn("Chargement Nord indisponible",error); }
-    let pasDeCalaisAires=[];
-    try {
-      const response62=await fetch("aires-pas-de-calais.json?v=20261015-1", {cache:"no-store"});
-      if(response62.ok) pasDeCalaisAires=await response62.json();
-    } catch(error) { console.warn("Chargement Pas-de-Calais indisponible",error); }
-    let seineMaritimeAires=[];
-    try {
-      const response76=await fetch("aires-seine-maritime.json?v=20261018-2", {cache:"no-store"});
-      if(response76.ok) seineMaritimeAires=await response76.json();
-    } catch(error) { console.warn("Chargement Seine-Maritime indisponible",error); }
-    let eureAires=[];
-    try {
-      const response27=await fetch("aires-eure.json?v=20261018-2", {cache:"no-store"});
-      if(response27.ok) eureAires=await response27.json();
-    } catch(error) { console.warn("Chargement Eure indisponible",error); }
-    let calvadosAires=[];
-    try {
-      const response14=await fetch("aires-calvados.json?v=20261018-5", {cache:"no-store"});
-      if(response14.ok) calvadosAires=await response14.json();
-    } catch(error) { console.warn("Chargement Calvados indisponible",error); }
-    let mancheAires=[];
-    try {
-      const response50=await fetch("aires-manche.json?v=20261018-2", {cache:"no-store"});
-      if(response50.ok) mancheAires=await response50.json();
-    } catch(error) { console.warn("Chargement Manche indisponible",error); }
-    let orneAires=[];
-    try {
-      const response61=await fetch("aires-orne.json?v=20261018-final", {cache:"no-store"});
-      if(response61.ok) orneAires=await response61.json();
-    } catch(error) { console.warn("Chargement Orne indisponible",error); }
-    let cotesDArmorAires=[];
-    try {
-      const response22=await fetch("aires-cotes-d-armor.json?v=20261015-1", {cache:"no-store"});
-      if(response22.ok) cotesDArmorAires=await response22.json();
-    } catch(error) { console.warn("Chargement Côtes-d'Armor indisponible",error); }
-    let finistereAires=[];
-    try {
-      const response29=await fetch("aires-finistere.json?v=20261015-1", {cache:"no-store"});
-      if(response29.ok) finistereAires=await response29.json();
-    } catch(error) { console.warn("Chargement Finistère indisponible",error); }
-    let illeEtVilaineAires=[];
-    try {
-      const response35=await fetch("aires-ille-et-vilaine.json?v=20261018-44", {cache:"no-store"});
-      if(response35.ok) illeEtVilaineAires=await response35.json();
-    } catch(error) { console.warn("Chargement Ille-et-Vilaine indisponible",error); }
-    let morbihanAires=[];
-    try {
-      const response56=await fetch("aires-morbihan.json?v=20261015-1", {cache:"no-store"});
-      if(response56.ok) morbihanAires=await response56.json();
-    } catch(error) { console.warn("Chargement Morbihan indisponible",error); }
-    let loireAtlantiqueAires=[];
-    try {
-      const response44=await fetch("aires-loire-atlantique.json?v=20261101-78", {cache:"no-store"});
-      if(response44.ok) loireAtlantiqueAires=await response44.json();
-    } catch(error) { console.warn("Chargement Loire-Atlantique indisponible",error); }
-    let seineEtMarneAires=[];
-    try {
-      const response77=await fetch("aires-seine-et-marne.json?v=20261116-1", {cache:"no-store"});
-      if(response77.ok) seineEtMarneAires=await response77.json();
-    } catch(error) { console.warn("Chargement Seine-et-Marne indisponible",error); }
-    let essonneAires=[];
-    try {
-      const response91=await fetch("aires-essonne.json?v=20261016-1", {cache:"no-store"});
-      if(response91.ok) essonneAires=await response91.json();
-    } catch(error) { console.warn("Chargement Essonne indisponible",error); }
-    let alpesDeHauteProvenceAires=[];
-    try {
-      const response04=await fetch("aires-alpes-de-haute-provence.json?v=20261016-1", {cache:"no-store"});
-      if(response04.ok) alpesDeHauteProvenceAires=await response04.json();
-    } catch(error) { console.warn("Chargement Alpes-de-Haute-Provence indisponible",error); }
-    let hautesAlpesAires=[];
-    try {
-      const response05=await fetch("aires-hautes-alpes.json?v=20261016-1", {cache:"no-store"});
-      if(response05.ok) hautesAlpesAires=await response05.json();
-    } catch(error) { console.warn("Chargement Hautes-Alpes indisponible",error); }
-    let alpesMaritimesAires=[];
-    try {
-      const response06=await fetch("aires-alpes-maritimes.json?v=20261016-1", {cache:"no-store"});
-      if(response06.ok) alpesMaritimesAires=await response06.json();
-    } catch(error) { console.warn("Chargement Alpes-Maritimes indisponible",error); }
-    let bouchesDuRhoneAires=[];
-    try {
-      const response13=await fetch("aires-bouches-du-rhone.json?v=20261016-1", {cache:"no-store"});
-      if(response13.ok) bouchesDuRhoneAires=await response13.json();
-    } catch(error) { console.warn("Chargement Bouches-du-Rhône indisponible",error); }
-    let varAires=[];
-    try {
-      const response83=await fetch("aires-var.json?v=20261016-1", {cache:"no-store"});
-      if(response83.ok) varAires=await response83.json();
-    } catch(error) { console.warn("Chargement Var indisponible",error); }
-    let vaucluseAires=[];
-    try {
-      const response84=await fetch("aires-vaucluse.json?v=20261016-1", {cache:"no-store"});
-      if(response84.ok) vaucluseAires=await response84.json();
-    } catch(error) { console.warn("Chargement Vaucluse indisponible",error); }
-    let pyreneesOrientalesAires=[];
-    try {
-      const response66=await fetch("aires-pyrenees-orientales.json?v=20261016-1", {cache:"no-store"});
-      if(response66.ok) pyreneesOrientalesAires=await response66.json();
-    } catch(error) { console.warn("Chargement Pyrénées-Orientales indisponible",error); }
-    let heraultAires=[];
-    try {
-      const response34=await fetch("aires-herault.json?v=20261016-1", {cache:"no-store"});
-      if(response34.ok) heraultAires=await response34.json();
-    } catch(error) { console.warn("Chargement Hérault indisponible",error); }
-    let gardAires=[];
-    try {
-      const response30=await fetch("aires-gard.json?v=20261016-1", {cache:"no-store"});
-      if(response30.ok) gardAires=await response30.json();
-    } catch(error) { console.warn("Chargement Gard indisponible",error); }
-    let lozereAires=[];
-    try {
-      const response48=await fetch("aires-lozere.json?v=20261016-1", {cache:"no-store"});
-      if(response48.ok) lozereAires=await response48.json();
-    } catch(error) { console.warn("Chargement Lozère indisponible",error); }
-    let audeAires=[];
-    try {
-      const response11=await fetch("aires-aude.json?v=20261016-1", {cache:"no-store"});
-      if(response11.ok) audeAires=await response11.json();
-    } catch(error) { console.warn("Chargement Aude indisponible",error); }
-    let cherAires=[];
-    try {
-      const response18=await fetch("aires-cher.json?v=20261016-1", {cache:"no-store"});
-      if(response18.ok) cherAires=await response18.json();
-    } catch(error) { console.warn("Chargement Cher indisponible",error); }
+    const depResponse=await fetch("departements.json");
+    if(!depResponse.ok)throw new Error("Liste des départements indisponible");
+    const allDepartments=await depResponse.json();
+    let pendingDepartment=null;
+    let showDepartment=code=>{pendingDepartment=code;};
+    const updateRegionCounts=initRegionExplorer(allDepartments,code=>showDepartment(code));
+
+    async function loadAires(url,options){
+      try{
+        const response=await fetch(url,options);
+        if(response.ok)return await response.json();
+      }catch(error){
+        console.warn("Fichier du répertoire indisponible",url,error);
+      }
+      return [];
+    }
+    const [
+      existingAires,
+      importedAires,
+      vendeeAires,
+      charenteMaritimeAires,
+      hautesPyreneesAires,
+      ariegeAires,
+      hauteGaronneAires,
+      tarnAires,
+      aveyronAires,
+      lotAires,
+      tarnGaronneAires,
+      gersAires,
+      moselleAires,
+      meurtheMoselleAires,
+      vosgesAires,
+      belfortAires,
+      hauteSaoneAires,
+      juraAires,
+      doubsAires,
+      yonneAires,
+      nievreAires,
+      coteDOrAires,
+      saoneEtLoireAires,
+      sartheAires,
+      ardecheAires,
+      dromeAires,
+      hauteSavoieAires,
+      savoieAires,
+      isereAires,
+      ainAires,
+      rhoneAires,
+      loireAires,
+      hauteLoireAires,
+      cantalAires,
+      puyDeDomeAires,
+      allierAires,
+      eureEtLoirAires,
+      loiretAires,
+      loirEtCherAires,
+      indreEtLoireAires,
+      indreAires,
+      vienneAires,
+      deuxSevresAires,
+      charenteAires,
+      creuseAires,
+      hauteVienneAires,
+      correzeAires,
+      dordogneAires,
+      lotGaronneAires,
+      pyreneesAires,
+      landesAires,
+      girondeAires,
+      basRhinAires,
+      hautRhinAires,
+      hauteMarneAires,
+      aubeAires,
+      marneAires,
+      ardennesAires,
+      meuseAires,
+      aisneAires,
+      oiseAires,
+      sommeAires,
+      nordAires,
+      pasDeCalaisAires,
+      seineMaritimeAires,
+      eureAires,
+      calvadosAires,
+      mancheAires,
+      orneAires,
+      cotesDArmorAires,
+      finistereAires,
+      illeEtVilaineAires,
+      morbihanAires,
+      loireAtlantiqueAires,
+      seineEtMarneAires,
+      essonneAires,
+      alpesDeHauteProvenceAires,
+      hautesAlpesAires,
+      alpesMaritimesAires,
+      bouchesDuRhoneAires,
+      varAires,
+      vaucluseAires,
+      pyreneesOrientalesAires,
+      heraultAires,
+      gardAires,
+      lozereAires,
+      audeAires,
+      cherAires,
+    ]=await Promise.all([
+      fetch("aires.json").then(response=>{
+        if(!response.ok)throw new Error("Données indisponibles");
+        return response.json();
+      }),
+      loadAires("aires-pdl.json?v=20261113-336-saison2027", {cache:"no-store"}),
+      loadAires("aires-vendee.json"),
+      loadAires("aires-charente-maritime.json"),
+      loadAires("aires-hautes-pyrenees.json?v=20261013-1", {cache:"no-store"}),
+      loadAires("aires-ariege.json?v=20261013-1", {cache:"no-store"}),
+      loadAires("aires-haute-garonne.json?v=20261013-1", {cache:"no-store"}),
+      loadAires("aires-tarn.json?v=20261013-1", {cache:"no-store"}),
+      loadAires("aires-aveyron.json?v=20261013-1", {cache:"no-store"}),
+      loadAires("aires-lot.json?v=20261012-1", {cache:"no-store"}),
+      loadAires("aires-tarn-et-garonne.json?v=20261012-1", {cache:"no-store"}),
+      loadAires("aires-gers.json?v=20261012-1", {cache:"no-store"}),
+      loadAires("aires-moselle.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-meurthe-et-moselle.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-vosges.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-territoire-de-belfort.json?v=20261018-1", {cache:"no-store"}),
+      loadAires("aires-haute-saone.json?v=20261018-1", {cache:"no-store"}),
+      loadAires("aires-jura.json?v=20261019-2", {cache:"no-store"}),
+      loadAires("aires-doubs.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-yonne.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-nievre.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-cote-d-or.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-saone-et-loire.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-sarthe.json?v=20261116-1", {cache:"no-store"}),
+      loadAires("aires-ardeche.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-drome.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-haute-savoie.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-savoie.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-isere.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-ain.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-rhone.json?v=20261014-1", {cache:"no-store"}),
+      loadAires("aires-loire.json?v=20261019-20", {cache:"no-store"}),
+      loadAires("aires-haute-loire.json?v=20261019-3", {cache:"no-store"}),
+      loadAires("aires-cantal.json?v=20261013-1", {cache:"no-store"}),
+      loadAires("aires-puy-de-dome.json?v=20261013-1", {cache:"no-store"}),
+      loadAires("aires-allier.json?v=20261013-1", {cache:"no-store"}),
+      loadAires("aires-eure-et-loir.json?v=20261013-1", {cache:"no-store"}),
+      loadAires("aires-loiret.json?v=20261013-1", {cache:"no-store"}),
+      loadAires("aires-loir-et-cher.json?v=20261019-15", {cache:"no-store"}),
+      loadAires("aires-indre-et-loire.json?v=20261013-1", {cache:"no-store"}),
+      loadAires("aires-indre.json?v=20261013-1", {cache:"no-store"}),
+      loadAires("aires-vienne.json?v=20261012-1", {cache:"no-store"}),
+      loadAires("aires-deux-sevres.json?v=20261012-1", {cache:"no-store"}),
+      loadAires("aires-charente.json?v=20261012-1", {cache:"no-store"}),
+      loadAires("aires-creuse.json?v=20261012-1", {cache:"no-store"}),
+      loadAires("aires-haute-vienne.json?v=20261012-1", {cache:"no-store"}),
+      loadAires("aires-correze.json?v=20261012-1", {cache:"no-store"}),
+      loadAires("aires-dordogne.json?v=20261013-1", {cache:"no-store"}),
+      loadAires("aires-lot-et-garonne.json?v=20261012-1", {cache:"no-store"}),
+      loadAires("aires-pyrenees-atlantiques.json?v=20261012-1", {cache:"no-store"}),
+      loadAires("aires-landes.json?v=20261019-3", {cache:"no-store"}),
+      loadAires("aires-gironde.json"),
+      loadAires("aires-bas-rhin.json?v=20261015-1", {cache:"no-store"}),
+      loadAires("aires-haut-rhin.json?v=20261018-final", {cache:"no-store"}),
+      loadAires("aires-haute-marne.json?v=20261018-1", {cache:"no-store"}),
+      loadAires("aires-aube.json?v=20261018-2", {cache:"no-store"}),
+      loadAires("aires-marne.json?v=20261018-1", {cache:"no-store"}),
+      loadAires("aires-ardennes.json?v=20261018-4", {cache:"no-store"}),
+      loadAires("aires-meuse.json?v=20261015-1", {cache:"no-store"}),
+      loadAires("aires-aisne.json?v=20261015-1", {cache:"no-store"}),
+      loadAires("aires-oise.json?v=20261015-1", {cache:"no-store"}),
+      loadAires("aires-somme.json?v=20261018-2", {cache:"no-store"}),
+      loadAires("aires-nord.json?v=20261015-1", {cache:"no-store"}),
+      loadAires("aires-pas-de-calais.json?v=20261015-1", {cache:"no-store"}),
+      loadAires("aires-seine-maritime.json?v=20261018-2", {cache:"no-store"}),
+      loadAires("aires-eure.json?v=20261018-2", {cache:"no-store"}),
+      loadAires("aires-calvados.json?v=20261018-5", {cache:"no-store"}),
+      loadAires("aires-manche.json?v=20261018-2", {cache:"no-store"}),
+      loadAires("aires-orne.json?v=20261018-final", {cache:"no-store"}),
+      loadAires("aires-cotes-d-armor.json?v=20261015-1", {cache:"no-store"}),
+      loadAires("aires-finistere.json?v=20261015-1", {cache:"no-store"}),
+      loadAires("aires-ille-et-vilaine.json?v=20261018-44", {cache:"no-store"}),
+      loadAires("aires-morbihan.json?v=20261015-1", {cache:"no-store"}),
+      loadAires("aires-loire-atlantique.json?v=20261101-78", {cache:"no-store"}),
+      loadAires("aires-seine-et-marne.json?v=20261116-1", {cache:"no-store"}),
+      loadAires("aires-essonne.json?v=20261016-1", {cache:"no-store"}),
+      loadAires("aires-alpes-de-haute-provence.json?v=20261016-1", {cache:"no-store"}),
+      loadAires("aires-hautes-alpes.json?v=20261016-1", {cache:"no-store"}),
+      loadAires("aires-alpes-maritimes.json?v=20261016-1", {cache:"no-store"}),
+      loadAires("aires-bouches-du-rhone.json?v=20261016-1", {cache:"no-store"}),
+      loadAires("aires-var.json?v=20261016-1", {cache:"no-store"}),
+      loadAires("aires-vaucluse.json?v=20261016-1", {cache:"no-store"}),
+      loadAires("aires-pyrenees-orientales.json?v=20261016-1", {cache:"no-store"}),
+      loadAires("aires-herault.json?v=20261016-1", {cache:"no-store"}),
+      loadAires("aires-gard.json?v=20261016-1", {cache:"no-store"}),
+      loadAires("aires-lozere.json?v=20261016-1", {cache:"no-store"}),
+      loadAires("aires-aude.json?v=20261016-1", {cache:"no-store"}),
+      loadAires("aires-cher.json?v=20261016-1", {cache:"no-store"}),
+    ]);
     const aires=existingAires.concat(Array.isArray(importedAires)?importedAires.filter(x=>!(x.duplicateOfSourceId&&importedAires.some(y=>String(y.department)===String(x.department)&&String(y.sourceId||"")===String(x.duplicateOfSourceId)))):[],Array.isArray(vendeeAires)?vendeeAires:[],Array.isArray(charenteMaritimeAires)?charenteMaritimeAires:[],Array.isArray(girondeAires)?girondeAires:[],Array.isArray(landesAires)?landesAires:[],Array.isArray(pyreneesAires)?pyreneesAires:[],Array.isArray(lotGaronneAires)?lotGaronneAires:[],Array.isArray(dordogneAires)?dordogneAires:[],Array.isArray(correzeAires)?correzeAires:[],Array.isArray(hauteVienneAires)?hauteVienneAires:[],Array.isArray(creuseAires)?creuseAires:[],Array.isArray(charenteAires)?charenteAires:[],Array.isArray(deuxSevresAires)?deuxSevresAires:[],Array.isArray(vienneAires)?vienneAires:[],Array.isArray(indreAires)?indreAires:[],Array.isArray(indreEtLoireAires)?indreEtLoireAires:[],Array.isArray(loirEtCherAires)?loirEtCherAires:[],Array.isArray(loiretAires)?loiretAires:[],Array.isArray(eureEtLoirAires)?eureEtLoirAires:[],Array.isArray(allierAires)?allierAires:[],Array.isArray(puyDeDomeAires)?puyDeDomeAires:[],Array.isArray(cantalAires)?cantalAires:[],Array.isArray(hauteLoireAires)?hauteLoireAires:[],Array.isArray(loireAires)?loireAires:[],Array.isArray(rhoneAires)?rhoneAires:[],Array.isArray(ainAires)?ainAires:[],Array.isArray(isereAires)?isereAires:[],Array.isArray(savoieAires)?savoieAires:[],Array.isArray(hauteSavoieAires)?hauteSavoieAires:[],Array.isArray(dromeAires)?dromeAires:[],Array.isArray(ardecheAires)?ardecheAires:[],Array.isArray(saoneEtLoireAires)?saoneEtLoireAires:[],Array.isArray(sartheAires)?sartheAires:[],Array.isArray(coteDOrAires)?coteDOrAires:[],Array.isArray(nievreAires)?nievreAires:[],Array.isArray(yonneAires)?yonneAires:[],Array.isArray(doubsAires)?doubsAires:[],Array.isArray(juraAires)?juraAires:[],Array.isArray(hauteSaoneAires)?hauteSaoneAires:[],Array.isArray(belfortAires)?belfortAires:[],Array.isArray(vosgesAires)?vosgesAires:[],Array.isArray(meurtheMoselleAires)?meurtheMoselleAires:[],Array.isArray(moselleAires)?moselleAires:[],Array.isArray(gersAires)?gersAires:[],Array.isArray(tarnGaronneAires)?tarnGaronneAires:[],Array.isArray(lotAires)?lotAires:[],Array.isArray(aveyronAires)?aveyronAires:[],Array.isArray(tarnAires)?tarnAires:[],Array.isArray(hauteGaronneAires)?hauteGaronneAires:[],Array.isArray(ariegeAires)?ariegeAires:[],Array.isArray(hautesPyreneesAires)?hautesPyreneesAires:[],Array.isArray(basRhinAires)?basRhinAires:[],Array.isArray(hautRhinAires)?hautRhinAires:[],Array.isArray(hauteMarneAires)?hauteMarneAires:[],Array.isArray(aubeAires)?aubeAires:[],Array.isArray(marneAires)?marneAires:[],Array.isArray(ardennesAires)?ardennesAires:[],Array.isArray(meuseAires)?meuseAires:[],Array.isArray(aisneAires)?aisneAires:[],Array.isArray(oiseAires)?oiseAires:[],Array.isArray(sommeAires)?sommeAires:[],Array.isArray(nordAires)?nordAires:[],Array.isArray(pasDeCalaisAires)?pasDeCalaisAires:[],Array.isArray(seineMaritimeAires)?seineMaritimeAires:[],Array.isArray(eureAires)?eureAires:[],Array.isArray(calvadosAires)?calvadosAires:[],Array.isArray(mancheAires)?mancheAires:[],Array.isArray(orneAires)?orneAires:[],Array.isArray(cotesDArmorAires)?cotesDArmorAires:[],Array.isArray(finistereAires)?finistereAires:[],Array.isArray(illeEtVilaineAires)?illeEtVilaineAires:[],Array.isArray(morbihanAires)?morbihanAires:[],Array.isArray(loireAtlantiqueAires)?loireAtlantiqueAires.filter(a=>!importedAires.some(b=>a.duplicateOfSourceId&&String(a.duplicateOfSourceId)===String(b.sourceId||"")&&String(b.department)==="44")&&!([["way/824236451","ACCAMEDREFFEAC"],["way/909580170","ACCAMPDL044V50028L"],["way/909637849","ACCAMEAIREDECAMPINGCARPONTCHATEAU"],["way/411102226","ACCAMPDL044V50420T"],["way/1232804505","ACCAMEAIRECAMPINGCARWELCOMFROSSAY"]].some(pair=>String(a.sourceId||"")===pair[0]&&importedAires.some(b=>String(b.sourceId||"")===pair[1]&&String(b.department)==="44")))&&!importedAires.some(b=>b.department==="44"&&Number.isFinite(Number(a.latitude))&&Number.isFinite(Number(a.longitude))&&Number.isFinite(Number(b.latitude))&&Number.isFinite(Number(b.longitude))&&Math.abs(Number(a.latitude)-Number(b.latitude))<0.0003&&Math.abs(Number(a.longitude)-Number(b.longitude))<0.0003||b.department==="44"&&Math.abs(Number(a.latitude)-Number(b.latitude))<0.001&&Math.abs(Number(a.longitude)-Number(b.longitude))<0.001&&String(a.name||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]/g,"")===String(b.name||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]/g,""))):[],Array.isArray(seineEtMarneAires)?seineEtMarneAires:[],Array.isArray(essonneAires)?essonneAires:[],Array.isArray(alpesDeHauteProvenceAires)?alpesDeHauteProvenceAires:[],Array.isArray(hautesAlpesAires)?hautesAlpesAires:[],Array.isArray(alpesMaritimesAires)?alpesMaritimesAires:[],Array.isArray(bouchesDuRhoneAires)?bouchesDuRhoneAires:[],Array.isArray(varAires)?varAires:[],Array.isArray(vaucluseAires)?vaucluseAires:[],Array.isArray(pyreneesOrientalesAires)?pyreneesOrientalesAires:[],Array.isArray(heraultAires)?heraultAires:[],Array.isArray(gardAires)?gardAires:[],Array.isArray(lozereAires)?lozereAires:[],Array.isArray(audeAires)?audeAires:[],Array.isArray(cherAires)?cherAires:[]);
     // Compteur indicatif du réseau CAMPING-CAR PARK parmi les fiches réellement chargées.
     // Une même aire importée deux fois ne doit pas être comptée deux fois.
@@ -609,9 +392,6 @@ async function initAires(){
     const ccpCounter=document.getElementById("ccp-count");
     if(ccpCounter)ccpCounter.textContent=ccpKeys.size.toLocaleString("fr-FR");
     const selector=document.getElementById("aire-department");
-    const depResponse=await fetch("departements.json");
-    if(!depResponse.ok)throw new Error("Liste des départements indisponible");
-    const allDepartments=await depResponse.json();
     const departmentNames=new Map(allDepartments.map(d=>[String(d.code),d.name]));
     allDepartments.slice().sort((a,b)=>String(a.code).localeCompare(String(b.code),"fr",{numeric:true})).forEach(d=>{
       const option=document.createElement("option");
@@ -850,7 +630,8 @@ async function initAires(){
         if(error&&error.name!=="AbortError"&&shareStatus)shareStatus.textContent="Le partage n’a pas abouti. Vous pouvez copier l’adresse de la page.";
       }
     });
-    initRegionExplorer(allDepartments,aires,selector,selectDepartmentFromExplorer);
+    updateRegionCounts?.(aires);
+    showDepartment=selectDepartmentFromExplorer;
     more.addEventListener("click",()=>{visibleCount+=pageSize;display(false);});
     selector.addEventListener("change",()=>display());
     query.addEventListener("input",()=>display());
@@ -862,7 +643,8 @@ async function initAires(){
     reset.addEventListener("click",()=>{
       selector.value="";query.value="";kind.value="";tariff.value="";service.value="";gpsOnly.checked=false;hideUnverifiedNight.checked=false;display();
     });
-    display();
+    if(pendingDepartment)showDepartment(pendingDepartment);
+    else display();
   }catch(e){console.error("Erreur du répertoire des aires :",e);target.textContent="Le répertoire des aires est temporairement indisponible. Détail : "+(e&&e.message?e.message:"erreur inconnue");}
 }
 initAires();
