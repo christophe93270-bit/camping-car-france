@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Consultez le classement des départements de Camping-Car France et les critères de notation.">
+<title>Classement des départements — Camping-Car France</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Camping-Car France, accueil"><span class="brand-mark">CC</span><span>Camping-Car <b>France</b><small>Le guide des départements</small></span></a>
+  <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="index.html#aires">Aires</a><a href="index.html#methode">Méthode</a><a href="index.html#contribuer">Donner un avis</a></nav>
+</header>
+<main>
+  <section class="section" id="classement">
+    <div class="section-heading">
+      <h1>Classement des départements</h1>
+    </div>
+    <div class="notice"><strong>Transparence :</strong> les notes officielles ne sont pas encore publiées. Les départements ci-dessous sont à documenter ; aucun score fictif n'est affiché.</div>
+    <div class="toolbar">
+      <label class="search-box"><span>⌕</span><input id="search" type="search" aria-label="Rechercher un département" placeholder="Rechercher un département…" autocomplete="off"></label>
+      <select id="sort" aria-label="Trier les départements"><option value="name">Ordre alphabétique</option><option value="code">Code département</option><option value="score">Meilleure note (données vérifiées)</option></select>
+      <span class="result-count" id="result-count">Chargement des départements…</span>
+    </div>
+    <div class="department-grid" id="department-grid" aria-live="polite"></div>
+    <div class="empty-state" id="empty-state" hidden>Aucun département ne correspond à cette recherche.</div>
+  </section>
+</main>
+<footer><a class="brand brand-footer" href="index.html"><span class="brand-mark">CC</span><span>Camping-Car <b>France</b><small>Le guide des départements</small></span></a><p>Projet indépendant en cours de préparation. Les notes et informations doivent être vérifiées avant publication.</p><span>© <span id="year"></span> Camping-Car France</span></footer>
+
+<dialog id="department-dialog" class="department-dialog">
+  <button class="dialog-close" id="dialog-close" aria-label="Fermer">×</button>
+  <div id="dialog-content"></div>
+</dialog>
+<script src="app.js?v=20261202-classement"></script>
+</body>
+</html>
