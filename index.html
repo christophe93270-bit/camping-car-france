@@ -5,34 +5,47 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Trouvez des aires, des campings et des lieux de stationnement pour camping-cars en France.">
 <title>Camping-Car France — Aires et campings</title>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261202-repertoire">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 </head>
 <body>
 <header class="site-header">
   <a class="brand" href="#" aria-label="Camping-Car France, accueil"><span class="brand-mark">CC</span><span>Camping-Car <b>France</b><small>Le guide des aires et campings</small></span></a>
-  <nav aria-label="Navigation principale"><a href="#aires">Aires et campings</a></nav>
+  <nav aria-label="Navigation principale"><a href="#aires">Rechercher</a><a href="#carte">Carte des régions</a></nav>
 </header>
-<main>
-  <section class="hero">
-    <div class="hero-copy">
-      <p class="eyebrow">LE GUIDE INDÉPENDANT DES CAMPING-CARISTES</p>
-      <h1>La France se découvre<br><em>en camping-car.</em></h1>
-      <p>Trouvez des aires, des campings et des lieux de stationnement par région ou département.</p>
-      <a class="button button-light" href="#aires">Explorer les aires et campings <span aria-hidden="true">↓</span></a>
-    </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="sun"></div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
-      <div class="road"></div><div class="van"><div class="van-window"></div><div class="wheel wheel-one"></div><div class="wheel wheel-two"></div></div>
-      <div class="hero-caption">Prendre la route, autrement.</div>
-    </div>
+<main class="guide-main">
+  <section class="guide-intro" aria-labelledby="guide-title">
+    <h1 id="guide-title">Aires et campings en France</h1>
+    <p>Trouvez une étape pour votre camping-car.</p>
   </section>
 
-  <section class="section" id="aires">
-    <div class="section-heading"><div><p class="eyebrow">STATIONNEMENT ET SERVICES</p><h2>Les aires de camping-car</h2></div><span class="status-pill">Répertoire en construction</span></div>
-    <p>Retrouvez les lieux recensés, leurs services et leurs sources. Le compteur indique des fiches du répertoire, pas nécessairement autant de terrains indépendants : certaines fiches concernent des campings, des bornes ou des espaces de pique-nique où la nuitée n'est pas établie. Tarifs, accès et autorisation de stationnement nocturne doivent être vérifiés avant le déplacement. Ce répertoire n'est pas exhaustif.</p>
-    <div class="region-explorer">
-      <div class="region-explorer-heading"><div><p class="eyebrow">PARCOURIR LA FRANCE</p><h3>Choisissez une région</h3><p>Cliquez sur la carte ou sur une région pour afficher ses départements, puis choisissez un département pour voir les lieux recensés.</p></div><span class="region-licence">Contours IGN · Licence Ouverte 2.0</span></div>
+  <section id="aires" class="guide-directory" aria-label="Répertoire des aires et campings">
+    <section class="guide-search" aria-labelledby="search-title">
+      <h2 id="search-title">Rechercher un lieu</h2>
+      <div class="guide-fields">
+        <label class="guide-query">Commune ou lieu<input id="aire-search" type="search" placeholder="Ex. Pornic ou aire du port" autocomplete="off"></label>
+        <label>Département<select id="aire-department"><option value="">Tous les départements</option></select></label>
+        <label>Type de lieu<select id="aire-kind"><option value="">Tous les types</option><option value="aire">Aires et aires d’étape</option><option value="camping">Campings et emplacements</option><option value="parking">Parkings et stationnement</option><option value="borne">Bornes et points de services</option><option value="accueil">Accueil à la ferme ou chez un hôte</option><option value="picnic">Aires de pique-nique</option><option value="other">Autres lieux</option></select></label>
+        <label>Tarif<select id="aire-tariff"><option value="">Tous les tarifs</option><option value="paid">Payant indiqué</option><option value="free">Gratuit indiqué</option><option value="mixed">Stationnement gratuit, services payants ou conditions</option><option value="unknown">Non précisé ou à confirmer</option></select></label>
+      </div>
+      <details class="guide-extra">
+        <summary>Plus de filtres</summary>
+        <div class="guide-extra-fields">
+          <label>Service recherché<select id="aire-service"><option value="">Tous les services</option><option value="water">Eau potable</option><option value="drain">Vidange</option><option value="electric">Électricité</option><option value="parking">Stationnement mentionné</option></select></label>
+          <label class="guide-check"><input type="checkbox" id="aire-gps-only"> Uniquement avec coordonnées GPS</label>
+          <label class="guide-check"><input type="checkbox" id="aire-hide-unverified-night"> Masquer les lieux à nuitée interdite ou non établie</label>
+        </div>
+      </details>
+      <div class="guide-actions">
+        <a class="button button-dark" href="#resultats">Voir les résultats <span aria-hidden="true">↓</span></a>
+        <button type="button" id="aire-reset" class="guide-text-button">Effacer les filtres</button>
+        <button type="button" id="aire-share" class="guide-text-button">Partager les filtres</button>
+        <span id="aire-share-status" class="share-status" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <section class="region-explorer" id="carte" aria-labelledby="map-title">
+      <div class="region-explorer-heading"><div><h2 id="map-title">Explorer par région</h2><p>Choisissez une région, puis un département.</p></div><span class="region-licence">Contours IGN · Licence Ouverte 2.0</span></div>
       <div class="region-explorer-layout">
         <div class="region-map-stage"><div id="region-map" role="region" aria-label="Carte interactive des régions françaises"></div><div id="department-map" role="region" aria-label="Carte des départements de la région sélectionnée" hidden></div></div>
         <div class="region-picker">
@@ -42,40 +55,34 @@
           <button type="button" id="region-back" class="button button-dark" hidden>← Toutes les régions</button>
         </div>
       </div>
-    </div>
+    </section>
     <div class="map-attribution">Contours administratifs : IGN, ADMIN EXPRESS COG CARTO PE 2026, diffusés sous Licence Ouverte 2.0. Carte généraliste, contours simplifiés.</div>
-    <div class="toolbar"><label class="search-box"><span>⌕</span><input id="aire-search" type="search" placeholder="Rechercher une commune ou une aire…" autocomplete="off"></label><select id="aire-department" aria-label="Filtrer par département"><option value="">Tous les départements disponibles</option></select><span id="aire-count" class="result-count"></span><button type="button" id="aire-share" class="button button-dark">Partager les filtres</button><span id="aire-share-status" class="share-status" aria-live="polite"></span></div>
-    <p>Réseau Camping-Car Park identifié dans notre répertoire : <strong id="ccp-count">—</strong> aires (comptage indicatif, hors doublons géographiques).</p>
-    <p class="notice">Loire-Atlantique (44) : préparation de la saison 2027. Les références antérieures restent datées ; une promotion ou un calendrier de réservation ne confirme pas le prix complet d’une nuitée.</p>
-    <p id="aire-progress" class="notice" aria-live="polite">Chargement du répertoire…</p>
-    <div class="toolbar" aria-label="Filtrer les services des aires">
-      <label for="aire-kind">Type de lieu</label><select id="aire-kind"><option value="">Tous les types</option><option value="aire">Aires et aires d’étape</option><option value="camping">Campings et emplacements</option><option value="parking">Parkings et stationnement</option><option value="borne">Bornes et points de services</option><option value="accueil">Accueil à la ferme ou chez un hôte</option><option value="picnic">Aires de pique-nique</option><option value="other">Autres lieux</option></select>
-      <label for="aire-tariff">Tarif indiqué</label><select id="aire-tariff"><option value="">Tous les tarifs</option><option value="paid">Payant indiqué</option><option value="free">Gratuit indiqué</option><option value="mixed">Stationnement gratuit, services payants ou conditions</option><option value="unknown">Non précisé ou à confirmer</option></select>
-      <label for="aire-service">Service recherché</label>
-      <select id="aire-service"><option value="">Tous les services</option><option value="water">Eau potable</option><option value="drain">Vidange</option><option value="electric">Électricité</option><option value="parking">Stationnement mentionné</option></select>
-      <label><input type="checkbox" id="aire-gps-only"> Uniquement avec coordonnées GPS</label>
-      <label><input type="checkbox" id="aire-hide-unverified-night"> Masquer les lieux à nuitée interdite ou non établie</label>
-      <button type="button" id="aire-reset" class="button button-dark">Effacer les filtres</button>
-    </div>
-    <p id="aire-breakdown" class="filter-summary" aria-live="polite"></p>
-    <p class="notice">Les filtres portent sur les services <strong>mentionnés</strong> dans les fiches, pas sur leur disponibilité en temps réel. Masquer les lieux à nuitée interdite ou non établie retire les points explicitement signalés, mais ne garantit pas l'autorisation nocturne pour les autres lieux. Vérifiez toujours les conditions avant votre déplacement.</p>
-    <details class="notice"><summary><strong>Origine des données et fiabilité</strong></summary>
-      <p>Les lieux recensés proviennent de recherches documentaires avec un lien vers leur source. Les informations peuvent évoluer : tarifs, accès, disponibilité et services doivent être confirmés auprès de l'exploitant avant le départ.</p>
-      <p>Pour étendre le répertoire, nous étudions les données ouvertes <a href="https://www.datatourisme.fr/utiliser-les-donnees/" target="_blank" rel="noopener noreferrer">DATAtourisme (Licence Ouverte)</a> et les <a href="https://www.data.gouv.fr/datasets/offre-touristique-aires-de-camping-car-en-pays-de-la-loire" target="_blank" rel="noopener noreferrer">aires de camping-car des Pays de la Loire (ODbL)</a>. Les données des Pays de la Loire ont été partiellement importées avec attribution et licence ODbL ; la Vendée reste à compléter. D’autres sources sont à l’étude.</p>
-    </details>
+
+    <section id="resultats" class="guide-results" aria-labelledby="results-title">
+      <div class="guide-results-heading">
+        <h2 id="results-title">Lieux recensés</h2>
+        <span id="aire-count" class="result-count" aria-live="polite"></span>
+      </div>
+      <p id="aire-progress" class="guide-progress" aria-live="polite">Chargement du répertoire…</p>
+      <p id="aire-breakdown" class="filter-summary" aria-live="polite"></p>
     <div id="aire-grid" class="department-grid aire-list" aria-live="polite"></div>
     <div class="aire-more-wrap"><button type="button" id="aire-more" class="button button-dark" hidden>Voir plus de fiches</button></div>
     <p id="aire-empty" class="notice" hidden>Aucun lieu ne correspond à votre recherche.</p>
-  </section>
+    </section>
 
-  <section class="source-section">
-    <div><p class="eyebrow">DONNÉES ET SOURCES</p><h2>Un guide à construire ensemble</h2><p>Le répertoire cite les sources des fiches pour vous aider à vérifier les services, les tarifs et les conditions d’accès.</p></div>
-    <div class="source-links"><a href="https://www.data.gouv.fr/" target="_blank" rel="noopener">Données publiques françaises ↗</a><a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap ↗</a></div>
+    <section class="guide-sources" aria-label="Données et sources">
+      <p>Réseau Camping-Car Park dans le répertoire <strong id="ccp-count">—</strong> aires recensées.</p>
+    <details class="notice"><summary><strong>Origine des données et fiabilité</strong></summary>
+      <p>Les compteurs indiquent les fiches recensées. Le répertoire couvre aussi des bornes de services, des parkings et des aires de pique-nique. Vérifiez le tarif, l’accès et l’autorisation de passer la nuit auprès de l’exploitant.</p>
+      <p>Les lieux recensés proviennent de recherches documentaires avec un lien vers leur source. Les informations peuvent évoluer : tarifs, accès, disponibilité et services doivent être confirmés auprès de l'exploitant avant le départ.</p>
+      <p>Pour étendre le répertoire, nous étudions les données ouvertes <a href="https://www.datatourisme.fr/utiliser-les-donnees/" target="_blank" rel="noopener noreferrer">DATAtourisme (Licence Ouverte)</a> et les <a href="https://www.data.gouv.fr/datasets/offre-touristique-aires-de-camping-car-en-pays-de-la-loire" target="_blank" rel="noopener noreferrer">aires de camping-car des Pays de la Loire (ODbL)</a>. Les données des Pays de la Loire ont été partiellement importées avec attribution et licence ODbL ; la Vendée reste à compléter. D’autres sources sont à l’étude.</p>
+    </details>
+    </section>
   </section>
 </main>
 <footer><a class="brand brand-footer" href="#"><span class="brand-mark">CC</span><span>Camping-Car <b>France</b><small>Le guide des aires et campings</small></span></a><p>Guide indépendant des aires et campings en France.</p><span>© <span id="year"></span> Camping-Car France</span></footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-<script src="app.js?v=20261202-guide"></script>
+<script src="app.js?v=20261202-repertoire"></script>
 </body>
 </html>
