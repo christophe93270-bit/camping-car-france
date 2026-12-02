@@ -72,6 +72,7 @@ function openDepartment(code){
 }
 function populateSelect(){
   const select=document.getElementById("review-department");
+  if(!select)return;
   select.innerHTML='<option value="">Choisir un département</option>'+departments.slice().sort((a,b)=>a.name.localeCompare(b.name,"fr")).map(d=>`<option value="${escapeHTML(d.code)}">${escapeHTML(d.name)} (${escapeHTML(d.code)})</option>`).join("");
 }
 async function init(){
@@ -80,16 +81,19 @@ async function init(){
     if(!response.ok) throw new Error("Fichier de données introuvable");
     departments=await response.json();
   }catch(e){
-    grid.innerHTML='<div class="notice">Impossible de charger departements.json. Ouvrez le site via un hébergement web ou suivez les instructions du fichier README.</div>';
+    if(grid)grid.innerHTML='<div class="notice">Impossible de charger departements.json. Ouvrez le site via un hébergement web ou suivez les instructions du fichier README.</div>';
     return;
   }
-  render(); populateSelect();
+  if(grid)render();
+  populateSelect();
 }
-search.addEventListener("input",render);
-sort.addEventListener("change",render);
-document.getElementById("dialog-close").addEventListener("click",()=>dialog.close());
-dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close();});
-document.getElementById("review-form").addEventListener("submit",e=>{
+if(grid){
+  search.addEventListener("input",render);
+  sort.addEventListener("change",render);
+  document.getElementById("dialog-close").addEventListener("click",()=>dialog.close());
+  dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close();});
+}
+document.getElementById("review-form")?.addEventListener("submit",e=>{
   e.preventDefault();
   const review={
     id:`local-${Date.now()}`,
