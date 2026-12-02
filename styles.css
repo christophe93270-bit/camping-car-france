@@ -62,3 +62,44 @@
 #aire-share{white-space:nowrap;font-size:11px;padding:11px 14px}
 .share-status{font-size:11px;color:var(--forest);min-height:1.3em}
 @media(max-width:650px){#aire-share{width:100%}.share-status{width:100%}}
+
+/* Répertoire des aires et campings */
+.guide-main{width:min(100% - 48px,1180px);margin:0 auto}
+.guide-intro{padding:42px 0 23px}
+.guide-intro h1{margin:0;color:var(--forest);font-size:clamp(30px,5vw,56px);line-height:1.04;letter-spacing:-.045em}
+.guide-intro p{margin:10px 0 0;color:var(--muted)}
+.guide-directory,.guide-directory #carte,.guide-results,.guide-results .aire-list{scroll-margin-top:96px}
+.guide-search{padding:22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--sage)}
+.guide-search h2,.guide-results h2,.region-explorer-heading h2{margin:0;color:var(--forest);font-size:clamp(20px,3vw,27px);line-height:1.2}
+.guide-fields,.guide-extra-fields{display:grid;grid-template-columns:1.5fr 1.15fr 1fr 1fr;gap:12px;margin-top:14px}
+.guide-fields label,.guide-extra-fields label{display:grid;gap:5px;min-width:0;font-size:13px;font-weight:650}
+.guide-fields input,.guide-fields select,.guide-extra-fields select{width:100%;min-width:0;min-height:44px;padding:9px 10px;border:1px solid #bac9bd;border-radius:9px;background:#fff;color:var(--ink);font:inherit;font-weight:400}
+.guide-extra{margin-top:13px}
+.guide-extra summary{width:fit-content;padding:6px 0;color:var(--forest);font-weight:700;cursor:pointer}
+.guide-extra-fields{grid-template-columns:1fr 1fr 1.4fr;align-items:end;padding-bottom:8px}
+.guide-extra-fields .guide-check{display:flex;align-items:center;gap:8px;min-height:44px}
+.guide-check input{width:17px;height:17px;flex:none;accent-color:var(--forest)}
+.guide-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;margin-top:13px}
+.guide-text-button{min-height:44px;padding:4px 2px;border:0;background:transparent;color:var(--forest);font:inherit;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.guide-directory .region-explorer{margin-top:20px}
+.region-explorer-heading h2{margin-bottom:6px}
+.guide-results{margin-top:28px}
+.guide-results-heading{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.guide-progress{margin:10px 0 16px;color:var(--muted);font-size:13px}
+.guide-results .aire-list .aire-card{border:1px solid var(--line);border-radius:14px;background:#fff}
+.guide-results .aire-list .aire-card .card-name{line-height:1.3}
+.guide-results .aire-list .aire-card p{font-size:14px}
+.guide-sources{margin:24px 0 38px;color:var(--muted);font-size:13px}
+@media(max-width:850px){.guide-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){
+  .guide-main{width:calc(100% - 28px)}
+  .guide-intro{padding:26px 0 18px}
+  .guide-search{padding:15px}
+  .guide-fields{gap:9px}
+  .guide-query{grid-column:1/-1}
+  .guide-extra-fields{grid-template-columns:1fr;gap:4px}
+  .guide-fields input,.guide-fields select,.guide-extra-fields select{font-size:16px}
+  .guide-actions{gap:5px 12px}
+  .guide-actions .button{width:100%}
+  .guide-results{margin-top:22px}
+}
