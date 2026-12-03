@@ -37,7 +37,7 @@
         </div>
       </details>
       <div class="guide-actions">
-        <a class="button button-dark" href="#resultats">Voir les résultats <span aria-hidden="true">↓</span></a>
+        <button type="button" class="button button-dark" id="aire-show-results" disabled>Voir les résultats <span aria-hidden="true">↓</span></button>
         <button type="button" id="aire-reset" class="guide-text-button">Effacer les filtres</button>
         <button type="button" id="aire-share" class="guide-text-button">Partager les filtres</button>
         <span id="aire-share-status" class="share-status" aria-live="polite"></span>
@@ -58,7 +58,7 @@
     </section>
     <div class="map-attribution">Contours administratifs : IGN, ADMIN EXPRESS COG CARTO PE 2026, diffusés sous Licence Ouverte 2.0. Carte généraliste, contours simplifiés.</div>
 
-    <section id="resultats" class="guide-results" aria-labelledby="results-title">
+    <section id="resultats" class="guide-results" hidden aria-labelledby="results-title">
       <div class="guide-results-heading">
         <h2 id="results-title">Lieux recensés</h2>
         <span id="aire-count" class="result-count" aria-live="polite"></span>
@@ -83,6 +83,6 @@
 <footer><a class="brand brand-footer" href="#"><span class="brand-mark">CC</span><span>Camping-Car <b>France</b><small>Le guide des aires et campings</small></span></a><p>Guide indépendant des aires et campings en France.</p><span>© <span id="year"></span> Camping-Car France</span></footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-<script src="app.js?v=20261203-lot764"></script>
+<script src="app.js?v=20261203-affichage-demande"></script>
 </body>
 </html>
