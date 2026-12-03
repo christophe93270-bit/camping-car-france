@@ -105,3 +105,7 @@
   .guide-actions .button{width:100%}
   .guide-results{margin-top:22px}
 }
+
+.aire-more-wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px}
+.aire-more-wrap .button{min-height:44px}
+.aire-more-wrap .button[hidden]{display:none}
