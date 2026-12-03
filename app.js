@@ -176,6 +176,8 @@ function initRegionExplorer(allDepartments, resetAndShowDepartment){
 async function initAires(){
   const target=document.getElementById("aire-grid");
   if(!target)return;
+  const results=document.getElementById("resultats");
+  const showResults=document.getElementById("aire-show-results");
   try{
     const depResponse=await fetch("departements.json");
     if(!depResponse.ok)throw new Error("Liste des départements indisponible");
@@ -514,9 +516,17 @@ async function initAires(){
     const pageSize=24;
     let visibleCount=pageSize;
     const more=document.getElementById("aire-more");
+    let showAllRequested=false;
     function display(resetPage=true){
       if(resetPage)visibleCount=pageSize;
       const q=query.value.trim().toLocaleLowerCase("fr");
+      const hasFilters=Boolean(q||selector.value||kind.value||tariff.value||service.value||gpsOnly.checked||hideUnverifiedNight.checked);
+      results.hidden=!hasFilters&&!showAllRequested;
+      if(results.hidden){
+        target.replaceChildren();
+        syncAireStateToUrl();
+        return;
+      }
       const subset=selector.value?aires.filter(a=>a.department===selector.value):aires;
       const gpsCount=subset.filter(a=>Number.isFinite(a.latitude)&&Number.isFinite(a.longitude)).length;
       const nightUnverifiedCount=subset.filter(a=>a.overnightStatus==="not_established").length;
@@ -621,7 +631,7 @@ async function initAires(){
       gpsOnly.checked=false;
       hideUnverifiedNight.checked=false;
       display();
-      document.getElementById("aire-grid").scrollIntoView({behavior:"smooth",block:"start"});
+      results.scrollIntoView({behavior:"smooth",block:"start"});
     }
     restoreAireStateFromUrl();
     if(shareButton)shareButton.addEventListener("click",async()=>{
@@ -642,6 +652,12 @@ async function initAires(){
     });
     updateRegionCounts?.(aires);
     showDepartment=selectDepartmentFromExplorer;
+    showResults.disabled=false;
+    showResults.addEventListener("click",()=>{
+      showAllRequested=true;
+      display();
+      results.scrollIntoView({behavior:"smooth",block:"start"});
+    });
     more.addEventListener("click",()=>{visibleCount+=pageSize;display(false);});
     selector.addEventListener("change",()=>display());
     query.addEventListener("input",()=>display());
@@ -651,11 +667,12 @@ async function initAires(){
     gpsOnly.addEventListener("change",()=>display());
     hideUnverifiedNight.addEventListener("change",()=>display());
     reset.addEventListener("click",()=>{
+      showAllRequested=false;
       selector.value="";query.value="";kind.value="";tariff.value="";service.value="";gpsOnly.checked=false;hideUnverifiedNight.checked=false;display();
     });
     if(pendingDepartment)showDepartment(pendingDepartment);
     else display();
-  }catch(e){console.error("Erreur du répertoire des aires :",e);target.textContent="Le répertoire des aires est temporairement indisponible. Détail : "+(e&&e.message?e.message:"erreur inconnue");}
+  }catch(e){console.error("Erreur du répertoire des aires :",e);results.hidden=false;document.getElementById("aire-progress").textContent="";target.textContent="Le répertoire des aires est temporairement indisponible. Détail : "+(e&&e.message?e.message:"erreur inconnue");}
 }
 initAires();
 
