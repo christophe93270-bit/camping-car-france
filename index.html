@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Trouvez des aires, des campings et des lieux de stationnement pour camping-cars en France.">
 <title>Camping-Car France — Aires et campings</title>
-<link rel="stylesheet" href="styles.css?v=20261202-repertoire">
+<link rel="stylesheet" href="styles.css?v=20261203-retour-carte">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 </head>
 <body>
@@ -60,8 +60,11 @@
 
     <section id="resultats" class="guide-results" hidden aria-labelledby="results-title">
       <div class="guide-results-heading">
-        <h2 id="results-title">Lieux recensés</h2>
-        <span id="aire-count" class="result-count" aria-live="polite"></span>
+        <div class="guide-results-label">
+          <h2 id="results-title">Lieux recensés</h2>
+          <span id="aire-count" class="result-count" aria-live="polite"></span>
+        </div>
+        <a class="button button-dark" href="#carte"><span aria-hidden="true">↑</span> Retour à la carte</a>
       </div>
       <p id="aire-progress" class="guide-progress" aria-live="polite">Chargement du répertoire…</p>
       <p id="aire-breakdown" class="filter-summary" aria-live="polite"></p>
@@ -83,6 +86,6 @@
 <footer><a class="brand brand-footer" href="#"><span class="brand-mark">CC</span><span>Camping-Car <b>France</b><small>Le guide des aires et campings</small></span></a><p>Guide indépendant des aires et campings en France.</p><span>© <span id="year"></span> Camping-Car France</span></footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-<script src="app.js?v=20261203-affichage-demande"></script>
+<script src="app.js?v=20261203-retour-carte"></script>
 </body>
 </html>
