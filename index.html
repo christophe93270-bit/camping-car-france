@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Trouvez des aires, des campings et des lieux de stationnement pour camping-cars en France.">
 <title>Camping-Car France — Aires et campings</title>
-<link rel="stylesheet" href="styles.css?v=20261203-retour-carte">
+<link rel="stylesheet" href="styles.css?v=20261203-retour-carte-bas">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 </head>
 <body>
@@ -69,8 +69,11 @@
       <p id="aire-progress" class="guide-progress" aria-live="polite">Chargement du répertoire…</p>
       <p id="aire-breakdown" class="filter-summary" aria-live="polite"></p>
     <div id="aire-grid" class="department-grid aire-list" aria-live="polite"></div>
-    <div class="aire-more-wrap"><button type="button" id="aire-more" class="button button-dark" hidden>Voir plus de fiches</button></div>
     <p id="aire-empty" class="notice" hidden>Aucun lieu ne correspond à votre recherche.</p>
+    <div class="aire-more-wrap">
+      <button type="button" id="aire-more" class="button button-dark" hidden>Voir plus de fiches</button>
+      <a class="button button-dark" href="#carte"><span aria-hidden="true">↑</span> Retour à la carte</a>
+    </div>
     </section>
 
     <section class="guide-sources" aria-label="Données et sources">
