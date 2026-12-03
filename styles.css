@@ -84,7 +84,9 @@
 .guide-directory .region-explorer{margin-top:20px}
 .region-explorer-heading h2{margin-bottom:6px}
 .guide-results{margin-top:28px}
-.guide-results-heading{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.guide-results-heading{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.guide-results-label{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
+.guide-results-heading .button{min-height:44px}
 .guide-progress{margin:10px 0 16px;color:var(--muted);font-size:13px}
 .guide-results .aire-list .aire-card{border:1px solid var(--line);border-radius:14px;background:#fff}
 .guide-results .aire-list .aire-card .card-name{line-height:1.3}
