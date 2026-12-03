@@ -177,6 +177,7 @@ async function initAires(){
   const target=document.getElementById("aire-grid");
   if(!target)return;
   const results=document.getElementById("resultats");
+  const resultsTitle=document.getElementById("results-title");
   const showResults=document.getElementById("aire-show-results");
   try{
     const depResponse=await fetch("departements.json");
@@ -527,6 +528,8 @@ async function initAires(){
         syncAireStateToUrl();
         return;
       }
+      const departmentName=departmentNames.get(selector.value);
+      resultsTitle.textContent=departmentName?`${departmentName} (${selector.value})`:"Lieux recensés";
       const subset=selector.value?aires.filter(a=>a.department===selector.value):aires;
       const gpsCount=subset.filter(a=>Number.isFinite(a.latitude)&&Number.isFinite(a.longitude)).length;
       const nightUnverifiedCount=subset.filter(a=>a.overnightStatus==="not_established").length;
