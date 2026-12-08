@@ -557,12 +557,20 @@ async function initAires(){
           ? '<h3 class="aire-group-heading">'+escapeHTML(code)+' — '+escapeHTML(departmentNames.get(code)||"Département")+'</h3>'
           : "";
         previousDepartment=code;
+        const canNavigate=Number.isFinite(a.latitude)&&Number.isFinite(a.longitude)
+          &&Math.abs(a.latitude)<=90&&Math.abs(a.longitude)<=180&&(a.latitude!==0||a.longitude!==0);
+        const overnightNotice={
+          prohibited:"Nuitée non autorisée",
+          not_established:"Nuitée à confirmer"
+        }[a.overnightStatus];
         return heading+`<article class="department-card aire-card" style="cursor:default;text-align:left">
         <span class="card-top"><span class="department-code">${escapeHTML(a.department)}</span><span class="card-score aire-type" style="font-size:.85rem">${escapeHTML(a.type)}</span><span class="tariff-tag tariff-${classifyAireTariff(a)}">${escapeHTML(tariffLabel(a))}</span></span>
         <span class="card-name">${escapeHTML(a.name)}</span>
         <span class="card-foot">${escapeHTML(a.city)}</span>
         <p class="aire-summary-price"><strong>Tarif :</strong> ${escapeHTML(shortAireText(a.price))}</p>
         <p class="aire-summary-services"><strong>Services :</strong> ${escapeHTML(servicesSummary(a))}</p>
+        ${overnightNotice?`<p><strong>${overnightNotice}</strong></p>`:""}
+        ${canNavigate?`<a class="button button-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=${encodeURIComponent(a.latitude+","+a.longitude)}" target="_blank" rel="noopener noreferrer" aria-label="Itinéraire vers ${escapeHTML(a.name)}">Itinéraire ↗</a>`:""}
         <details class="aire-details"><summary>Voir la fiche complète</summary><div class="aire-detail-body">
         ${a.overnightStatus==="prohibited" ? `<p><strong>Attention : nuitée non autorisée sur ce lieu.</strong> ${escapeHTML(a.overnightReason||"Point de services ou stationnement réservé à la journée.")} Consultez la source officielle avant tout déplacement.</p>` : ""}
         ${a.overnightStatus==="not_established" ? (/pique-nique/i.test(String(a.type||"")) ? `<p><strong>Attention : aire de pique-nique seulement.</strong> Nuitée camping-car non confirmée. Vérifier auprès de la mairie avant de s'y installer pour la nuit.</p>` : `<p><strong>Attention : nuitée camping-car non confirmée.</strong> Le lieu est signalé pour l'arrêt ou le stationnement, mais l'autorisation de nuitée n'a pas été établie. Vérifier la réglementation locale auprès de la mairie.</p>`) : ""}
