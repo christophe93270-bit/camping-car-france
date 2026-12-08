@@ -464,6 +464,21 @@ async function initAires(){
       const year=String(a.priceYear??"");
       return /^20\d{2}$/.test(year) ? "Tarif indiqué pour "+year : "Tarif";
     }
+    function renderTariffSummary(a){
+      const label=tariffSummaryLabel(a);
+      const raw=String(a.price||"");
+      const lines=raw.split(/;\s*|\n+/).map(part=>part.trim()).filter(Boolean);
+      const stayStart=/^(?:(?:tarif\s+)?(?:19|20)\d{2}\s*:\s*)?(?:stationnement|nuitée|emplacement|parking)(?!\p{L})/iu;
+      const serviceStart=/^(?:(?:forfait|tarif)\s+(?:des?\s+)?)?(?:services?|eau|vidanges?|électricité|borne)(?!\p{L})/iu;
+      const priced=/(?:\d\s*€|\bgratuit(?:e|s|es)?\b)/iu;
+      const stay=lines.filter(part=>stayStart.test(part)&&priced.test(part));
+      const services=lines.filter(part=>serviceStart.test(part)&&priced.test(part));
+      if(stay.length===1&&services.length===1&&lines.length===2){
+        return '<p class="aire-summary-price"><strong>'+label+' · Stationnement / nuitée :</strong> '+escapeHTML(stay[0])+'</p>'
+          +'<p class="aire-summary-price"><strong>Frais de services :</strong> '+escapeHTML(services[0])+'</p>';
+      }
+      return '<p class="aire-summary-price"><strong>'+label+' :</strong> '+escapeHTML(shortAireText(raw))+'</p>';
+    }
     function renderTariffDetails(a){
       const raw=String(a.price||"Tarif non renseigné");
       const stay=[],service=[],other=[];
@@ -571,7 +586,7 @@ async function initAires(){
         <span class="card-top"><span class="department-code">${escapeHTML(a.department)}</span><span class="card-score aire-type" style="font-size:.85rem">${escapeHTML(a.type)}</span><span class="tariff-tag tariff-${classifyAireTariff(a)}">${escapeHTML(tariffLabel(a))}</span></span>
         <span class="card-name">${escapeHTML(a.name)}</span>
         <span class="card-foot">${escapeHTML(a.city)}</span>
-        <p class="aire-summary-price"><strong>${tariffSummaryLabel(a)} :</strong> ${escapeHTML(shortAireText(a.price))}</p>
+        ${renderTariffSummary(a)}
         <p class="aire-summary-services"><strong>Services :</strong> ${escapeHTML(servicesSummary(a))}</p>
         ${overnightNotice?`<p><strong>${overnightNotice}</strong></p>`:""}
         ${canNavigate?`<a class="button button-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=${encodeURIComponent(a.latitude+","+a.longitude)}" target="_blank" rel="noopener noreferrer" aria-label="Itinéraire vers ${escapeHTML(a.name)}">Itinéraire ↗</a>`:""}
