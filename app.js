@@ -460,6 +460,12 @@ async function initAires(){
       const shown=services.slice(0,3).join(", ");
       return services.length>3?shown+" + "+(services.length-3):shown;
     }
+    function formatTariffCheckDate(value){
+      if(!/^\d{4}-\d{2}-\d{2}$/.test(value))return value;
+      const date=new Date(value+"T00:00:00Z");
+      if(!Number.isFinite(date.getTime())||date.toISOString().slice(0,10)!==value)return value;
+      return date.toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"});
+    }
     function tariffSummaryLabel(a){
       const year=String(a.priceYear??"");
       return /^20\d{2}$/.test(year) ? "Tarif indiqué pour "+year : "Tarif";
@@ -498,7 +504,7 @@ async function initAires(){
         +(stay.length?'<p><strong>Stationnement / nuitée :</strong> '+escapeHTML(stay.join(" · "))+'</p>':"")
         +(service.length?'<p><strong>Services et bornes :</strong> '+escapeHTML(service.join(" · "))+'</p>':"")
         +(other.length?'<p><strong>Autres précisions tarifaires :</strong> '+escapeHTML(other.join(" · "))+'</p>':"")
-        +'<p class="tariff-check-date"><strong>Vérification du tarif :</strong> '+escapeHTML(checked||"Date non précisée dans la fiche.")+'</p>'
+        +'<p class="tariff-check-date"><strong>Vérification du tarif :</strong> '+escapeHTML(formatTariffCheckDate(checked)||"Date non précisée dans la fiche.")+'</p>'
         +'</div>';
     }
     function classifyAireKind(a){
@@ -587,8 +593,9 @@ async function initAires(){
         <span class="card-top"><span class="department-code">${escapeHTML(a.department)}</span><span class="card-score aire-type" style="font-size:.85rem">${escapeHTML(a.type)}</span><span class="tariff-tag tariff-${classifyAireTariff(a)}">${escapeHTML(tariffLabel(a))}</span></span>
         <span class="card-name">${escapeHTML(a.name)}</span>
         <span class="card-foot">${escapeHTML(a.city)}</span>
+        ${a.address?`<p><strong>Adresse :</strong> ${escapeHTML(a.address)}</p>`:""}
         ${renderTariffSummary(a)}
-        ${tariffCheckedAt?`<p class="aire-summary-price"><small>Vérification du tarif · ${escapeHTML(tariffCheckedAt)}</small></p>`:""}
+        ${tariffCheckedAt?`<p class="aire-summary-price"><small>Vérification du tarif · ${escapeHTML(formatTariffCheckDate(tariffCheckedAt))}</small></p>`:""}
         <p class="aire-summary-services"><strong>Services :</strong> ${escapeHTML(servicesSummary(a))}</p>
         ${overnightNotice?`<p><strong>${overnightNotice}</strong></p>`:""}
         ${canNavigate?`<a class="button button-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=${encodeURIComponent(a.latitude+","+a.longitude)}" target="_blank" rel="noopener noreferrer" aria-label="Itinéraire vers ${escapeHTML(a.name)}">Itinéraire ↗</a>`:""}
