@@ -576,6 +576,7 @@ async function initAires(){
           ? '<h3 class="aire-group-heading">'+escapeHTML(code)+' — '+escapeHTML(departmentNames.get(code)||"Département")+'</h3>'
           : "";
         previousDepartment=code;
+        const tariffCheckedAt=a.priceCheckedAt||a.priceVerifiedOn;
         const canNavigate=Number.isFinite(a.latitude)&&Number.isFinite(a.longitude)
           &&Math.abs(a.latitude)<=90&&Math.abs(a.longitude)<=180&&(a.latitude!==0||a.longitude!==0);
         const overnightNotice={
@@ -587,6 +588,7 @@ async function initAires(){
         <span class="card-name">${escapeHTML(a.name)}</span>
         <span class="card-foot">${escapeHTML(a.city)}</span>
         ${renderTariffSummary(a)}
+        ${tariffCheckedAt?`<p class="aire-summary-price"><small>Vérification du tarif · ${escapeHTML(tariffCheckedAt)}</small></p>`:""}
         <p class="aire-summary-services"><strong>Services :</strong> ${escapeHTML(servicesSummary(a))}</p>
         ${overnightNotice?`<p><strong>${overnightNotice}</strong></p>`:""}
         ${canNavigate?`<a class="button button-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=${encodeURIComponent(a.latitude+","+a.longitude)}" target="_blank" rel="noopener noreferrer" aria-label="Itinéraire vers ${escapeHTML(a.name)}">Itinéraire ↗</a>`:""}
