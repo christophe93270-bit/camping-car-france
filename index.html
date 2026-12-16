@@ -23,7 +23,7 @@
     <section class="guide-search" aria-labelledby="search-title">
       <h2 id="search-title">Rechercher un lieu</h2>
       <div class="guide-fields">
-        <label class="guide-query">Commune ou lieu<input id="aire-search" type="search" enterkeyhint="search" placeholder="Ex. Pornic ou aire du port" autocomplete="off"></label>
+        <label class="guide-query">Commune, lieu ou code postal<input id="aire-search" type="search" enterkeyhint="search" placeholder="Ex. Pornic ou 44210" autocomplete="off"></label>
         <label>Département<select id="aire-department"><option value="">Tous les départements</option></select></label>
         <label>Type de lieu<select id="aire-kind"><option value="">Tous les types</option><option value="aire">Aires et aires d’étape</option><option value="camping">Campings et emplacements</option><option value="parking">Parkings et stationnement</option><option value="borne">Bornes et points de services</option><option value="accueil">Accueil à la ferme ou chez un hôte</option><option value="picnic">Aires de pique-nique</option><option value="other">Autres lieux</option></select></label>
         <label>Tarif<select id="aire-tariff"><option value="">Tous les tarifs</option><option value="paid">Payant indiqué</option><option value="free">Gratuit indiqué</option><option value="mixed">Stationnement gratuit, services payants ou conditions</option><option value="unknown">Non précisé ou à confirmer</option></select></label>
@@ -89,6 +89,6 @@
 <footer><a class="brand brand-footer" href="#"><span class="brand-mark">CC</span><span>Camping-Car <b>France</b><small>Le guide des aires et campings</small></span></a><p>Guide indépendant des aires et campings en France.</p><span>© <span id="year"></span> Camping-Car France</span></footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-<script src="app.js?v=recherche-entree-v1"></script>
+<script src="app.js?v=recherche-adresse-v1"></script>
 </body>
 </html>
