@@ -11,6 +11,12 @@ function renderSeason2027(a){
 
 document.getElementById("year").textContent=new Date().getFullYear();
 
+function normalizeAireSearch(value){
+  return value.toLocaleLowerCase("fr").normalize("NFD")
+    .replace(/\p{M}/gu,"").replace(/œ/g,"oe").replace(/æ/g,"ae")
+    .replace(/['’ʼ\p{Pd}]+/gu," ").replace(/\s+/g," ").trim();
+}
+
 function initRegionExplorer(allDepartments, resetAndShowDepartment){
   const mapElement=document.getElementById("region-map");
   const departmentMap=document.getElementById("department-map");
@@ -545,7 +551,7 @@ async function initAires(){
     let showAllRequested=false;
     function display(resetPage=true){
       if(resetPage)visibleCount=pageSize;
-      const q=query.value.trim().toLocaleLowerCase("fr");
+      const q=normalizeAireSearch(query.value);
       const hasFilters=Boolean(q||selector.value||kind.value||tariff.value||service.value||gpsOnly.checked||hideUnverifiedNight.checked);
       results.hidden=!hasFilters&&!showAllRequested;
       if(results.hidden){
@@ -562,7 +568,7 @@ async function initAires(){
       progress.textContent=subset.length+" lieu"+(subset.length>1?"x":"")+" recensé"+(subset.length>1?"s":"")+" "+(selector.value?"dans ce département":"dans "+new Set(aires.map(a=>a.department)).size+" départements sur 101")  +", dont "+gpsCount+" avec coordonnées GPS, "+nightUnverifiedCount+" dont la nuitée n’est pas établie et "+nightProhibitedCount+" sans nuitée autorisée. Base non exhaustive.";
       const filtered=aires.filter(a=>
         (!selector.value||a.department===selector.value)
-        &&[a.name,a.city,a.type,a.department].join(" ").toLocaleLowerCase("fr").includes(q)
+        &&(!q||normalizeAireSearch([a.name,a.city,a.type,a.department].join(" ")).includes(q))
         &&(!kind.value||classifyAireKind(a)===kind.value)
         &&(!tariff.value||classifyAireTariff(a)===tariff.value)
         &&(!service.value||(a.services||[]).some(v=>servicePatterns[service.value].test(v)))
