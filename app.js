@@ -706,6 +706,11 @@ async function initAires(){
     more.addEventListener("click",()=>{visibleCount+=pageSize;display(false);});
     selector.addEventListener("change",()=>display());
     query.addEventListener("input",()=>display());
+    query.addEventListener("keydown",event=>{
+      if(event.key!=="Enter"||event.isComposing)return;
+      event.preventDefault();
+      showResults.click();
+    });
     kind.addEventListener("change",()=>display());
     tariff.addEventListener("change",()=>display());
     service.addEventListener("change",()=>display());
