@@ -568,7 +568,7 @@ async function initAires(){
       progress.textContent=subset.length+" lieu"+(subset.length>1?"x":"")+" recensé"+(subset.length>1?"s":"")+" "+(selector.value?"dans ce département":"dans "+new Set(aires.map(a=>a.department)).size+" départements sur 101")  +", dont "+gpsCount+" avec coordonnées GPS, "+nightUnverifiedCount+" dont la nuitée n’est pas établie et "+nightProhibitedCount+" sans nuitée autorisée. Base non exhaustive.";
       const filtered=aires.filter(a=>
         (!selector.value||a.department===selector.value)
-        &&(!q||normalizeAireSearch([a.name,a.city,a.type,a.department].join(" ")).includes(q))
+        &&(!q||normalizeAireSearch([a.name,a.city,a.type,a.department,a.address,a.postalCode].join(" ")).includes(q))
         &&(!kind.value||classifyAireKind(a)===kind.value)
         &&(!tariff.value||classifyAireTariff(a)===tariff.value)
         &&(!service.value||(a.services||[]).some(v=>servicePatterns[service.value].test(v)))
